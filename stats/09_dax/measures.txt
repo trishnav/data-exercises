@@ -1,0 +1,21 @@
+Paste each formula under its name. The test does not read this file.
+
+Loan Count:
+
+Total Lent:
+
+Average Loan:
+
+Application Count:
+
+Approved Applications:
+
+Approval Rate:
+
+Bike Lent:
+
+Lent This Year:
+
+Lent Previous Month:
+
+Change From Previous Month:

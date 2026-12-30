@@ -1,0 +1,1804 @@
+customer_id,full_name,city,state,occupation,monthly_income,bureau_score,joined_on
+1,Pallabi Debbarma,Guwahati,Assam,self-employed,16000,708,2025-01-21
+2,Kabita Boro,Jalpaiguri,West Bengal,self-employed,22000,716,2025-01-24
+3,Hiren Roy,Guwahati,Assam,salaried,9500,642,2025-01-14
+4,Rituraj Tamang,Guwahati,Assam,farmer,26000,739,2025-01-17
+5,Jahnavi Barman,Nongpoh,Meghalaya,salaried,22500,724,2025-01-07
+6,Pallabi Roy,Guwahati,Assam,salaried,30500,716,2025-01-08
+7,Karishma Hazarika,Agartala,Tripura,self-employed,10000,747,2025-01-14
+8,Bhaskar Lyngdoh,Agartala,Tripura,self-employed,12000,676,2025-01-08
+9,Debajit Das,Guwahati,Assam,salaried,37000,683,2025-01-18
+10,Tapan Dutta,Guwahati,Assam,self-employed,33000,667,2025-01-12
+11,Subir Dutta,Guwahati,Assam,self-employed,13500,674,2025-01-23
+12,Bikash Bora,Guwahati,Assam,self-employed,21000,705,2025-01-18
+13,Farhan Sharma,Jalpaiguri,West Bengal,self-employed,33000,721,2025-01-19
+14,Tanvi Saikia,Jorhat,Assam,self-employed,20500,738,2025-01-16
+15,Gitika Dutta,Jalpaiguri,West Bengal,self-employed,26500,731,2025-01-22
+16,Pallabi Barman,Udaipur,Tripura,self-employed,26500,626,2025-01-22
+17,Emon Nath,Guwahati,Assam,salaried,20500,710,2025-01-18
+18,Bikash Sharma,Siliguri,West Bengal,self-employed,17000,747,2025-01-05
+19,Ananya Lyngdoh,Silchar,Assam,salaried,33000,700,2025-01-19
+20,Nitu Choudhury,Siliguri,West Bengal,salaried,37000,758,2025-01-24
+21,Yamini Bora,Guwahati,Assam,salaried,32000,682,2025-01-21
+22,Violina Lyngdoh,Silchar,Assam,self-employed,25500,771,2025-01-24
+23,Pranab Tamang,Silchar,Assam,farmer,23500,698,2025-01-17
+24,Hiren Bora,Jorhat,Assam,salaried,32500,712,2025-01-16
+25,Arup Choudhury,Shillong,Meghalaya,self-employed,31000,720,2025-01-06
+26,Violina Choudhury,Sivasagar,Assam,self-employed,13000,722,2025-01-19
+27,Yamini Rai,Guwahati,Assam,salaried,24500,790,2025-01-18
+28,Ishaan Ahmed,Guwahati,Assam,self-employed,29000,703,2025-01-24
+29,Wasim Sharma,Jorhat,Assam,salaried,31000,734,2025-01-07
+30,Jahnavi Das,Tezpur,Assam,salaried,15500,657,2025-01-24
+31,Manash Dutta,Hailakandi,Assam,self-employed,33500,769,2025-01-16
+32,Arup Roy,Sivasagar,Assam,salaried,21000,591,2025-01-16
+33,Ananya Das,Jorhat,Assam,self-employed,39000,740,2025-01-13
+34,Zubin Barman,Jorhat,Assam,salaried,21000,675,2025-01-08
+35,Tanvi Debbarma,Guwahati,Assam,farmer,13000,687,2025-01-14
+36,Nitu Choudhury,Nalbari,Assam,self-employed,18500,659,2025-01-05
+37,Gitika Lyngdoh,Guwahati,Assam,salaried,31500,670,2025-01-08
+38,Jyoti Lyngdoh,Nalbari,Assam,self-employed,20000,650,2025-01-14
+39,Arup Kalita,Tezpur,Assam,self-employed,37000,706,2025-01-22
+40,Wasim Paul,Guwahati,Assam,self-employed,38500,754,2025-01-09
+41,Chandan Boro,Guwahati,Assam,farmer,20500,656,2025-01-08
+42,Ishaan Nath,Guwahati,Assam,salaried,18000,672,2025-01-23
+43,Gitika Choudhury,Agartala,Tripura,salaried,55500,713,2025-01-02
+44,Gitika Choudhury,Udaipur,Tripura,self-employed,17000,815,2025-01-21
+45,Jyoti Das,Guwahati,Assam,salaried,25000,711,2025-01-21
+46,Jahnavi Barman,Shillong,Meghalaya,salaried,20500,739,2025-01-14
+47,Farhan Lyngdoh,Guwahati,Assam,salaried,19500,726,2025-01-12
+48,Arup Tamang,Agartala,Tripura,salaried,29500,645,2025-01-10
+49,Violina Kalita,Agartala,Tripura,student,13500,768,2025-01-18
+50,Hiren Debbarma,Shillong,Meghalaya,salaried,12500,712,2025-01-05
+51,Nayan Deka,Hailakandi,Assam,salaried,14000,686,2025-01-02
+52,Tapan Nath,Guwahati,Assam,farmer,18500,732,2025-01-15
+53,Dipika Roy,Nongpoh,Meghalaya,self-employed,10000,763,2025-01-01
+54,Ananya Nath,Nalbari,Assam,salaried,19000,724,2025-01-24
+55,Nitu Deka,Guwahati,Assam,salaried,35000,707,2025-02-02
+56,Mousumi Lyngdoh,Biswanath,Assam,self-employed,21500,732,2025-02-22
+57,Debajit Tamang,Jorhat,Assam,salaried,18500,666,2025-02-18
+58,Tapan Paul,Guwahati,Assam,salaried,15000,727,2025-02-25
+59,Pranab Das,Agartala,Tripura,salaried,33500,720,2025-02-24
+60,Bhaskar Boro,Shillong,Meghalaya,salaried,43500,784,2025-02-05
+61,Sabina Rai,Shillong,Meghalaya,self-employed,41500,748,2025-02-08
+62,Ananya Gogoi,Guwahati,Assam,salaried,25500,768,2025-02-22
+63,Pranab Lyngdoh,Silchar,Assam,self-employed,12500,762,2025-02-04
+64,Jyoti Bora,Guwahati,Assam,self-employed,26500,720,2025-02-11
+65,Uma Singha,Agartala,Tripura,self-employed,16000,768,2025-02-07
+66,Karishma Debbarma,Guwahati,Assam,student,22000,802,2025-02-17
+67,Dorothy Singha,Agartala,Tripura,salaried,18500,722,2025-02-03
+68,Manash Barman,Silchar,Assam,self-employed,21000,656,2025-02-21
+69,Chandan Rai,Nalbari,Assam,self-employed,15500,647,2025-02-18
+70,Ananya Singha,Guwahati,Assam,salaried,21500,676,2025-02-25
+71,Pallabi Bora,Udaipur,Tripura,farmer,42000,763,2025-02-06
+72,Uma Bora,Nalbari,Assam,salaried,17000,734,2025-02-17
+73,Bhaskar Barman,Agartala,Tripura,salaried,26000,797,2025-02-16
+74,Dorothy Boro,Silchar,Assam,salaried,30000,703,2025-02-20
+75,Dorothy Tamang,Shillong,Meghalaya,salaried,45500,657,2025-02-24
+76,Jahnavi Saikia,Siliguri,West Bengal,self-employed,17500,698,2025-02-16
+77,Uma Boro,Tezpur,Assam,self-employed,19000,658,2025-02-18
+78,Himangshu Debbarma,Siliguri,West Bengal,farmer,14000,677,2025-02-18
+79,Arup Choudhury,Guwahati,Assam,salaried,36500,747,2025-02-01
+80,Rituraj Paul,Nalbari,Assam,salaried,34500,798,2025-02-05
+81,Rekha Deka,Tezpur,Assam,self-employed,30000,609,2025-02-15
+82,Subir Paul,Agartala,Tripura,salaried,20000,688,2025-02-01
+83,Chandan Tamang,Guwahati,Assam,salaried,23500,742,2025-02-20
+84,Arup Choudhury,Jorhat,Assam,self-employed,18000,733,2025-02-12
+85,Gitika Roy,Silchar,Assam,student,8000,629,2025-02-10
+86,Nayan Lyngdoh,Silchar,Assam,self-employed,21000,643,2025-02-03
+87,Debajit Singha,Guwahati,Assam,salaried,27500,628,2025-02-16
+88,Subir Bora,Nalbari,Assam,farmer,33500,702,2025-02-04
+89,Bandita Sharma,Guwahati,Assam,student,25000,684,2025-02-21
+90,Karishma Lyngdoh,Siliguri,West Bengal,salaried,39000,707,2025-02-01
+91,Hiren Choudhury,Udaipur,Tripura,self-employed,21000,654,2025-02-13
+92,Uma Choudhury,Hailakandi,Assam,farmer,30000,698,2025-02-17
+93,Kabita Saikia,Silchar,Assam,salaried,20000,727,2025-02-14
+94,Debajit Boro,Guwahati,Assam,student,16500,728,2025-02-02
+95,Mousumi Lyngdoh,Silchar,Assam,salaried,24000,702,2025-02-10
+96,Zubin Gogoi,Nalbari,Assam,salaried,17000,753,2025-02-22
+97,Kabita Singha,Agartala,Tripura,farmer,12500,756,2025-02-22
+98,Bhaskar Dutta,Agartala,Tripura,salaried,19500,711,2025-02-18
+99,Himangshu Deka,Jorhat,Assam,salaried,28500,725,2025-02-18
+100,Karishma Das,Agartala,Tripura,self-employed,76500,652,2025-02-20
+101,Jyoti Paul,Jorhat,Assam,farmer,26500,683,2025-02-16
+102,Debajit Paul,Jalpaiguri,West Bengal,salaried,22000,720,2025-02-04
+103,Zubin Roy,Agartala,Tripura,salaried,26000,731,2025-02-19
+104,Bhaskar Singha,Guwahati,Assam,self-employed,30000,699,2025-02-03
+105,Lakhi Bora,Nongpoh,Meghalaya,farmer,38000,702,2025-02-04
+106,Violina Paul,Agartala,Tripura,salaried,11500,666,2025-02-26
+107,Hiren Barman,Siliguri,West Bengal,self-employed,18500,583,2025-02-18
+108,Jyoti Das,Guwahati,Assam,self-employed,29500,,2025-02-24
+109,Arup Rai,Siliguri,West Bengal,salaried,21000,672,2025-02-04
+110,Manash Sharma,Guwahati,Assam,salaried,17000,753,2025-02-17
+111,Himangshu Roy,Siliguri,West Bengal,salaried,21000,735,2025-03-20
+112,Farhan Rai,Siliguri,West Bengal,self-employed,22000,714,2025-03-17
+113,Nayan Tamang,Shillong,Meghalaya,salaried,39000,630,2025-03-11
+114,Dipika Singha,Guwahati,Assam,self-employed,15500,721,2025-03-01
+115,Mousumi Kalita,Silchar,Assam,salaried,49500,726,2025-03-18
+116,Sabina Barman,Shillong,Meghalaya,salaried,19500,782,2025-03-23
+117,Kaushik Medhi,Agartala,Tripura,salaried,46000,692,2025-03-04
+118,Rekha Lyngdoh,Silchar,Assam,self-employed,16000,714,2025-03-03
+119,Bhaskar Hazarika,Nalbari,Assam,self-employed,46000,703,2025-03-06
+120,Farhan Rai,Jorhat,Assam,farmer,17000,707,2025-03-07
+121,Tapan Singha,Nalbari,Assam,salaried,37500,612,2025-03-04
+122,Gitika Paul,Agartala,Tripura,self-employed,55500,724,2025-03-16
+123,Yamini Tamang,Nongpoh,Meghalaya,salaried,56500,710,2025-03-19
+124,Wasim Rai,Guwahati,Assam,student,17500,777,2025-03-07
+125,Gitika Kalita,Shillong,Meghalaya,salaried,21000,719,2025-03-18
+126,Kaushik Bora,Shillong,Meghalaya,salaried,14000,679,2025-03-24
+127,Ovi Sharma,Shillong,Meghalaya,student,29500,685,2025-03-26
+128,Wasim Tamang,Udaipur,Tripura,self-employed,37500,695,2025-03-03
+129,Arup Dutta,Jorhat,Assam,salaried,51000,714,2025-03-12
+130,Bikash Choudhury,Silchar,Assam,salaried,38500,711,2025-03-17
+131,Ishaan Saikia,Siliguri,West Bengal,farmer,25000,627,2025-03-01
+132,Pallabi Boro,Guwahati,Assam,farmer,43000,773,2025-03-24
+133,Jyoti Hazarika,Siliguri,West Bengal,salaried,24500,693,2025-03-02
+134,Bikash Saikia,Guwahati,Assam,salaried,33000,717,2025-03-18
+135,Zubin Barman,Guwahati,Assam,salaried,35000,821,2025-03-15
+136,Bhaskar Sharma,Shillong,Meghalaya,self-employed,37000,790,2025-03-21
+137,Kaushik Das,Jalpaiguri,West Bengal,self-employed,29500,848,2025-03-09
+138,Uma Paul,Guwahati,Assam,self-employed,43000,660,2025-03-23
+139,Debajit Ahmed,Agartala,Tripura,self-employed,35500,772,2025-03-20
+140,Gitika Lyngdoh,Guwahati,Assam,self-employed,15500,722,2025-03-18
+141,Debajit Barman,Siliguri,West Bengal,student,24000,653,2025-03-25
+142,Subir Nath,Guwahati,Assam,student,23500,723,2025-03-18
+143,Bhaskar Gogoi,Siliguri,West Bengal,salaried,16000,744,2025-03-19
+144,Tanvi Kalita,Guwahati,Assam,student,28000,820,2025-03-06
+145,Dorothy Saikia,Jorhat,Assam,salaried,14000,682,2025-03-25
+146,Ishaan Roy,Guwahati,Assam,farmer,29000,609,2025-03-24
+147,Bikash Roy,Tezpur,Assam,student,16000,716,2025-03-24
+148,Emon Paul,Guwahati,Assam,self-employed,14000,677,2025-03-16
+149,Bhaskar Tamang,Jorhat,Assam,salaried,20000,731,2025-03-13
+150,Zubin Hazarika,Tezpur,Assam,self-employed,20000,696,2025-03-11
+151,Nitu Bora,Guwahati,Assam,salaried,29000,602,2025-03-01
+152,Pallabi Saikia,Agartala,Tripura,self-employed,29000,760,2025-03-21
+153,Violina Choudhury,Sivasagar,Assam,self-employed,29000,690,2025-03-13
+154,Nitu Barman,Shillong,Meghalaya,salaried,22500,666,2025-03-22
+155,Subir Sharma,Hailakandi,Assam,salaried,19000,699,2025-03-19
+156,Zubin Medhi,Guwahati,Assam,farmer,18500,785,2025-03-10
+157,Kabita Roy,Jorhat,Assam,salaried,31000,673,2025-03-14
+158,Pallabi Gogoi,Tezpur,Assam,student,24000,663,2025-03-22
+159,Nitu Saikia,Nalbari,Assam,farmer,23000,772,2025-03-10
+160,Tapan Kalita,Nalbari,Assam,salaried,29500,668,2025-03-23
+161,Sabina Rai,Silchar,Assam,salaried,16000,716,2025-03-23
+162,Chandan Tamang,Siliguri,West Bengal,salaried,16000,750,2025-03-04
+163,Bandita Ahmed,Silchar,Assam,self-employed,22000,664,2025-03-13
+164,Manash Ahmed,Siliguri,West Bengal,salaried,16500,716,2025-03-26
+165,Jahnavi Das,Jorhat,Assam,self-employed,31000,660,2025-03-01
+166,Mousumi Bora,Agartala,Tripura,self-employed,33000,759,2025-03-23
+167,Kabita Paul,Udaipur,Tripura,salaried,52000,716,2025-03-25
+168,Yamini Das,Jorhat,Assam,self-employed,34000,813,2025-03-21
+169,Imran Barman,Hailakandi,Assam,salaried,15000,661,2025-03-22
+170,Kabita Tamang,Guwahati,Assam,self-employed,28000,697,2025-03-11
+171,Mousumi Deka,Agartala,Tripura,salaried,17000,694,2025-03-13
+172,Tapan Nath,Jorhat,Assam,self-employed,48000,719,2025-03-25
+173,Lakhi Ahmed,Guwahati,Assam,farmer,22000,723,2025-03-03
+174,Bandita Dutta,Jorhat,Assam,salaried,19500,784,2025-03-20
+175,Manash Singha,Agartala,Tripura,salaried,18000,768,2025-03-16
+176,Pranab Deka,Hailakandi,Assam,salaried,26500,749,2025-03-12
+177,Bandita Das,Silchar,Assam,salaried,22000,679,2025-04-26
+178,Sabina Gogoi,Hailakandi,Assam,salaried,19500,722,2025-04-21
+179,Farhan Sharma,Guwahati,Assam,farmer,27000,668,2025-04-21
+180,Bhaskar Barman,Nongpoh,Meghalaya,salaried,17000,757,2025-04-08
+181,Himangshu Singha,Guwahati,Assam,farmer,16000,802,2025-04-08
+182,Himangshu Kalita,Nalbari,Assam,self-employed,20000,693,2025-04-07
+183,Dipika Kalita,Silchar,Assam,salaried,29500,740,2025-04-26
+184,Sabina Deka,Guwahati,Assam,self-employed,23000,663,2025-04-13
+185,Subir Kalita,Jorhat,Assam,self-employed,40500,715,2025-04-09
+186,Jahnavi Choudhury,Agartala,Tripura,salaried,22500,778,2025-04-14
+187,Gitika Saikia,Agartala,Tripura,salaried,34500,758,2025-04-24
+188,Karishma Rai,Guwahati,Assam,salaried,17000,762,2025-04-15
+189,Gitika Bora,Silchar,Assam,self-employed,23500,718,2025-04-11
+190,Tapan Ahmed,Silchar,Assam,salaried,16000,835,2025-04-21
+191,Zubin Choudhury,Sivasagar,Assam,student,19000,651,2025-04-05
+192,Debajit Boro,Udaipur,Tripura,salaried,20500,735,2025-04-10
+193,Bandita Dutta,Silchar,Assam,farmer,38500,732,2025-04-27
+194,Pallabi Gogoi,Jorhat,Assam,salaried,22500,742,2025-04-02
+195,Subir Paul,Agartala,Tripura,salaried,17500,,2025-04-01
+196,Himangshu Bora,Agartala,Tripura,salaried,41500,740,2025-04-10
+197,Mousumi Debbarma,Shillong,Meghalaya,student,26500,650,2025-04-11
+198,Himangshu Lyngdoh,Shillong,Meghalaya,salaried,10000,769,2025-04-14
+199,Uma Debbarma,Sivasagar,Assam,farmer,35500,705,2025-04-18
+200,Mousumi Das,Biswanath,Assam,self-employed,31500,699,2025-04-17
+201,Kabita Sharma,Tezpur,Assam,salaried,25500,749,2025-04-19
+202,Kaushik Lyngdoh,Siliguri,West Bengal,self-employed,23500,681,2025-04-02
+203,Dipika Hazarika,Guwahati,Assam,farmer,22500,724,2025-04-26
+204,Nitu Boro,Guwahati,Assam,salaried,21500,750,2025-04-09
+205,Rekha Ahmed,Udaipur,Tripura,self-employed,27000,701,2025-04-08
+206,Manash Roy,Shillong,Meghalaya,farmer,28000,661,2025-04-27
+207,Nitu Choudhury,Nalbari,Assam,salaried,17000,703,2025-04-03
+208,Imran Kalita,Jorhat,Assam,self-employed,36000,737,2025-04-14
+209,Pallabi Bora,Guwahati,Assam,salaried,15000,730,2025-04-09
+210,Nitu Ahmed,Silchar,Assam,salaried,19000,792,2025-04-19
+211,Emon Ahmed,Siliguri,West Bengal,salaried,53000,765,2025-04-06
+212,Uma Deka,Guwahati,Assam,salaried,19000,596,2025-04-01
+213,Mousumi Sharma,Silchar,Assam,farmer,24000,661,2025-04-13
+214,Ovi Medhi,Silchar,Assam,self-employed,32000,627,2025-04-04
+215,Yamini Debbarma,Shillong,Meghalaya,salaried,25000,751,2025-04-04
+216,Jahnavi Choudhury,Agartala,Tripura,salaried,29000,784,2025-04-12
+217,Yamini Ahmed,Nalbari,Assam,salaried,33500,610,2025-04-25
+218,Bandita Dutta,Nalbari,Assam,salaried,74500,723,2025-04-01
+219,Kabita Barman,Agartala,Tripura,salaried,17000,717,2025-04-17
+220,Ovi Kalita,Guwahati,Assam,salaried,17000,744,2025-04-13
+221,Zubin Boro,Guwahati,Assam,self-employed,26000,705,2025-04-14
+222,Wasim Saikia,Jorhat,Assam,self-employed,34000,772,2025-04-21
+223,Gitika Kalita,Hailakandi,Assam,self-employed,23500,687,2025-04-22
+224,Hiren Singha,Guwahati,Assam,self-employed,30000,684,2025-04-24
+225,Tanvi Bora,Hailakandi,Assam,salaried,38500,771,2025-04-12
+226,Rekha Saikia,Guwahati,Assam,farmer,21500,758,2025-04-17
+227,Emon Saikia,Agartala,Tripura,self-employed,46000,643,2025-04-16
+228,Rituraj Tamang,Nalbari,Assam,self-employed,30000,597,2025-04-24
+229,Hiren Tamang,Udaipur,Tripura,salaried,23000,704,2025-04-25
+230,Hiren Gogoi,Siliguri,West Bengal,student,23500,648,2025-04-02
+231,Tanvi Rai,Jorhat,Assam,self-employed,43500,675,2025-04-09
+232,Gitika Barman,Nalbari,Assam,salaried,35500,681,2025-04-27
+233,Sabina Boro,Silchar,Assam,self-employed,24500,659,2025-04-20
+234,Jyoti Gogoi,Guwahati,Assam,salaried,26000,682,2025-04-24
+235,Farhan Medhi,Siliguri,West Bengal,self-employed,26000,783,2025-04-26
+236,Uma Singha,Jorhat,Assam,self-employed,18000,732,2025-05-14
+237,Himangshu Debbarma,Siliguri,West Bengal,salaried,30500,845,2025-05-10
+238,Ananya Barman,Jalpaiguri,West Bengal,salaried,32500,763,2025-05-24
+239,Rekha Gogoi,Jorhat,Assam,farmer,18000,681,2025-05-02
+240,Wasim Singha,Agartala,Tripura,salaried,18000,728,2025-05-05
+241,Kabita Lyngdoh,Nalbari,Assam,salaried,21000,,2025-05-23
+242,Bikash Ahmed,Siliguri,West Bengal,student,37000,683,2025-05-25
+243,Jyoti Tamang,Siliguri,West Bengal,self-employed,28000,624,2025-05-22
+244,Karishma Tamang,Siliguri,West Bengal,self-employed,13000,708,2025-05-26
+245,Ovi Saikia,Nongpoh,Meghalaya,salaried,44500,744,2025-05-26
+246,Nitu Hazarika,Shillong,Meghalaya,self-employed,25000,744,2025-05-23
+247,Arup Deka,Guwahati,Assam,self-employed,18000,659,2025-05-26
+248,Tanvi Hazarika,Jorhat,Assam,self-employed,61500,703,2025-05-12
+249,Wasim Kalita,Guwahati,Assam,salaried,25000,768,2025-05-05
+250,Ishaan Nath,Silchar,Assam,salaried,35000,758,2025-05-03
+251,Dipika Barman,Agartala,Tripura,farmer,15500,750,2025-05-13
+252,Kabita Ahmed,Guwahati,Assam,salaried,41500,667,2025-05-01
+253,Tanvi Lyngdoh,Guwahati,Assam,salaried,8000,775,2025-05-16
+254,Arup Rai,Tezpur,Assam,salaried,28500,672,2025-05-04
+255,Gitika Bora,Hailakandi,Assam,self-employed,50000,614,2025-05-04
+256,Hiren Das,Jorhat,Assam,self-employed,22500,732,2025-05-15
+257,Pranab Lyngdoh,Nongpoh,Meghalaya,salaried,40000,690,2025-05-25
+258,Farhan Nath,Siliguri,West Bengal,self-employed,18000,830,2025-05-18
+259,Ishaan Boro,Agartala,Tripura,salaried,26000,687,2025-05-19
+260,Ishaan Hazarika,Guwahati,Assam,salaried,44000,738,2025-05-09
+261,Rituraj Gogoi,Agartala,Tripura,salaried,41000,646,2025-05-13
+262,Manash Deka,Tezpur,Assam,salaried,28000,760,2025-05-07
+263,Kabita Das,Silchar,Assam,salaried,18000,638,2025-05-11
+264,Arup Saikia,Shillong,Meghalaya,salaried,35500,,2025-05-15
+265,Farhan Hazarika,Siliguri,West Bengal,salaried,22500,671,2025-05-15
+266,Pranab Kalita,Guwahati,Assam,salaried,41000,623,2025-05-16
+267,Yamini Deka,Udaipur,Tripura,salaried,51500,754,2025-05-11
+268,Tapan Rai,Guwahati,Assam,student,18500,735,2025-05-19
+269,Farhan Sharma,Jorhat,Assam,self-employed,28000,826,2025-05-03
+270,Yamini Dutta,Guwahati,Assam,salaried,25000,690,2025-05-14
+271,Sabina Hazarika,Shillong,Meghalaya,self-employed,36500,753,2025-05-10
+272,Lakhi Singha,Guwahati,Assam,self-employed,33500,727,2025-05-08
+273,Debajit Dutta,Tezpur,Assam,farmer,20000,672,2025-05-09
+274,Chandan Roy,Jorhat,Assam,salaried,38500,739,2025-05-04
+275,Kaushik Boro,Agartala,Tripura,salaried,46000,751,2025-05-02
+276,Rituraj Rai,Jalpaiguri,West Bengal,salaried,18000,692,2025-05-27
+277,Kaushik Saikia,Guwahati,Assam,salaried,14000,705,2025-05-24
+278,Bhaskar Singha,Hailakandi,Assam,salaried,31500,738,2025-05-04
+279,Pranab Medhi,Guwahati,Assam,salaried,27000,597,2025-05-10
+280,Dorothy Nath,Tezpur,Assam,salaried,25500,790,2025-05-25
+281,Rekha Debbarma,Guwahati,Assam,farmer,48000,679,2025-05-22
+282,Ananya Sharma,Agartala,Tripura,farmer,12500,701,2025-05-16
+283,Himangshu Dutta,Agartala,Tripura,self-employed,27000,704,2025-05-23
+284,Dorothy Medhi,Udaipur,Tripura,salaried,54000,833,2025-05-04
+285,Bandita Kalita,Silchar,Assam,self-employed,20500,750,2025-05-22
+286,Rekha Choudhury,Jalpaiguri,West Bengal,self-employed,32500,710,2025-05-21
+287,Himangshu Singha,Guwahati,Assam,self-employed,21500,729,2025-05-22
+288,Nayan Debbarma,Jorhat,Assam,salaried,19500,772,2025-05-12
+289,Jahnavi Medhi,Guwahati,Assam,salaried,17000,699,2025-05-21
+290,Dorothy Lyngdoh,Guwahati,Assam,farmer,15000,771,2025-05-13
+291,Nayan Nath,Silchar,Assam,self-employed,14500,,2025-05-26
+292,Ishaan Debbarma,Shillong,Meghalaya,self-employed,36500,690,2025-05-11
+293,Dipika Paul,Guwahati,Assam,self-employed,17000,701,2025-05-11
+294,Subir Debbarma,Guwahati,Assam,salaried,21000,710,2025-05-21
+295,Tapan Paul,Silchar,Assam,self-employed,47500,741,2025-05-21
+296,Bhaskar Medhi,Guwahati,Assam,student,34000,723,2025-06-21
+297,Karishma Gogoi,Guwahati,Assam,salaried,39000,,2025-06-04
+298,Nayan Gogoi,Siliguri,West Bengal,salaried,19000,729,2025-06-09
+299,Himangshu Dutta,Hailakandi,Assam,salaried,31000,694,2025-06-25
+300,Bhaskar Tamang,Silchar,Assam,self-employed,23000,794,2025-06-02
+301,Lakhi Boro,Jalpaiguri,West Bengal,salaried,21500,693,2025-06-23
+302,Bikash Hazarika,Silchar,Assam,farmer,20500,758,2025-06-03
+303,Rituraj Singha,Biswanath,Assam,salaried,28000,681,2025-06-16
+304,Kabita Barman,Guwahati,Assam,salaried,47500,719,2025-06-11
+305,Mousumi Bora,Jorhat,Assam,salaried,42000,737,2025-06-24
+306,Hiren Bora,Silchar,Assam,salaried,43000,713,2025-06-07
+307,Arup Boro,Guwahati,Assam,farmer,31000,705,2025-06-17
+308,Hiren Roy,Shillong,Meghalaya,salaried,22000,668,2025-06-24
+309,Sabina Lyngdoh,Silchar,Assam,salaried,18000,720,2025-06-21
+310,Bandita Dutta,Jalpaiguri,West Bengal,salaried,33500,607,2025-06-27
+311,Rituraj Deka,Biswanath,Assam,salaried,19500,754,2025-06-07
+312,Ishaan Medhi,Agartala,Tripura,self-employed,19500,,2025-06-08
+313,Mousumi Hazarika,Silchar,Assam,self-employed,26000,743,2025-06-17
+314,Rituraj Nath,Shillong,Meghalaya,salaried,23000,728,2025-06-22
+315,Ovi Lyngdoh,Tezpur,Assam,farmer,7000,786,2025-06-04
+316,Violina Lyngdoh,Siliguri,West Bengal,student,34500,687,2025-06-02
+317,Imran Rai,Agartala,Tripura,salaried,34000,756,2025-06-22
+318,Yamini Medhi,Agartala,Tripura,salaried,24500,675,2025-06-09
+319,Jahnavi Hazarika,Silchar,Assam,salaried,34500,583,2025-06-22
+320,Debajit Paul,Guwahati,Assam,salaried,33000,674,2025-06-03
+321,Yamini Barman,Guwahati,Assam,salaried,16500,752,2025-06-22
+322,Violina Hazarika,Jorhat,Assam,self-employed,41500,727,2025-06-24
+323,Dipika Roy,Tezpur,Assam,salaried,21000,620,2025-06-21
+324,Tanvi Deka,Guwahati,Assam,salaried,29500,727,2025-06-19
+325,Tapan Bora,Silchar,Assam,self-employed,21500,716,2025-06-16
+326,Karishma Hazarika,Nalbari,Assam,farmer,40000,655,2025-06-14
+327,Kabita Lyngdoh,Siliguri,West Bengal,student,35000,639,2025-06-07
+328,Dipika Bora,Nalbari,Assam,salaried,31500,651,2025-06-22
+329,Imran Ahmed,Shillong,Meghalaya,salaried,37000,860,2025-06-15
+330,Emon Nath,Shillong,Meghalaya,farmer,17000,776,2025-06-05
+331,Chandan Choudhury,Guwahati,Assam,self-employed,31000,775,2025-06-13
+332,Sabina Ahmed,Siliguri,West Bengal,salaried,39500,,2025-06-24
+333,Rituraj Boro,Guwahati,Assam,salaried,45000,801,2025-06-20
+334,Kabita Roy,Guwahati,Assam,salaried,22000,681,2025-06-02
+335,Jyoti Rai,Shillong,Meghalaya,self-employed,12000,767,2025-06-13
+336,Nayan Kalita,Shillong,Meghalaya,salaried,32000,735,2025-06-17
+337,Bhaskar Saikia,Guwahati,Assam,self-employed,21000,718,2025-06-13
+338,Rituraj Das,Silchar,Assam,salaried,21500,797,2025-06-24
+339,Lakhi Dutta,Tezpur,Assam,self-employed,22500,718,2025-06-03
+340,Pallabi Bora,Silchar,Assam,farmer,36500,702,2025-06-13
+341,Ovi Barman,Jorhat,Assam,salaried,17500,657,2025-06-21
+342,Manash Roy,Nalbari,Assam,self-employed,18500,785,2025-06-07
+343,Rituraj Sharma,Silchar,Assam,self-employed,22500,,2025-06-17
+344,Gitika Tamang,Hailakandi,Assam,salaried,41000,679,2025-06-12
+345,Hiren Das,Siliguri,West Bengal,salaried,35500,712,2025-06-10
+346,Ovi Ahmed,Guwahati,Assam,student,33000,747,2025-06-06
+347,Karishma Boro,Silchar,Assam,farmer,25000,,2025-06-14
+348,Farhan Sharma,Jorhat,Assam,self-employed,20500,758,2025-06-02
+349,Debajit Barman,Guwahati,Assam,salaried,34000,743,2025-06-24
+350,Rekha Lyngdoh,Guwahati,Assam,self-employed,27000,,2025-06-24
+351,Arup Rai,Guwahati,Assam,self-employed,34000,788,2025-06-06
+352,Sabina Rai,Guwahati,Assam,salaried,24500,698,2025-06-20
+353,Subir Paul,Tezpur,Assam,salaried,23500,729,2025-06-17
+354,Debajit Dutta,Guwahati,Assam,salaried,42500,760,2025-06-09
+355,Ishaan Dutta,Shillong,Meghalaya,self-employed,31500,767,2025-06-22
+356,Manash Sharma,Udaipur,Tripura,self-employed,45500,616,2025-07-05
+357,Lakhi Sharma,Shillong,Meghalaya,salaried,36500,713,2025-07-05
+358,Gitika Bora,Guwahati,Assam,salaried,26500,653,2025-07-09
+359,Imran Rai,Guwahati,Assam,salaried,19500,653,2025-07-19
+360,Uma Paul,Siliguri,West Bengal,salaried,11500,715,2025-07-27
+361,Bandita Boro,Agartala,Tripura,farmer,19000,613,2025-07-20
+362,Bandita Barman,Guwahati,Assam,student,13500,682,2025-07-18
+363,Bikash Choudhury,Jorhat,Assam,farmer,22000,717,2025-07-02
+364,Gitika Boro,Jorhat,Assam,student,40000,768,2025-07-07
+365,Hiren Nath,Guwahati,Assam,salaried,35000,745,2025-07-04
+366,Chandan Ahmed,Udaipur,Tripura,self-employed,34000,686,2025-07-14
+367,Emon Saikia,Guwahati,Assam,farmer,25500,731,2025-07-25
+368,Wasim Nath,Guwahati,Assam,self-employed,37000,724,2025-07-08
+369,Yamini Gogoi,Nongpoh,Meghalaya,self-employed,21000,660,2025-07-05
+370,Imran Rai,Guwahati,Assam,salaried,49000,713,2025-07-08
+371,Zubin Barman,Siliguri,West Bengal,salaried,29000,748,2025-07-10
+372,Subir Boro,Siliguri,West Bengal,salaried,38000,740,2025-07-07
+373,Emon Roy,Siliguri,West Bengal,self-employed,32000,813,2025-07-08
+374,Gitika Lyngdoh,Nongpoh,Meghalaya,student,25000,622,2025-07-16
+375,Dorothy Deka,Guwahati,Assam,salaried,26000,763,2025-07-25
+376,Lakhi Tamang,Siliguri,West Bengal,salaried,23000,598,2025-07-15
+377,Bhaskar Rai,Agartala,Tripura,salaried,34000,695,2025-07-04
+378,Rekha Dutta,Guwahati,Assam,self-employed,25000,739,2025-07-10
+379,Dipika Bora,Shillong,Meghalaya,salaried,21500,,2025-07-23
+380,Jahnavi Choudhury,Silchar,Assam,salaried,32500,647,2025-07-11
+381,Ishaan Roy,Tezpur,Assam,self-employed,28000,804,2025-07-13
+382,Ovi Kalita,Siliguri,West Bengal,salaried,28000,755,2025-07-16
+383,Kabita Kalita,Siliguri,West Bengal,self-employed,17000,635,2025-07-18
+384,Kaushik Choudhury,Guwahati,Assam,salaried,49000,746,2025-07-06
+385,Nitu Hazarika,Siliguri,West Bengal,self-employed,37000,687,2025-07-20
+386,Farhan Choudhury,Silchar,Assam,self-employed,27500,711,2025-07-26
+387,Rituraj Rai,Guwahati,Assam,salaried,40000,783,2025-07-07
+388,Hiren Tamang,Silchar,Assam,self-employed,30000,767,2025-07-18
+389,Lakhi Tamang,Nalbari,Assam,student,31000,715,2025-07-14
+390,Debajit Barman,Shillong,Meghalaya,salaried,23500,752,2025-07-06
+391,Bikash Debbarma,Udaipur,Tripura,self-employed,37000,,2025-07-26
+392,Chandan Das,Siliguri,West Bengal,salaried,30500,780,2025-07-09
+393,Chandan Dutta,Tezpur,Assam,student,22000,723,2025-07-03
+394,Dorothy Gogoi,Nalbari,Assam,farmer,68000,812,2025-07-22
+395,Hiren Debbarma,Hailakandi,Assam,self-employed,12500,756,2025-07-02
+396,Tapan Sharma,Guwahati,Assam,self-employed,17000,729,2025-07-23
+397,Hiren Gogoi,Tezpur,Assam,self-employed,23000,704,2025-07-19
+398,Dorothy Lyngdoh,Guwahati,Assam,salaried,18000,669,2025-07-23
+399,Yamini Ahmed,Shillong,Meghalaya,self-employed,26500,720,2025-07-06
+400,Ovi Roy,Silchar,Assam,self-employed,30000,708,2025-07-27
+401,Debajit Saikia,Silchar,Assam,self-employed,16500,663,2025-07-24
+402,Farhan Choudhury,Siliguri,West Bengal,salaried,43500,774,2025-07-02
+403,Emon Medhi,Agartala,Tripura,salaried,16000,671,2025-07-22
+404,Kabita Ahmed,Silchar,Assam,salaried,14000,669,2025-07-17
+405,Manash Deka,Silchar,Assam,self-employed,20000,653,2025-07-26
+406,Emon Sharma,Guwahati,Assam,self-employed,63500,654,2025-07-13
+407,Bandita Bora,Hailakandi,Assam,salaried,43000,686,2025-07-23
+408,Uma Das,Hailakandi,Assam,farmer,37000,720,2025-07-01
+409,Lakhi Bora,Shillong,Meghalaya,salaried,22500,725,2025-07-04
+410,Debajit Ahmed,Udaipur,Tripura,self-employed,25000,714,2025-07-03
+411,Ananya Saikia,Siliguri,West Bengal,salaried,23000,,2025-07-11
+412,Tanvi Lyngdoh,Nalbari,Assam,student,16500,635,2025-07-10
+413,Kabita Paul,Guwahati,Assam,salaried,23000,815,2025-07-23
+414,Wasim Nath,Guwahati,Assam,salaried,30500,809,2025-07-02
+415,Wasim Dutta,Jorhat,Assam,student,47000,722,2025-07-03
+416,Pallabi Sharma,Shillong,Meghalaya,self-employed,29500,,2025-07-11
+417,Mousumi Gogoi,Jorhat,Assam,salaried,21000,720,2025-07-18
+418,Debajit Nath,Tezpur,Assam,salaried,26500,697,2025-07-10
+419,Farhan Sharma,Biswanath,Assam,farmer,33500,691,2025-08-18
+420,Dorothy Kalita,Tezpur,Assam,salaried,14000,721,2025-08-09
+421,Mousumi Saikia,Silchar,Assam,salaried,12500,860,2025-08-20
+422,Sabina Singha,Jorhat,Assam,salaried,15000,614,2025-08-25
+423,Jyoti Ahmed,Shillong,Meghalaya,farmer,31500,659,2025-08-01
+424,Pranab Deka,Shillong,Meghalaya,salaried,42500,809,2025-08-07
+425,Imran Barman,Tezpur,Assam,salaried,30500,767,2025-08-18
+426,Imran Choudhury,Tezpur,Assam,self-employed,17500,687,2025-08-19
+427,Dorothy Rai,Shillong,Meghalaya,self-employed,21000,732,2025-08-02
+428,Uma Nath,Tezpur,Assam,salaried,27000,727,2025-08-15
+429,Ishaan Boro,Silchar,Assam,salaried,36500,698,2025-08-09
+430,Chandan Deka,Siliguri,West Bengal,self-employed,33500,744,2025-08-13
+431,Hiren Lyngdoh,Guwahati,Assam,salaried,29000,679,2025-08-08
+432,Sabina Rai,Udaipur,Tripura,farmer,49000,778,2025-08-06
+433,Chandan Medhi,Guwahati,Assam,self-employed,25000,720,2025-08-11
+434,Wasim Deka,Guwahati,Assam,salaried,56000,738,2025-08-02
+435,Ovi Debbarma,Guwahati,Assam,student,25000,702,2025-08-05
+436,Debajit Boro,Agartala,Tripura,self-employed,19500,775,2025-08-25
+437,Bhaskar Lyngdoh,Shillong,Meghalaya,salaried,32500,691,2025-08-23
+438,Uma Dutta,Guwahati,Assam,salaried,19500,655,2025-08-03
+439,Violina Choudhury,Siliguri,West Bengal,salaried,29500,729,2025-08-18
+440,Ovi Singha,Tezpur,Assam,farmer,14500,643,2025-08-24
+441,Hiren Tamang,Guwahati,Assam,self-employed,22000,705,2025-08-19
+442,Subir Choudhury,Jalpaiguri,West Bengal,salaried,29500,,2025-08-10
+443,Imran Gogoi,Jorhat,Assam,self-employed,19000,700,2025-08-21
+444,Pranab Gogoi,Jorhat,Assam,salaried,21000,,2025-08-01
+445,Tapan Kalita,Guwahati,Assam,salaried,55500,706,2025-08-24
+446,Pallabi Choudhury,Jalpaiguri,West Bengal,self-employed,13500,693,2025-08-18
+447,Wasim Boro,Udaipur,Tripura,self-employed,18000,735,2025-08-08
+448,Violina Boro,Udaipur,Tripura,self-employed,18500,754,2025-08-23
+449,Jahnavi Gogoi,Jalpaiguri,West Bengal,salaried,34000,732,2025-08-26
+450,Manash Paul,Guwahati,Assam,salaried,34500,716,2025-08-20
+451,Uma Boro,Guwahati,Assam,self-employed,15500,702,2025-08-22
+452,Rituraj Choudhury,Siliguri,West Bengal,self-employed,22000,689,2025-08-03
+453,Mousumi Barman,Nalbari,Assam,salaried,30500,663,2025-08-12
+454,Jahnavi Roy,Guwahati,Assam,salaried,44000,723,2025-08-19
+455,Ovi Debbarma,Siliguri,West Bengal,salaried,17000,731,2025-08-05
+456,Wasim Das,Nalbari,Assam,student,24000,777,2025-08-04
+457,Tanvi Singha,Siliguri,West Bengal,self-employed,22000,739,2025-08-09
+458,Himangshu Choudhury,Hailakandi,Assam,self-employed,20000,770,2025-08-22
+459,Pranab Tamang,Siliguri,West Bengal,self-employed,18500,770,2025-08-04
+460,Nayan Debbarma,Nalbari,Assam,farmer,19000,750,2025-08-21
+461,Ananya Rai,Udaipur,Tripura,salaried,40000,589,2025-08-12
+462,Ishaan Kalita,Guwahati,Assam,salaried,16500,685,2025-08-27
+463,Lakhi Gogoi,Hailakandi,Assam,salaried,47500,742,2025-08-25
+464,Pranab Dutta,Jorhat,Assam,salaried,32500,679,2025-08-07
+465,Ovi Paul,Agartala,Tripura,student,16000,660,2025-08-07
+466,Ananya Gogoi,Guwahati,Assam,self-employed,27000,761,2025-08-01
+467,Sabina Roy,Jalpaiguri,West Bengal,self-employed,22000,685,2025-08-21
+468,Bikash Kalita,Guwahati,Assam,farmer,17500,685,2025-08-05
+469,Dorothy Boro,Agartala,Tripura,salaried,17000,596,2025-08-04
+470,Imran Barman,Agartala,Tripura,salaried,43000,684,2025-08-04
+471,Pranab Paul,Shillong,Meghalaya,farmer,26000,735,2025-08-12
+472,Farhan Nath,Guwahati,Assam,salaried,25500,719,2025-08-16
+473,Ananya Saikia,Guwahati,Assam,self-employed,15500,699,2025-08-18
+474,Kaushik Nath,Shillong,Meghalaya,salaried,33000,730,2025-08-24
+475,Jyoti Paul,Shillong,Meghalaya,self-employed,31500,656,2025-08-24
+476,Kaushik Dutta,Guwahati,Assam,salaried,34500,705,2025-08-16
+477,Wasim Saikia,Silchar,Assam,salaried,17000,650,2025-08-19
+478,Dipika Sharma,Sivasagar,Assam,salaried,25500,749,2025-08-21
+479,Bhaskar Medhi,Shillong,Meghalaya,farmer,22000,701,2025-08-04
+480,Manash Ahmed,Silchar,Assam,salaried,18000,717,2025-08-01
+481,Ovi Das,Shillong,Meghalaya,salaried,37000,696,2025-08-07
+482,Emon Ahmed,Agartala,Tripura,student,27500,713,2025-08-14
+483,Rekha Medhi,Guwahati,Assam,farmer,21500,783,2025-08-16
+484,Lakhi Saikia,Guwahati,Assam,self-employed,28000,721,2025-08-03
+485,Ovi Ahmed,Siliguri,West Bengal,salaried,19000,823,2025-08-20
+486,Ananya Medhi,Jorhat,Assam,student,35000,711,2025-09-15
+487,Pallabi Gogoi,Guwahati,Assam,self-employed,21500,627,2025-09-12
+488,Rituraj Nath,Jorhat,Assam,self-employed,22000,719,2025-09-01
+489,Kaushik Ahmed,Jorhat,Assam,salaried,13000,719,2025-09-16
+490,Kaushik Barman,Jorhat,Assam,self-employed,25500,758,2025-09-21
+491,Rituraj Rai,Udaipur,Tripura,student,21500,720,2025-09-06
+492,Ovi Paul,Shillong,Meghalaya,salaried,20500,673,2025-09-10
+493,Debajit Boro,Agartala,Tripura,salaried,33500,703,2025-09-16
+494,Ananya Saikia,Jorhat,Assam,farmer,45000,711,2025-09-08
+495,Imran Tamang,Biswanath,Assam,salaried,24000,709,2025-09-24
+496,Ovi Boro,Jalpaiguri,West Bengal,salaried,18500,751,2025-09-18
+497,Lakhi Kalita,Sivasagar,Assam,farmer,54500,637,2025-09-17
+498,Bhaskar Hazarika,Biswanath,Assam,self-employed,61500,663,2025-09-26
+499,Dipika Bora,Guwahati,Assam,farmer,29500,719,2025-09-11
+500,Violina Singha,Guwahati,Assam,self-employed,34500,738,2025-09-10
+501,Bhaskar Deka,Agartala,Tripura,self-employed,21500,691,2025-09-14
+502,Manash Nath,Nalbari,Assam,salaried,40500,654,2025-09-21
+503,Yamini Dutta,Silchar,Assam,self-employed,28500,816,2025-09-09
+504,Debajit Kalita,Siliguri,West Bengal,salaried,41000,699,2025-09-09
+505,Yamini Paul,Shillong,Meghalaya,self-employed,25000,649,2025-09-11
+506,Bhaskar Singha,Nongpoh,Meghalaya,student,42000,695,2025-09-17
+507,Himangshu Gogoi,Guwahati,Assam,salaried,43000,723,2025-09-25
+508,Tanvi Deka,Nongpoh,Meghalaya,farmer,21000,792,2025-09-11
+509,Gitika Singha,Siliguri,West Bengal,farmer,30500,644,2025-09-07
+510,Rituraj Gogoi,Agartala,Tripura,salaried,27500,626,2025-09-14
+511,Pranab Kalita,Jorhat,Assam,self-employed,24000,758,2025-09-18
+512,Dorothy Deka,Tezpur,Assam,self-employed,35000,769,2025-09-15
+513,Kaushik Singha,Silchar,Assam,farmer,12500,682,2025-09-14
+514,Mousumi Tamang,Sivasagar,Assam,salaried,42000,713,2025-09-27
+515,Subir Kalita,Shillong,Meghalaya,salaried,25500,702,2025-09-18
+516,Rekha Paul,Hailakandi,Assam,self-employed,23000,735,2025-09-01
+517,Dorothy Deka,Guwahati,Assam,farmer,60500,771,2025-09-04
+518,Debajit Lyngdoh,Guwahati,Assam,self-employed,34000,728,2025-09-24
+519,Debajit Dutta,Jalpaiguri,West Bengal,salaried,18500,674,2025-09-23
+520,Kaushik Medhi,Shillong,Meghalaya,self-employed,21500,744,2025-09-15
+521,Bandita Tamang,Jalpaiguri,West Bengal,salaried,19500,755,2025-09-05
+522,Dipika Saikia,Jorhat,Assam,self-employed,19500,731,2025-09-07
+523,Arup Boro,Tezpur,Assam,self-employed,19000,635,2025-09-27
+524,Wasim Bora,Tezpur,Assam,salaried,24500,672,2025-09-22
+525,Farhan Dutta,Siliguri,West Bengal,farmer,21000,592,2025-09-21
+526,Violina Sharma,Tezpur,Assam,self-employed,24000,663,2025-09-10
+527,Jyoti Roy,Guwahati,Assam,student,42000,745,2025-09-14
+528,Emon Medhi,Siliguri,West Bengal,salaried,25000,688,2025-09-10
+529,Farhan Nath,Tezpur,Assam,salaried,14000,690,2025-09-27
+530,Tapan Choudhury,Siliguri,West Bengal,student,43000,752,2025-09-01
+531,Tapan Tamang,Siliguri,West Bengal,salaried,22500,706,2025-09-23
+532,Pallabi Sharma,Shillong,Meghalaya,salaried,55000,682,2025-09-20
+533,Bikash Rai,Siliguri,West Bengal,salaried,28000,665,2025-09-21
+534,Gitika Nath,Biswanath,Assam,salaried,21000,719,2025-09-25
+535,Imran Boro,Silchar,Assam,salaried,23000,729,2025-09-13
+536,Rituraj Debbarma,Hailakandi,Assam,self-employed,17000,732,2025-09-02
+537,Gitika Singha,Guwahati,Assam,farmer,17000,709,2025-09-01
+538,Subir Kalita,Siliguri,West Bengal,salaried,36500,702,2025-09-04
+539,Uma Gogoi,Guwahati,Assam,salaried,30500,672,2025-09-18
+540,Gitika Nath,Tezpur,Assam,salaried,20000,648,2025-09-22
+541,Pallabi Sharma,Tezpur,Assam,salaried,18000,733,2025-09-08
+542,Dorothy Barman,Shillong,Meghalaya,self-employed,28000,713,2025-09-23
+543,Karishma Das,Agartala,Tripura,salaried,37000,775,2025-09-07
+544,Zubin Debbarma,Hailakandi,Assam,self-employed,31500,716,2025-09-25
+545,Hiren Rai,Guwahati,Assam,self-employed,20500,733,2025-09-15
+546,Ovi Bora,Agartala,Tripura,salaried,18000,739,2025-09-13
+547,Kaushik Kalita,Udaipur,Tripura,salaried,48000,783,2025-09-08
+548,Violina Singha,Tezpur,Assam,salaried,35500,650,2025-09-09
+549,Imran Debbarma,Hailakandi,Assam,salaried,34500,793,2025-09-21
+550,Zubin Bora,Udaipur,Tripura,salaried,53500,723,2025-09-15
+551,Kaushik Dutta,Nalbari,Assam,self-employed,27500,676,2025-09-15
+552,Gitika Saikia,Jorhat,Assam,salaried,25000,751,2025-09-21
+553,Bhaskar Kalita,Silchar,Assam,salaried,20500,737,2025-09-26
+554,Yamini Singha,Nongpoh,Meghalaya,salaried,16500,836,2025-09-15
+555,Yamini Gogoi,Biswanath,Assam,self-employed,21500,724,2025-09-25
+556,Karishma Roy,Guwahati,Assam,self-employed,15500,680,2025-10-02
+557,Yamini Paul,Agartala,Tripura,salaried,15500,786,2025-10-04
+558,Tanvi Medhi,Hailakandi,Assam,student,14000,781,2025-10-07
+559,Bandita Saikia,Siliguri,West Bengal,salaried,17000,609,2025-10-12
+560,Mousumi Debbarma,Silchar,Assam,salaried,18000,682,2025-10-12
+561,Nayan Hazarika,Silchar,Assam,student,17500,689,2025-10-02
+562,Debajit Medhi,Guwahati,Assam,salaried,58000,777,2025-10-18
+563,Yamini Kalita,Shillong,Meghalaya,salaried,30000,,2025-10-02
+564,Tanvi Deka,Tezpur,Assam,salaried,28000,783,2025-10-21
+565,Sabina Das,Guwahati,Assam,salaried,29000,656,2025-10-15
+566,Kabita Rai,Jorhat,Assam,salaried,18500,715,2025-10-14
+567,Bhaskar Gogoi,Guwahati,Assam,salaried,24000,619,2025-10-16
+568,Rituraj Boro,Guwahati,Assam,self-employed,31500,648,2025-10-21
+569,Bandita Lyngdoh,Siliguri,West Bengal,salaried,26500,743,2025-10-19
+570,Pallabi Choudhury,Nalbari,Assam,student,27500,,2025-10-10
+571,Bhaskar Das,Hailakandi,Assam,self-employed,28500,,2025-10-26
+572,Subir Saikia,Shillong,Meghalaya,self-employed,17500,697,2025-10-16
+573,Farhan Boro,Guwahati,Assam,self-employed,47000,715,2025-10-01
+574,Wasim Roy,Siliguri,West Bengal,salaried,22000,776,2025-10-23
+575,Rekha Sharma,Siliguri,West Bengal,salaried,40000,693,2025-10-20
+576,Rekha Choudhury,Silchar,Assam,salaried,21500,664,2025-10-26
+577,Tapan Barman,Hailakandi,Assam,salaried,25500,718,2025-10-01
+578,Chandan Saikia,Jorhat,Assam,self-employed,32500,689,2025-10-23
+579,Tapan Debbarma,Silchar,Assam,salaried,10000,794,2025-10-19
+580,Lakhi Hazarika,Guwahati,Assam,salaried,32500,684,2025-10-21
+581,Manash Bora,Siliguri,West Bengal,self-employed,22000,715,2025-10-26
+582,Nayan Das,Jorhat,Assam,salaried,17000,723,2025-10-10
+583,Debajit Ahmed,Agartala,Tripura,student,19000,708,2025-10-07
+584,Arup Lyngdoh,Siliguri,West Bengal,self-employed,24500,716,2025-10-18
+585,Violina Bora,Guwahati,Assam,farmer,43000,762,2025-10-07
+586,Bikash Ahmed,Guwahati,Assam,student,41500,669,2025-10-24
+587,Jahnavi Roy,Guwahati,Assam,student,17500,800,2025-10-07
+588,Rituraj Sharma,Nongpoh,Meghalaya,salaried,25000,754,2025-10-24
+589,Ananya Tamang,Jorhat,Assam,self-employed,21500,643,2025-10-13
+590,Tapan Das,Jalpaiguri,West Bengal,salaried,40000,758,2025-10-17
+591,Jahnavi Deka,Jorhat,Assam,farmer,27500,860,2025-10-22
+592,Yamini Singha,Tezpur,Assam,farmer,14000,783,2025-10-09
+593,Zubin Dutta,Tezpur,Assam,self-employed,29000,726,2025-10-06
+594,Rituraj Hazarika,Siliguri,West Bengal,salaried,20000,617,2025-10-02
+595,Jahnavi Dutta,Guwahati,Assam,student,33000,661,2025-10-18
+596,Mousumi Gogoi,Guwahati,Assam,salaried,19000,737,2025-10-16
+597,Bikash Rai,Guwahati,Assam,self-employed,23500,739,2025-10-01
+598,Ananya Das,Biswanath,Assam,self-employed,9500,646,2025-10-27
+599,Himangshu Tamang,Agartala,Tripura,self-employed,31500,780,2025-10-25
+600,Bhaskar Singha,Jorhat,Assam,salaried,33500,753,2025-10-10
+601,Ishaan Lyngdoh,Jorhat,Assam,self-employed,33500,763,2025-10-05
+602,Arup Bora,Guwahati,Assam,salaried,30500,650,2025-10-07
+603,Violina Tamang,Silchar,Assam,student,32500,664,2025-10-13
+604,Hiren Hazarika,Jorhat,Assam,salaried,33000,714,2025-10-19
+605,Uma Dutta,Guwahati,Assam,salaried,22000,749,2025-10-15
+606,Ovi Paul,Silchar,Assam,student,18500,694,2025-10-03
+607,Arup Barman,Guwahati,Assam,salaried,30000,719,2025-10-09
+608,Zubin Rai,Guwahati,Assam,salaried,30000,666,2025-10-14
+609,Dorothy Das,Shillong,Meghalaya,salaried,22000,683,2025-10-03
+610,Himangshu Hazarika,Udaipur,Tripura,student,14000,667,2025-10-14
+611,Pallabi Ahmed,Guwahati,Assam,salaried,16000,675,2025-10-14
+612,Ananya Tamang,Guwahati,Assam,farmer,18500,621,2025-10-09
+613,Chandan Lyngdoh,Jorhat,Assam,self-employed,43000,725,2025-10-02
+614,Dorothy Rai,Agartala,Tripura,salaried,21500,653,2025-10-04
+615,Jahnavi Ahmed,Shillong,Meghalaya,salaried,23000,705,2025-10-16
+616,Violina Medhi,Siliguri,West Bengal,farmer,18500,803,2025-10-06
+617,Bikash Hazarika,Jorhat,Assam,salaried,20000,715,2025-10-02
+618,Pallabi Kalita,Nalbari,Assam,farmer,39500,827,2025-10-05
+619,Emon Ahmed,Silchar,Assam,self-employed,30500,,2025-10-15
+620,Bhaskar Rai,Agartala,Tripura,salaried,49500,636,2025-10-23
+621,Subir Boro,Tezpur,Assam,salaried,18500,723,2025-10-06
+622,Ananya Singha,Shillong,Meghalaya,salaried,48500,676,2025-10-16
+623,Himangshu Boro,Shillong,Meghalaya,student,25500,734,2025-10-09
+624,Sabina Barman,Agartala,Tripura,self-employed,20500,589,2025-10-13
+625,Manash Ahmed,Shillong,Meghalaya,salaried,30000,687,2025-10-17
+626,Mousumi Tamang,Silchar,Assam,student,39000,688,2025-10-18
+627,Rituraj Choudhury,Guwahati,Assam,self-employed,40500,626,2025-10-16
+628,Chandan Roy,Jalpaiguri,West Bengal,farmer,31000,,2025-10-07
+629,Gitika Das,Agartala,Tripura,salaried,14000,689,2025-10-07
+630,Nayan Debbarma,Guwahati,Assam,self-employed,35000,696,2025-10-18
+631,Pranab Choudhury,Hailakandi,Assam,salaried,37000,779,2025-10-07
+632,Nitu Saikia,Tezpur,Assam,salaried,43500,680,2025-10-16
+633,Ananya Hazarika,Tezpur,Assam,salaried,25000,850,2025-10-02
+634,Rekha Deka,Guwahati,Assam,salaried,26500,676,2025-10-11
+635,Bandita Dutta,Jorhat,Assam,salaried,34500,687,2025-10-12
+636,Ishaan Hazarika,Nalbari,Assam,salaried,26500,732,2025-10-10
+637,Ovi Boro,Sivasagar,Assam,self-employed,21000,671,2025-10-10
+638,Lakhi Choudhury,Guwahati,Assam,farmer,21500,656,2025-10-05
+639,Pranab Dutta,Shillong,Meghalaya,student,26500,707,2025-10-16
+640,Rituraj Rai,Shillong,Meghalaya,farmer,23000,,2025-10-20
+641,Tapan Deka,Tezpur,Assam,salaried,17500,712,2025-10-03
+642,Kabita Barman,Tezpur,Assam,salaried,22000,760,2025-11-19
+643,Arup Choudhury,Silchar,Assam,self-employed,12000,745,2025-11-11
+644,Emon Roy,Guwahati,Assam,salaried,14500,728,2025-11-11
+645,Dorothy Saikia,Siliguri,West Bengal,salaried,13500,693,2025-11-16
+646,Himangshu Kalita,Tezpur,Assam,self-employed,32500,734,2025-11-10
+647,Dipika Singha,Guwahati,Assam,salaried,28000,667,2025-11-13
+648,Chandan Barman,Shillong,Meghalaya,farmer,33500,719,2025-11-15
+649,Imran Nath,Guwahati,Assam,salaried,13500,568,2025-11-19
+650,Kaushik Saikia,Siliguri,West Bengal,self-employed,26000,702,2025-11-20
+651,Uma Debbarma,Guwahati,Assam,farmer,61000,719,2025-11-06
+652,Bandita Ahmed,Jorhat,Assam,student,16500,680,2025-11-23
+653,Yamini Sharma,Guwahati,Assam,self-employed,24000,,2025-11-03
+654,Ananya Sharma,Nalbari,Assam,student,33000,739,2025-11-14
+655,Bhaskar Paul,Jorhat,Assam,salaried,22500,723,2025-11-26
+656,Farhan Saikia,Siliguri,West Bengal,farmer,25500,679,2025-11-27
+657,Pranab Saikia,Jorhat,Assam,salaried,33500,732,2025-11-07
+658,Debajit Ahmed,Silchar,Assam,farmer,17500,728,2025-11-09
+659,Nitu Deka,Nalbari,Assam,self-employed,28500,698,2025-11-26
+660,Farhan Bora,Guwahati,Assam,self-employed,15500,631,2025-11-09
+661,Kaushik Paul,Silchar,Assam,self-employed,16500,673,2025-11-16
+662,Tapan Sharma,Guwahati,Assam,self-employed,31500,765,2025-11-03
+663,Ishaan Deka,Hailakandi,Assam,self-employed,63000,,2025-11-23
+664,Gitika Singha,Agartala,Tripura,student,23500,807,2025-11-22
+665,Farhan Debbarma,Siliguri,West Bengal,salaried,7500,717,2025-11-25
+666,Chandan Roy,Nalbari,Assam,self-employed,18000,661,2025-11-24
+667,Violina Medhi,Jorhat,Assam,self-employed,42000,677,2025-11-26
+668,Bikash Choudhury,Silchar,Assam,self-employed,24000,734,2025-11-17
+669,Kabita Boro,Agartala,Tripura,self-employed,34000,713,2025-11-17
+670,Yamini Nath,Udaipur,Tripura,salaried,22500,795,2025-11-27
+671,Karishma Boro,Agartala,Tripura,self-employed,12000,728,2025-11-14
+672,Himangshu Das,Guwahati,Assam,salaried,23000,764,2025-11-16
+673,Nayan Kalita,Guwahati,Assam,farmer,39000,762,2025-11-08
+674,Ovi Medhi,Jalpaiguri,West Bengal,salaried,34000,748,2025-11-24
+675,Kaushik Ahmed,Siliguri,West Bengal,self-employed,20000,700,2025-11-25
+676,Tapan Bora,Tezpur,Assam,salaried,34500,559,2025-11-16
+677,Mousumi Deka,Nongpoh,Meghalaya,self-employed,26500,741,2025-11-06
+678,Pranab Barman,Guwahati,Assam,salaried,59000,720,2025-11-20
+679,Bhaskar Choudhury,Jalpaiguri,West Bengal,self-employed,23000,732,2025-11-16
+680,Dorothy Tamang,Guwahati,Assam,salaried,38500,672,2025-11-18
+681,Himangshu Rai,Jalpaiguri,West Bengal,self-employed,18000,735,2025-11-23
+682,Hiren Nath,Siliguri,West Bengal,farmer,39500,756,2025-11-15
+683,Pallabi Tamang,Guwahati,Assam,salaried,14500,691,2025-11-21
+684,Ananya Gogoi,Jalpaiguri,West Bengal,self-employed,32500,691,2025-11-27
+685,Emon Rai,Jorhat,Assam,self-employed,17000,706,2025-11-12
+686,Sabina Boro,Jorhat,Assam,salaried,24000,739,2025-11-16
+687,Rituraj Singha,Siliguri,West Bengal,salaried,36500,714,2025-11-15
+688,Lakhi Kalita,Shillong,Meghalaya,self-employed,41000,745,2025-11-02
+689,Ovi Roy,Guwahati,Assam,salaried,36500,677,2025-11-22
+690,Dipika Deka,Silchar,Assam,salaried,36500,626,2025-11-14
+691,Emon Tamang,Guwahati,Assam,salaried,33000,703,2025-11-02
+692,Ovi Roy,Jorhat,Assam,self-employed,35000,618,2025-11-13
+693,Nayan Choudhury,Guwahati,Assam,salaried,30000,746,2025-11-17
+694,Nitu Paul,Shillong,Meghalaya,salaried,35500,675,2025-11-21
+695,Violina Ahmed,Guwahati,Assam,self-employed,60500,732,2025-11-17
+696,Pranab Paul,Jorhat,Assam,student,18000,651,2025-11-14
+697,Karishma Boro,Silchar,Assam,salaried,57500,711,2025-11-24
+698,Rituraj Rai,Agartala,Tripura,salaried,23500,716,2025-11-14
+699,Zubin Medhi,Guwahati,Assam,salaried,20500,666,2025-11-25
+700,Gitika Choudhury,Silchar,Assam,self-employed,30500,683,2025-11-25
+701,Pallabi Deka,Guwahati,Assam,salaried,14000,779,2025-11-21
+702,Ovi Barman,Silchar,Assam,student,13000,732,2025-11-06
+703,Rekha Kalita,Guwahati,Assam,self-employed,28000,784,2025-11-03
+704,Tapan Tamang,Agartala,Tripura,salaried,38500,,2025-11-09
+705,Karishma Roy,Tezpur,Assam,self-employed,24000,708,2025-11-06
+706,Rekha Rai,Sivasagar,Assam,self-employed,18500,822,2025-11-03
+707,Hiren Choudhury,Nalbari,Assam,farmer,23500,744,2025-11-02
+708,Rituraj Debbarma,Silchar,Assam,salaried,32000,703,2025-11-11
+709,Manash Lyngdoh,Guwahati,Assam,salaried,25500,733,2025-11-15
+710,Jyoti Debbarma,Tezpur,Assam,self-employed,15500,664,2025-11-23
+711,Tapan Singha,Shillong,Meghalaya,salaried,29000,630,2025-11-16
+712,Tapan Barman,Jorhat,Assam,salaried,20500,738,2025-11-09
+713,Kabita Saikia,Shillong,Meghalaya,self-employed,26000,633,2025-11-19
+714,Mousumi Hazarika,Nalbari,Assam,self-employed,23500,683,2025-11-15
+715,Dipika Debbarma,Shillong,Meghalaya,self-employed,30000,672,2025-12-07
+716,Farhan Saikia,Guwahati,Assam,self-employed,38000,701,2025-12-14
+717,Ovi Nath,Silchar,Assam,salaried,28000,668,2025-12-14
+718,Emon Gogoi,Jorhat,Assam,farmer,41500,806,2025-12-04
+719,Wasim Deka,Shillong,Meghalaya,student,18500,738,2025-12-13
+720,Ananya Bora,Guwahati,Assam,self-employed,18500,711,2025-12-12
+721,Nayan Deka,Tezpur,Assam,salaried,31500,697,2025-12-16
+722,Ishaan Hazarika,Siliguri,West Bengal,self-employed,18000,645,2025-12-11
+723,Gitika Tamang,Tezpur,Assam,self-employed,19000,624,2025-12-10
+724,Rekha Gogoi,Guwahati,Assam,self-employed,20500,706,2025-12-14
+725,Imran Das,Shillong,Meghalaya,salaried,36000,772,2025-12-05
+726,Kaushik Rai,Sivasagar,Assam,salaried,25000,653,2025-12-11
+727,Pranab Sharma,Jorhat,Assam,self-employed,25500,681,2025-12-25
+728,Zubin Deka,Tezpur,Assam,salaried,19000,,2025-12-09
+729,Sabina Tamang,Udaipur,Tripura,farmer,24000,706,2025-12-26
+730,Jyoti Ahmed,Siliguri,West Bengal,salaried,18500,744,2025-12-22
+731,Pallabi Tamang,Guwahati,Assam,salaried,16500,654,2025-12-15
+732,Himangshu Saikia,Guwahati,Assam,salaried,16000,639,2025-12-19
+733,Jahnavi Singha,Guwahati,Assam,salaried,46500,659,2025-12-11
+734,Manash Roy,Guwahati,Assam,self-employed,39500,717,2025-12-08
+735,Wasim Dutta,Guwahati,Assam,salaried,18500,732,2025-12-11
+736,Yamini Lyngdoh,Guwahati,Assam,farmer,21500,668,2025-12-05
+737,Rekha Singha,Hailakandi,Assam,farmer,25000,767,2025-12-07
+738,Hiren Debbarma,Guwahati,Assam,salaried,18500,723,2025-12-08
+739,Subir Sharma,Guwahati,Assam,self-employed,36500,696,2025-12-14
+740,Bhaskar Das,Silchar,Assam,salaried,44000,666,2025-12-10
+741,Ananya Singha,Siliguri,West Bengal,salaried,12500,707,2025-12-06
+742,Tanvi Das,Guwahati,Assam,farmer,41000,,2025-12-18
+743,Bikash Debbarma,Guwahati,Assam,salaried,17000,748,2025-12-27
+744,Nitu Ahmed,Guwahati,Assam,salaried,22000,706,2025-12-23
+745,Pranab Roy,Jorhat,Assam,salaried,34000,712,2025-12-07
+746,Hiren Saikia,Silchar,Assam,self-employed,17000,,2025-12-15
+747,Wasim Lyngdoh,Nalbari,Assam,farmer,21000,729,2025-12-25
+748,Sabina Tamang,Agartala,Tripura,self-employed,18000,730,2025-12-27
+749,Rekha Sharma,Guwahati,Assam,student,17000,720,2025-12-14
+750,Kaushik Kalita,Shillong,Meghalaya,self-employed,37500,717,2025-12-27
+751,Dorothy Deka,Guwahati,Assam,salaried,40500,728,2025-12-10
+752,Manash Choudhury,Siliguri,West Bengal,salaried,15500,683,2025-12-19
+753,Ishaan Deka,Hailakandi,Assam,self-employed,38500,681,2025-12-18
+754,Uma Dutta,Siliguri,West Bengal,salaried,54000,754,2025-12-08
+755,Dorothy Gogoi,Siliguri,West Bengal,salaried,28500,701,2025-12-16
+756,Pranab Kalita,Silchar,Assam,self-employed,16000,711,2025-12-02
+757,Ovi Sharma,Agartala,Tripura,salaried,25000,811,2025-12-22
+758,Mousumi Lyngdoh,Udaipur,Tripura,self-employed,17500,732,2025-12-14
+759,Subir Choudhury,Shillong,Meghalaya,salaried,12500,676,2025-12-03
+760,Debajit Rai,Silchar,Assam,salaried,25500,714,2025-12-25
+761,Manash Roy,Siliguri,West Bengal,salaried,55000,804,2025-12-08
+762,Dorothy Choudhury,Jorhat,Assam,salaried,14500,680,2025-12-02
+763,Uma Tamang,Shillong,Meghalaya,salaried,12000,643,2025-12-01
+764,Debajit Choudhury,Agartala,Tripura,salaried,44000,661,2025-12-24
+765,Dipika Singha,Sivasagar,Assam,salaried,26000,666,2025-12-19
+766,Dipika Gogoi,Jorhat,Assam,salaried,25000,695,2025-12-07
+767,Bikash Sharma,Guwahati,Assam,self-employed,24500,763,2025-12-16
+768,Karishma Lyngdoh,Guwahati,Assam,salaried,40500,719,2025-12-25
+769,Kabita Debbarma,Nongpoh,Meghalaya,self-employed,25500,658,2025-12-20
+770,Zubin Das,Siliguri,West Bengal,farmer,19500,763,2025-12-18
+771,Nitu Roy,Guwahati,Assam,salaried,22000,754,2025-12-05
+772,Karishma Rai,Silchar,Assam,salaried,22500,715,2025-12-17
+773,Bandita Bora,Agartala,Tripura,self-employed,29500,664,2025-12-21
+774,Mousumi Choudhury,Silchar,Assam,salaried,32500,756,2025-12-16
+775,Jyoti Sharma,Jorhat,Assam,salaried,28000,688,2025-12-06
+776,Bandita Sharma,Siliguri,West Bengal,salaried,33000,774,2025-12-27
+777,Subir Barman,Agartala,Tripura,salaried,19000,685,2025-12-04
+778,Chandan Debbarma,Siliguri,West Bengal,self-employed,26000,723,2025-12-18
+779,Pranab Saikia,Guwahati,Assam,salaried,21000,677,2025-12-16
+780,Violina Das,Shillong,Meghalaya,salaried,20500,730,2025-12-09
+781,Chandan Rai,Jorhat,Assam,self-employed,26000,625,2025-12-15
+782,Bhaskar Bora,Guwahati,Assam,salaried,28000,751,2025-12-15
+783,Emon Medhi,Jorhat,Assam,self-employed,23000,789,2025-12-14
+784,Himangshu Deka,Agartala,Tripura,self-employed,42000,659,2025-12-22
+785,Ananya Boro,Jorhat,Assam,salaried,53500,773,2025-12-23
+786,Bandita Gogoi,Tezpur,Assam,salaried,26000,758,2025-12-04
+787,Jahnavi Rai,Guwahati,Assam,self-employed,32500,753,2025-12-07
+788,Yamini Saikia,Guwahati,Assam,self-employed,14500,714,2025-12-11
+789,Karishma Lyngdoh,Guwahati,Assam,farmer,37000,647,2025-12-02
+790,Lakhi Choudhury,Silchar,Assam,salaried,34000,738,2025-12-10
+791,Chandan Das,Agartala,Tripura,salaried,27500,809,2025-12-20
+792,Kabita Ahmed,Agartala,Tripura,self-employed,28500,772,2025-12-13
+793,Ananya Das,Tezpur,Assam,self-employed,36500,771,2025-12-04
+794,Zubin Sharma,Hailakandi,Assam,self-employed,33000,715,2025-12-03
+795,Kaushik Das,Nalbari,Assam,farmer,15000,657,2025-12-21
+796,Mousumi Hazarika,Silchar,Assam,salaried,29500,776,2026-01-04
+797,Hiren Ahmed,Siliguri,West Bengal,self-employed,37000,660,2026-01-25
+798,Chandan Barman,Shillong,Meghalaya,self-employed,40000,678,2026-01-21
+799,Gitika Kalita,Agartala,Tripura,salaried,33500,,2026-01-12
+800,Subir Barman,Siliguri,West Bengal,self-employed,38500,689,2026-01-24
+801,Hiren Singha,Guwahati,Assam,self-employed,20500,689,2026-01-03
+802,Yamini Saikia,Guwahati,Assam,salaried,44000,825,2026-01-06
+803,Rekha Gogoi,Nalbari,Assam,salaried,20500,697,2026-01-03
+804,Mousumi Saikia,Shillong,Meghalaya,self-employed,18500,705,2026-01-27
+805,Ishaan Dutta,Tezpur,Assam,salaried,13000,806,2026-01-07
+806,Jahnavi Ahmed,Guwahati,Assam,self-employed,18000,693,2026-01-10
+807,Debajit Hazarika,Shillong,Meghalaya,salaried,22500,716,2026-01-02
+808,Bandita Singha,Tezpur,Assam,farmer,28500,,2026-01-14
+809,Arup Singha,Shillong,Meghalaya,farmer,24000,751,2026-01-23
+810,Jyoti Boro,Guwahati,Assam,student,28000,627,2026-01-02
+811,Hiren Barman,Udaipur,Tripura,self-employed,11500,797,2026-01-03
+812,Sabina Gogoi,Shillong,Meghalaya,salaried,22500,615,2026-01-06
+813,Jahnavi Nath,Shillong,Meghalaya,farmer,12000,696,2026-01-09
+814,Wasim Roy,Hailakandi,Assam,self-employed,20000,612,2026-01-08
+815,Emon Lyngdoh,Jorhat,Assam,self-employed,13000,702,2026-01-15
+816,Tanvi Nath,Biswanath,Assam,farmer,27000,632,2026-01-23
+817,Bandita Hazarika,Jorhat,Assam,self-employed,32500,,2026-01-16
+818,Nitu Saikia,Siliguri,West Bengal,farmer,15500,710,2026-01-16
+819,Violina Dutta,Guwahati,Assam,salaried,19000,741,2026-01-10
+820,Bikash Ahmed,Guwahati,Assam,self-employed,14000,648,2026-01-18
+821,Mousumi Boro,Tezpur,Assam,farmer,17500,605,2026-01-12
+822,Ananya Sharma,Silchar,Assam,self-employed,20500,699,2026-01-06
+823,Violina Singha,Jalpaiguri,West Bengal,salaried,32000,695,2026-01-03
+824,Farhan Das,Guwahati,Assam,salaried,27500,692,2026-01-11
+825,Zubin Hazarika,Agartala,Tripura,salaried,36500,669,2026-01-25
+826,Mousumi Saikia,Guwahati,Assam,self-employed,29000,686,2026-01-22
+827,Jyoti Ahmed,Hailakandi,Assam,salaried,7000,773,2026-01-23
+828,Sabina Singha,Silchar,Assam,self-employed,25500,653,2026-01-11
+829,Karishma Nath,Jorhat,Assam,salaried,21500,709,2026-01-06
+830,Pranab Gogoi,Agartala,Tripura,salaried,17000,673,2026-01-12
+831,Zubin Tamang,Silchar,Assam,self-employed,30000,771,2026-01-16
+832,Nayan Paul,Udaipur,Tripura,farmer,16500,790,2026-01-13
+833,Ananya Nath,Hailakandi,Assam,self-employed,15500,764,2026-01-01
+834,Ovi Rai,Jalpaiguri,West Bengal,salaried,21000,724,2026-01-11
+835,Kaushik Bora,Jorhat,Assam,salaried,35500,690,2026-01-06
+836,Chandan Tamang,Tezpur,Assam,self-employed,27500,740,2026-01-23
+837,Pallabi Barman,Siliguri,West Bengal,salaried,28000,775,2026-01-23
+838,Emon Dutta,Silchar,Assam,self-employed,17000,,2026-01-14
+839,Debajit Saikia,Silchar,Assam,self-employed,14500,732,2026-01-14
+840,Karishma Medhi,Guwahati,Assam,salaried,21500,690,2026-01-22
+841,Kaushik Rai,Guwahati,Assam,farmer,20500,584,2026-01-04
+842,Manash Kalita,Guwahati,Assam,salaried,41000,825,2026-01-18
+843,Mousumi Singha,Agartala,Tripura,self-employed,29500,718,2026-01-11
+844,Karishma Lyngdoh,Guwahati,Assam,salaried,14500,707,2026-01-20
+845,Pallabi Rai,Siliguri,West Bengal,salaried,25000,752,2026-01-05
+846,Imran Saikia,Shillong,Meghalaya,salaried,49500,782,2026-01-02
+847,Tapan Paul,Hailakandi,Assam,salaried,23000,748,2026-01-04
+848,Sabina Roy,Shillong,Meghalaya,student,41000,722,2026-01-07
+849,Bikash Singha,Guwahati,Assam,salaried,32500,810,2026-01-11
+850,Rekha Dutta,Nongpoh,Meghalaya,self-employed,19500,,2026-01-15
+851,Mousumi Deka,Jalpaiguri,West Bengal,self-employed,38000,732,2026-01-10
+852,Zubin Paul,Sivasagar,Assam,salaried,19000,599,2026-01-01
+853,Kaushik Barman,Agartala,Tripura,self-employed,33500,694,2026-01-04
+854,Manash Nath,Hailakandi,Assam,salaried,21000,689,2026-01-01
+855,Rituraj Choudhury,Silchar,Assam,self-employed,23000,710,2026-01-05
+856,Bandita Paul,Guwahati,Assam,salaried,24000,681,2026-01-20
+857,Violina Choudhury,Siliguri,West Bengal,salaried,44500,846,2026-01-01
+858,Imran Das,Guwahati,Assam,salaried,29000,753,2026-01-11
+859,Imran Saikia,Guwahati,Assam,farmer,27500,,2026-01-14
+860,Nayan Kalita,Guwahati,Assam,salaried,21500,693,2026-01-19
+861,Nitu Rai,Jalpaiguri,West Bengal,farmer,21500,731,2026-01-19
+862,Uma Paul,Guwahati,Assam,self-employed,32000,711,2026-01-22
+863,Kabita Lyngdoh,Jorhat,Assam,self-employed,23000,667,2026-01-02
+864,Dipika Barman,Siliguri,West Bengal,student,40000,751,2026-01-21
+865,Lakhi Das,Jorhat,Assam,salaried,32500,730,2026-01-10
+866,Debajit Hazarika,Agartala,Tripura,self-employed,19000,770,2026-01-11
+867,Lakhi Dutta,Jorhat,Assam,salaried,14000,712,2026-01-26
+868,Bandita Boro,Siliguri,West Bengal,self-employed,25500,698,2026-01-11
+869,Kabita Ahmed,Guwahati,Assam,self-employed,24500,662,2026-01-25
+870,Violina Kalita,Agartala,Tripura,self-employed,23500,657,2026-01-12
+871,Mousumi Das,Siliguri,West Bengal,student,21500,710,2026-01-16
+872,Karishma Paul,Guwahati,Assam,self-employed,22000,706,2026-01-11
+873,Farhan Bora,Hailakandi,Assam,self-employed,17000,779,2026-01-18
+874,Pranab Gogoi,Guwahati,Assam,student,44000,720,2026-01-24
+875,Pallabi Bora,Guwahati,Assam,farmer,8000,641,2026-01-16
+876,Wasim Bora,Sivasagar,Assam,salaried,15000,746,2026-01-19
+877,Zubin Roy,Silchar,Assam,salaried,10000,682,2026-01-15
+878,Bikash Das,Jorhat,Assam,farmer,17000,601,2026-01-26
+879,Sabina Barman,Jorhat,Assam,student,36500,706,2026-02-22
+880,Uma Ahmed,Silchar,Assam,farmer,19000,675,2026-02-15
+881,Bikash Roy,Siliguri,West Bengal,student,21000,742,2026-02-24
+882,Dorothy Medhi,Tezpur,Assam,farmer,21000,691,2026-02-15
+883,Zubin Barman,Siliguri,West Bengal,self-employed,17500,617,2026-02-26
+884,Bandita Kalita,Jalpaiguri,West Bengal,salaried,35500,731,2026-02-22
+885,Himangshu Lyngdoh,Siliguri,West Bengal,salaried,10000,520,2026-02-26
+886,Arup Dutta,Guwahati,Assam,salaried,29000,685,2026-02-10
+887,Gitika Tamang,Siliguri,West Bengal,self-employed,22000,674,2026-02-21
+888,Rekha Nath,Siliguri,West Bengal,student,22500,762,2026-02-06
+889,Chandan Kalita,Silchar,Assam,farmer,22000,639,2026-02-17
+890,Kaushik Ahmed,Guwahati,Assam,salaried,13500,777,2026-02-20
+891,Jahnavi Sharma,Nalbari,Assam,farmer,24000,660,2026-02-14
+892,Dorothy Lyngdoh,Guwahati,Assam,salaried,25500,685,2026-02-18
+893,Yamini Paul,Guwahati,Assam,salaried,20000,601,2026-02-09
+894,Karishma Barman,Nalbari,Assam,self-employed,38000,698,2026-02-23
+895,Rituraj Singha,Tezpur,Assam,salaried,22000,679,2026-02-18
+896,Karishma Nath,Guwahati,Assam,self-employed,16000,677,2026-02-25
+897,Bikash Gogoi,Agartala,Tripura,farmer,25000,708,2026-02-13
+898,Nitu Singha,Silchar,Assam,farmer,27000,707,2026-02-12
+899,Bikash Paul,Guwahati,Assam,farmer,29000,657,2026-02-03
+900,Imran Ahmed,Nalbari,Assam,salaried,14500,751,2026-02-11
+901,Nayan Deka,Guwahati,Assam,salaried,34500,668,2026-02-12
+902,Mousumi Debbarma,Sivasagar,Assam,self-employed,14000,673,2026-02-13
+903,Rekha Medhi,Guwahati,Assam,student,19000,541,2026-02-20
+904,Ananya Ahmed,Agartala,Tripura,salaried,15000,720,2026-02-24
+905,Tapan Roy,Biswanath,Assam,salaried,39500,701,2026-02-27
+906,Rituraj Nath,Guwahati,Assam,self-employed,31500,760,2026-02-04
+907,Chandan Saikia,Shillong,Meghalaya,salaried,28000,754,2026-02-26
+908,Gitika Rai,Tezpur,Assam,salaried,30500,736,2026-02-27
+909,Farhan Rai,Sivasagar,Assam,self-employed,18000,701,2026-02-03
+910,Himangshu Bora,Nongpoh,Meghalaya,salaried,15000,720,2026-02-08
+911,Pranab Medhi,Silchar,Assam,student,33000,812,2026-02-25
+912,Himangshu Barman,Sivasagar,Assam,self-employed,13500,639,2026-02-07
+913,Karishma Bora,Guwahati,Assam,salaried,33500,788,2026-02-25
+914,Farhan Deka,Siliguri,West Bengal,self-employed,22500,702,2026-02-18
+915,Bikash Saikia,Jorhat,Assam,self-employed,17000,780,2026-02-04
+916,Pallabi Medhi,Agartala,Tripura,salaried,39000,675,2026-02-13
+917,Ovi Sharma,Udaipur,Tripura,self-employed,34000,737,2026-02-25
+918,Jahnavi Saikia,Jorhat,Assam,farmer,34500,708,2026-02-15
+919,Sabina Nath,Siliguri,West Bengal,self-employed,27000,651,2026-02-15
+920,Nitu Gogoi,Guwahati,Assam,salaried,62000,723,2026-02-01
+921,Violina Paul,Guwahati,Assam,self-employed,22000,699,2026-02-23
+922,Pallabi Roy,Guwahati,Assam,salaried,26000,810,2026-02-13
+923,Himangshu Gogoi,Silchar,Assam,salaried,32500,658,2026-02-26
+924,Lakhi Boro,Siliguri,West Bengal,salaried,21500,628,2026-02-18
+925,Tanvi Tamang,Silchar,Assam,salaried,55000,684,2026-02-13
+926,Bhaskar Singha,Shillong,Meghalaya,self-employed,17000,654,2026-02-23
+927,Nayan Das,Agartala,Tripura,self-employed,22000,713,2026-02-22
+928,Rekha Lyngdoh,Silchar,Assam,student,22500,660,2026-02-21
+929,Uma Lyngdoh,Silchar,Assam,self-employed,33500,765,2026-02-10
+930,Himangshu Hazarika,Jalpaiguri,West Bengal,student,25000,783,2026-02-13
+931,Tanvi Gogoi,Jorhat,Assam,salaried,35000,672,2026-02-20
+932,Violina Rai,Jorhat,Assam,salaried,23000,685,2026-02-27
+933,Rekha Nath,Shillong,Meghalaya,self-employed,39500,745,2026-02-10
+934,Nayan Medhi,Guwahati,Assam,student,20000,805,2026-02-04
+935,Nayan Das,Siliguri,West Bengal,self-employed,16000,649,2026-02-11
+936,Subir Lyngdoh,Jorhat,Assam,self-employed,14000,699,2026-02-07
+937,Rekha Gogoi,Guwahati,Assam,self-employed,22500,,2026-02-23
+938,Imran Das,Jorhat,Assam,salaried,45500,708,2026-02-05
+939,Dipika Saikia,Shillong,Meghalaya,student,19500,687,2026-02-01
+940,Nayan Roy,Silchar,Assam,farmer,33000,718,2026-02-07
+941,Bhaskar Gogoi,Jorhat,Assam,farmer,22500,696,2026-02-16
+942,Ovi Kalita,Tezpur,Assam,salaried,27500,630,2026-02-14
+943,Uma Boro,Guwahati,Assam,self-employed,49500,740,2026-02-10
+944,Bhaskar Ahmed,Siliguri,West Bengal,student,44500,741,2026-02-21
+945,Arup Roy,Guwahati,Assam,salaried,29500,607,2026-02-13
+946,Tapan Saikia,Tezpur,Assam,salaried,12500,606,2026-02-08
+947,Dorothy Tamang,Jorhat,Assam,self-employed,15000,719,2026-02-26
+948,Nitu Tamang,Guwahati,Assam,self-employed,21500,675,2026-02-04
+949,Bhaskar Gogoi,Tezpur,Assam,self-employed,47000,695,2026-02-06
+950,Gitika Ahmed,Guwahati,Assam,self-employed,19500,744,2026-02-17
+951,Karishma Bora,Sivasagar,Assam,salaried,46500,720,2026-02-04
+952,Mousumi Deka,Agartala,Tripura,salaried,44500,657,2026-02-08
+953,Zubin Sharma,Hailakandi,Assam,self-employed,25500,668,2026-02-01
+954,Ishaan Singha,Jorhat,Assam,salaried,20500,762,2026-02-06
+955,Tapan Ahmed,Nongpoh,Meghalaya,salaried,9000,803,2026-02-14
+956,Manash Sharma,Siliguri,West Bengal,salaried,27000,724,2026-03-27
+957,Dipika Choudhury,Guwahati,Assam,salaried,24500,673,2026-03-21
+958,Arup Medhi,Siliguri,West Bengal,salaried,23000,632,2026-03-04
+959,Karishma Tamang,Udaipur,Tripura,salaried,18000,,2026-03-24
+960,Himangshu Nath,Nalbari,Assam,salaried,16000,723,2026-03-27
+961,Dorothy Saikia,Shillong,Meghalaya,salaried,18500,729,2026-03-27
+962,Ishaan Gogoi,Shillong,Meghalaya,self-employed,30000,769,2026-03-01
+963,Ovi Dutta,Shillong,Meghalaya,salaried,41500,712,2026-03-12
+964,Bikash Tamang,Guwahati,Assam,self-employed,25500,777,2026-03-21
+965,Gitika Debbarma,Agartala,Tripura,salaried,14000,652,2026-03-21
+966,Sabina Sharma,Silchar,Assam,self-employed,25500,644,2026-03-02
+967,Ishaan Dutta,Shillong,Meghalaya,salaried,24500,732,2026-03-06
+968,Violina Deka,Guwahati,Assam,self-employed,35000,662,2026-03-14
+969,Tanvi Paul,Tezpur,Assam,salaried,34500,698,2026-03-25
+970,Bikash Lyngdoh,Nongpoh,Meghalaya,farmer,32500,612,2026-03-20
+971,Rituraj Nath,Guwahati,Assam,self-employed,36500,672,2026-03-20
+972,Bhaskar Saikia,Siliguri,West Bengal,self-employed,31500,603,2026-03-15
+973,Yamini Medhi,Shillong,Meghalaya,salaried,16500,743,2026-03-16
+974,Violina Tamang,Siliguri,West Bengal,salaried,22500,629,2026-03-08
+975,Rekha Choudhury,Shillong,Meghalaya,salaried,18000,750,2026-03-24
+976,Emon Kalita,Jorhat,Assam,salaried,28000,609,2026-03-06
+977,Ishaan Paul,Jorhat,Assam,student,45000,691,2026-03-07
+978,Manash Bora,Jorhat,Assam,farmer,24500,674,2026-03-06
+979,Farhan Boro,Tezpur,Assam,farmer,32000,741,2026-03-26
+980,Himangshu Singha,Biswanath,Assam,salaried,23500,690,2026-03-03
+981,Rituraj Roy,Agartala,Tripura,student,36000,698,2026-03-26
+982,Uma Tamang,Shillong,Meghalaya,self-employed,14000,577,2026-03-27
+983,Jyoti Ahmed,Jorhat,Assam,salaried,12000,648,2026-03-27
+984,Manash Nath,Guwahati,Assam,salaried,39000,721,2026-03-26
+985,Pranab Deka,Silchar,Assam,salaried,25500,684,2026-03-02
+986,Ananya Boro,Hailakandi,Assam,salaried,31500,689,2026-03-14
+987,Violina Boro,Hailakandi,Assam,salaried,47000,699,2026-03-27
+988,Jyoti Singha,Jorhat,Assam,salaried,25000,735,2026-03-23
+989,Kabita Saikia,Udaipur,Tripura,salaried,29000,768,2026-03-18
+990,Debajit Gogoi,Jorhat,Assam,salaried,20500,727,2026-03-12
+991,Uma Paul,Siliguri,West Bengal,self-employed,25000,745,2026-03-21
+992,Bandita Debbarma,Silchar,Assam,self-employed,53000,734,2026-03-06
+993,Ishaan Roy,Siliguri,West Bengal,self-employed,28000,710,2026-03-21
+994,Mousumi Medhi,Siliguri,West Bengal,farmer,18000,659,2026-03-05
+995,Uma Lyngdoh,Tezpur,Assam,salaried,27000,701,2026-03-10
+996,Imran Debbarma,Nongpoh,Meghalaya,salaried,23500,728,2026-03-13
+997,Nitu Debbarma,Silchar,Assam,self-employed,18500,688,2026-03-07
+998,Himangshu Saikia,Hailakandi,Assam,salaried,13000,,2026-03-24
+999,Yamini Singha,Agartala,Tripura,salaried,14000,750,2026-03-17
+1000,Wasim Deka,Jorhat,Assam,salaried,15000,638,2026-03-12
+1001,Himangshu Boro,Guwahati,Assam,self-employed,16500,750,2026-03-02
+1002,Sabina Bora,Shillong,Meghalaya,self-employed,33500,742,2026-03-04
+1003,Kabita Rai,Udaipur,Tripura,salaried,49500,730,2026-03-22
+1004,Yamini Saikia,Jorhat,Assam,salaried,31500,720,2026-03-21
+1005,Emon Kalita,Guwahati,Assam,farmer,28500,681,2026-03-21
+1006,Kaushik Sharma,Shillong,Meghalaya,self-employed,33500,675,2026-03-06
+1007,Ishaan Boro,Tezpur,Assam,salaried,13000,672,2026-03-16
+1008,Jyoti Sharma,Tezpur,Assam,salaried,23000,781,2026-03-05
+1009,Ovi Roy,Jorhat,Assam,self-employed,15500,682,2026-03-22
+1010,Mousumi Sharma,Jorhat,Assam,self-employed,26000,715,2026-03-25
+1011,Mousumi Bora,Guwahati,Assam,self-employed,30000,614,2026-03-08
+1012,Manash Deka,Biswanath,Assam,salaried,18000,759,2026-03-12
+1013,Wasim Kalita,Udaipur,Tripura,salaried,23500,706,2026-03-23
+1014,Lakhi Hazarika,Udaipur,Tripura,self-employed,32000,720,2026-03-07
+1015,Pallabi Dutta,Tezpur,Assam,farmer,31500,663,2026-03-10
+1016,Ananya Singha,Agartala,Tripura,salaried,13500,706,2026-03-20
+1017,Tapan Saikia,Guwahati,Assam,salaried,28500,663,2026-03-12
+1018,Kabita Hazarika,Siliguri,West Bengal,self-employed,15000,649,2026-03-04
+1019,Chandan Tamang,Agartala,Tripura,salaried,59000,702,2026-03-23
+1020,Kaushik Das,Siliguri,West Bengal,self-employed,25000,810,2026-03-18
+1021,Emon Hazarika,Jalpaiguri,West Bengal,self-employed,57500,715,2026-03-13
+1022,Bhaskar Singha,Nongpoh,Meghalaya,salaried,46500,699,2026-03-25
+1023,Manash Choudhury,Nalbari,Assam,self-employed,28500,812,2026-03-20
+1024,Ananya Ahmed,Tezpur,Assam,student,31500,,2026-03-16
+1025,Ovi Ahmed,Silchar,Assam,self-employed,18000,674,2026-03-27
+1026,Violina Lyngdoh,Silchar,Assam,self-employed,22500,592,2026-03-25
+1027,Yamini Bora,Hailakandi,Assam,self-employed,29500,766,2026-03-22
+1028,Zubin Saikia,Siliguri,West Bengal,self-employed,24000,654,2026-03-05
+1029,Debajit Lyngdoh,Shillong,Meghalaya,farmer,44000,674,2026-03-09
+1030,Pallabi Hazarika,Jalpaiguri,West Bengal,student,18500,767,2026-03-20
+1031,Bhaskar Barman,Nalbari,Assam,salaried,31000,,2026-03-14
+1032,Bandita Ahmed,Silchar,Assam,self-employed,17000,680,2026-03-15
+1033,Arup Kalita,Jalpaiguri,West Bengal,self-employed,22000,702,2026-03-27
+1034,Farhan Singha,Guwahati,Assam,salaried,46500,698,2026-03-20
+1035,Himangshu Ahmed,Siliguri,West Bengal,farmer,15500,691,2026-03-12
+1036,Karishma Barman,Shillong,Meghalaya,self-employed,20000,666,2026-03-01
+1037,Pallabi Saikia,Nongpoh,Meghalaya,self-employed,19500,720,2026-03-02
+1038,Dipika Bora,Shillong,Meghalaya,self-employed,27000,751,2026-03-11
+1039,Debajit Hazarika,Guwahati,Assam,self-employed,34500,714,2026-03-05
+1040,Lakhi Hazarika,Guwahati,Assam,self-employed,13000,691,2026-03-11
+1041,Farhan Roy,Agartala,Tripura,salaried,26500,749,2026-03-22
+1042,Dipika Singha,Nalbari,Assam,farmer,19500,693,2026-03-06
+1043,Manash Rai,Silchar,Assam,salaried,28500,734,2026-03-18
+1044,Violina Ahmed,Guwahati,Assam,salaried,14000,691,2026-03-10
+1045,Jahnavi Bora,Shillong,Meghalaya,self-employed,25500,612,2026-03-01
+1046,Tapan Gogoi,Tezpur,Assam,salaried,37000,669,2026-04-17
+1047,Subir Boro,Guwahati,Assam,salaried,46500,836,2026-04-02
+1048,Arup Saikia,Shillong,Meghalaya,salaried,29000,747,2026-04-20
+1049,Emon Lyngdoh,Jalpaiguri,West Bengal,farmer,38000,710,2026-04-24
+1050,Chandan Kalita,Shillong,Meghalaya,salaried,32000,655,2026-04-02
+1051,Sabina Ahmed,Siliguri,West Bengal,salaried,32500,675,2026-04-06
+1052,Sabina Tamang,Shillong,Meghalaya,salaried,31500,775,2026-04-06
+1053,Kabita Medhi,Jorhat,Assam,salaried,27000,650,2026-04-10
+1054,Rekha Tamang,Nalbari,Assam,salaried,15500,747,2026-04-10
+1055,Kaushik Lyngdoh,Guwahati,Assam,salaried,28500,620,2026-04-27
+1056,Imran Barman,Agartala,Tripura,student,28500,716,2026-04-14
+1057,Ananya Debbarma,Silchar,Assam,farmer,18000,692,2026-04-23
+1058,Ovi Medhi,Silchar,Assam,self-employed,39500,698,2026-04-01
+1059,Nitu Das,Jorhat,Assam,salaried,41000,676,2026-04-05
+1060,Wasim Gogoi,Guwahati,Assam,self-employed,21000,690,2026-04-10
+1061,Jyoti Dutta,Hailakandi,Assam,self-employed,21500,653,2026-04-01
+1062,Manash Choudhury,Nalbari,Assam,farmer,20000,684,2026-04-09
+1063,Lakhi Deka,Tezpur,Assam,salaried,21500,792,2026-04-07
+1064,Zubin Roy,Siliguri,West Bengal,salaried,16000,722,2026-04-10
+1065,Jyoti Dutta,Jorhat,Assam,farmer,21500,690,2026-04-11
+1066,Subir Medhi,Siliguri,West Bengal,self-employed,19500,669,2026-04-10
+1067,Violina Hazarika,Nalbari,Assam,self-employed,36000,753,2026-04-18
+1068,Rituraj Tamang,Nongpoh,Meghalaya,self-employed,20500,682,2026-04-02
+1069,Bandita Barman,Guwahati,Assam,self-employed,33000,714,2026-04-02
+1070,Ananya Barman,Shillong,Meghalaya,self-employed,33000,770,2026-04-06
+1071,Subir Hazarika,Sivasagar,Assam,farmer,30500,714,2026-04-24
+1072,Uma Debbarma,Shillong,Meghalaya,self-employed,17000,708,2026-04-07
+1073,Kaushik Saikia,Guwahati,Assam,self-employed,17000,706,2026-04-12
+1074,Gitika Saikia,Siliguri,West Bengal,salaried,18000,784,2026-04-24
+1075,Karishma Roy,Siliguri,West Bengal,self-employed,27500,584,2026-04-15
+1076,Wasim Gogoi,Shillong,Meghalaya,salaried,15500,665,2026-04-01
+1077,Lakhi Saikia,Guwahati,Assam,salaried,22000,835,2026-04-03
+1078,Jahnavi Saikia,Guwahati,Assam,salaried,46500,748,2026-04-09
+1079,Manash Roy,Guwahati,Assam,farmer,17000,668,2026-04-04
+1080,Mousumi Dutta,Shillong,Meghalaya,self-employed,31500,651,2026-04-02
+1081,Wasim Ahmed,Jalpaiguri,West Bengal,self-employed,18000,636,2026-04-14
+1082,Yamini Tamang,Tezpur,Assam,self-employed,29000,702,2026-04-21
+1083,Chandan Kalita,Agartala,Tripura,student,21000,791,2026-04-03
+1084,Himangshu Debbarma,Guwahati,Assam,self-employed,12000,686,2026-04-11
+1085,Imran Bora,Silchar,Assam,self-employed,40000,741,2026-04-15
+1086,Bandita Gogoi,Guwahati,Assam,salaried,21000,787,2026-04-01
+1087,Pallabi Deka,Jorhat,Assam,salaried,65500,703,2026-04-10
+1088,Himangshu Sharma,Agartala,Tripura,student,26500,718,2026-04-09
+1089,Pranab Ahmed,Shillong,Meghalaya,salaried,33000,712,2026-04-08
+1090,Manash Deka,Guwahati,Assam,salaried,11500,730,2026-04-17
+1091,Himangshu Debbarma,Siliguri,West Bengal,salaried,25000,860,2026-04-18
+1092,Tanvi Singha,Agartala,Tripura,salaried,23000,666,2026-04-13
+1093,Tapan Barman,Jorhat,Assam,self-employed,25000,656,2026-04-23
+1094,Uma Hazarika,Siliguri,West Bengal,salaried,19000,682,2026-04-03
+1095,Subir Saikia,Udaipur,Tripura,farmer,25000,770,2026-04-15
+1096,Subir Medhi,Siliguri,West Bengal,self-employed,27500,737,2026-04-06
+1097,Dorothy Kalita,Jorhat,Assam,self-employed,64500,560,2026-04-13
+1098,Bikash Debbarma,Nalbari,Assam,salaried,27000,711,2026-04-11
+1099,Pallabi Sharma,Agartala,Tripura,farmer,34000,791,2026-04-26
+1100,Wasim Paul,Jorhat,Assam,salaried,25000,754,2026-04-07
+1101,Uma Nath,Jalpaiguri,West Bengal,farmer,37000,770,2026-04-20
+1102,Dorothy Kalita,Tezpur,Assam,self-employed,21000,701,2026-04-26
+1103,Himangshu Kalita,Guwahati,Assam,salaried,22500,,2026-04-13
+1104,Karishma Kalita,Silchar,Assam,salaried,14000,681,2026-04-16
+1105,Yamini Kalita,Nalbari,Assam,farmer,27500,,2026-04-14
+1106,Violina Bora,Shillong,Meghalaya,salaried,22000,671,2026-04-16
+1107,Rekha Debbarma,Jorhat,Assam,self-employed,12500,667,2026-04-07
+1108,Mousumi Roy,Shillong,Meghalaya,farmer,18000,703,2026-04-01
+1109,Karishma Rai,Jorhat,Assam,self-employed,37500,696,2026-04-25
+1110,Imran Hazarika,Nongpoh,Meghalaya,self-employed,17000,638,2026-04-25
+1111,Nayan Singha,Siliguri,West Bengal,salaried,48500,682,2026-04-12
+1112,Zubin Lyngdoh,Hailakandi,Assam,salaried,34000,719,2026-04-26
+1113,Wasim Kalita,Guwahati,Assam,salaried,33000,678,2026-04-27
+1114,Tanvi Kalita,Shillong,Meghalaya,salaried,19500,724,2026-04-27
+1115,Karishma Medhi,Hailakandi,Assam,student,33500,691,2026-04-24
+1116,Ovi Choudhury,Tezpur,Assam,self-employed,31000,707,2026-04-03
+1117,Farhan Singha,Agartala,Tripura,salaried,14000,703,2026-04-09
+1118,Yamini Debbarma,Jorhat,Assam,self-employed,15500,759,2026-04-15
+1119,Karishma Debbarma,Biswanath,Assam,salaried,21500,762,2026-04-09
+1120,Imran Paul,Jorhat,Assam,salaried,25000,613,2026-04-14
+1121,Yamini Barman,Agartala,Tripura,self-employed,17500,796,2026-04-20
+1122,Pallabi Das,Tezpur,Assam,salaried,30500,667,2026-04-12
+1123,Pallabi Medhi,Siliguri,West Bengal,salaried,23500,728,2026-04-19
+1124,Farhan Hazarika,Guwahati,Assam,self-employed,58500,741,2026-04-16
+1125,Himangshu Lyngdoh,Guwahati,Assam,self-employed,33000,670,2026-04-03
+1126,Emon Saikia,Guwahati,Assam,student,24500,640,2026-04-13
+1127,Ishaan Roy,Guwahati,Assam,self-employed,32000,703,2026-04-15
+1128,Rituraj Paul,Guwahati,Assam,farmer,63000,694,2026-04-26
+1129,Ishaan Gogoi,Silchar,Assam,salaried,25500,687,2026-04-23
+1130,Debajit Ahmed,Nongpoh,Meghalaya,self-employed,28500,664,2026-05-05
+1131,Karishma Saikia,Guwahati,Assam,salaried,19500,730,2026-05-17
+1132,Hiren Rai,Biswanath,Assam,salaried,22000,653,2026-05-27
+1133,Ananya Kalita,Guwahati,Assam,student,45000,634,2026-05-04
+1134,Manash Choudhury,Guwahati,Assam,self-employed,28500,708,2026-05-23
+1135,Gitika Gogoi,Tezpur,Assam,farmer,14500,659,2026-05-21
+1136,Violina Lyngdoh,Guwahati,Assam,salaried,25500,776,2026-05-17
+1137,Pranab Nath,Jorhat,Assam,self-employed,13500,682,2026-05-26
+1138,Wasim Paul,Jorhat,Assam,farmer,35000,636,2026-05-26
+1139,Gitika Boro,Udaipur,Tripura,farmer,31000,670,2026-05-07
+1140,Rekha Ahmed,Jorhat,Assam,salaried,22500,755,2026-05-07
+1141,Subir Tamang,Biswanath,Assam,salaried,38500,768,2026-05-06
+1142,Hiren Gogoi,Guwahati,Assam,farmer,37500,823,2026-05-02
+1143,Emon Ahmed,Silchar,Assam,salaried,23500,632,2026-05-04
+1144,Mousumi Hazarika,Shillong,Meghalaya,self-employed,18000,,2026-05-04
+1145,Bhaskar Sharma,Agartala,Tripura,salaried,21500,627,2026-05-20
+1146,Ananya Roy,Jorhat,Assam,self-employed,26000,706,2026-05-26
+1147,Bandita Medhi,Tezpur,Assam,farmer,17000,693,2026-05-13
+1148,Dorothy Sharma,Silchar,Assam,farmer,25500,672,2026-05-13
+1149,Tapan Kalita,Shillong,Meghalaya,farmer,37000,705,2026-05-08
+1150,Rekha Lyngdoh,Hailakandi,Assam,salaried,34500,769,2026-05-13
+1151,Jyoti Singha,Siliguri,West Bengal,self-employed,29000,762,2026-05-25
+1152,Pranab Dutta,Siliguri,West Bengal,self-employed,47000,637,2026-05-22
+1153,Rituraj Deka,Jorhat,Assam,salaried,20500,845,2026-05-12
+1154,Rituraj Dutta,Nalbari,Assam,self-employed,24500,758,2026-05-21
+1155,Violina Choudhury,Jalpaiguri,West Bengal,salaried,15500,701,2026-05-09
+1156,Violina Paul,Guwahati,Assam,salaried,8500,706,2026-05-14
+1157,Gitika Deka,Shillong,Meghalaya,farmer,19000,644,2026-05-17
+1158,Uma Roy,Agartala,Tripura,salaried,26500,669,2026-05-02
+1159,Gitika Deka,Siliguri,West Bengal,salaried,32500,706,2026-05-14
+1160,Emon Choudhury,Tezpur,Assam,salaried,27000,770,2026-05-24
+1161,Hiren Das,Sivasagar,Assam,salaried,22500,644,2026-05-06
+1162,Chandan Paul,Nalbari,Assam,student,24000,742,2026-05-18
+1163,Dipika Debbarma,Siliguri,West Bengal,salaried,38500,714,2026-05-18
+1164,Sabina Dutta,Guwahati,Assam,self-employed,19500,661,2026-05-27
+1165,Tapan Lyngdoh,Sivasagar,Assam,student,38500,749,2026-05-17
+1166,Imran Bora,Jorhat,Assam,farmer,24000,,2026-05-16
+1167,Pallabi Rai,Jorhat,Assam,self-employed,26500,,2026-05-21
+1168,Pranab Boro,Guwahati,Assam,salaried,19500,758,2026-05-18
+1169,Wasim Dutta,Agartala,Tripura,salaried,27000,741,2026-05-10
+1170,Hiren Bora,Udaipur,Tripura,salaried,69500,664,2026-05-20
+1171,Bhaskar Ahmed,Siliguri,West Bengal,self-employed,23000,676,2026-05-05
+1172,Dipika Singha,Tezpur,Assam,salaried,50500,822,2026-05-25
+1173,Bhaskar Singha,Siliguri,West Bengal,student,21000,722,2026-05-26
+1174,Farhan Tamang,Guwahati,Assam,self-employed,39500,743,2026-05-01
+1175,Arup Barman,Guwahati,Assam,salaried,17500,806,2026-05-10
+1176,Dorothy Dutta,Agartala,Tripura,salaried,14500,671,2026-05-27
+1177,Emon Debbarma,Tezpur,Assam,farmer,24500,705,2026-05-11
+1178,Yamini Debbarma,Udaipur,Tripura,salaried,31000,758,2026-05-24
+1179,Violina Choudhury,Guwahati,Assam,salaried,48500,664,2026-05-24
+1180,Kabita Kalita,Jorhat,Assam,self-employed,22000,758,2026-05-25
+1181,Rituraj Ahmed,Guwahati,Assam,salaried,19000,736,2026-05-08
+1182,Arup Kalita,Guwahati,Assam,self-employed,20000,790,2026-05-25
+1183,Nitu Kalita,Nalbari,Assam,salaried,36500,759,2026-05-07
+1184,Emon Lyngdoh,Hailakandi,Assam,salaried,22500,672,2026-05-01
+1185,Nitu Bora,Shillong,Meghalaya,self-employed,25500,791,2026-05-05
+1186,Bhaskar Deka,Silchar,Assam,salaried,40000,737,2026-05-20
+1187,Chandan Paul,Silchar,Assam,salaried,34000,696,2026-05-09
+1188,Hiren Dutta,Hailakandi,Assam,self-employed,19000,739,2026-05-23
+1189,Zubin Sharma,Siliguri,West Bengal,salaried,25500,600,2026-05-18
+1190,Sabina Ahmed,Guwahati,Assam,self-employed,18500,733,2026-05-26
+1191,Pranab Dutta,Hailakandi,Assam,student,28500,755,2026-05-17
+1192,Dipika Roy,Tezpur,Assam,self-employed,18000,728,2026-05-19
+1193,Tapan Roy,Silchar,Assam,salaried,38500,754,2026-05-08
+1194,Bandita Hazarika,Hailakandi,Assam,farmer,22500,790,2026-05-15
+1195,Dipika Roy,Silchar,Assam,self-employed,26500,690,2026-05-26
+1196,Pranab Medhi,Sivasagar,Assam,self-employed,47500,600,2026-05-02
+1197,Yamini Hazarika,Jorhat,Assam,self-employed,24500,639,2026-05-06
+1198,Bhaskar Gogoi,Tezpur,Assam,salaried,10000,665,2026-05-03
+1199,Dipika Tamang,Silchar,Assam,self-employed,23000,721,2026-05-02
+1200,Tanvi Paul,Siliguri,West Bengal,salaried,21000,732,2026-05-09
+1201,Kaushik Dutta,Guwahati,Assam,farmer,32500,,2026-05-21
+1202,Subir Gogoi,Siliguri,West Bengal,farmer,29000,749,2026-05-22
+1203,Sabina Barman,Siliguri,West Bengal,self-employed,28500,660,2026-05-25
+1204,Manash Dutta,Tezpur,Assam,salaried,35500,719,2026-05-04
+1205,Violina Das,Udaipur,Tripura,student,34500,719,2026-05-25
+1206,Arup Kalita,Nongpoh,Meghalaya,student,17500,654,2026-05-27
+1207,Jyoti Bora,Sivasagar,Assam,salaried,27000,738,2026-05-11
+1208,Farhan Saikia,Guwahati,Assam,student,26500,745,2026-05-05
+1209,Bikash Lyngdoh,Agartala,Tripura,salaried,45500,757,2026-05-15
+1210,Violina Rai,Guwahati,Assam,salaried,19500,746,2026-05-18
+1211,Ishaan Ahmed,Jorhat,Assam,farmer,10000,703,2026-05-22
+1212,Ovi Nath,Silchar,Assam,self-employed,19500,661,2026-05-26
+1213,Arup Saikia,Agartala,Tripura,self-employed,40000,717,2026-05-19
+1214,Dorothy Sharma,Jorhat,Assam,self-employed,57000,694,2026-05-09
+1215,Imran Choudhury,Silchar,Assam,salaried,11500,785,2026-05-27
+1216,Farhan Medhi,Agartala,Tripura,salaried,31000,648,2026-05-13
+1217,Bandita Deka,Nalbari,Assam,self-employed,41500,684,2026-05-18
+1218,Debajit Das,Silchar,Assam,self-employed,32000,670,2026-05-22
+1219,Tanvi Hazarika,Jorhat,Assam,salaried,32500,696,2026-06-26
+1220,Kabita Rai,Siliguri,West Bengal,salaried,28000,568,2026-06-27
+1221,Manash Debbarma,Nongpoh,Meghalaya,salaried,25000,648,2026-06-26
+1222,Arup Tamang,Tezpur,Assam,salaried,27500,728,2026-06-19
+1223,Debajit Gogoi,Guwahati,Assam,self-employed,12500,650,2026-06-19
+1224,Dorothy Debbarma,Agartala,Tripura,salaried,69000,771,2026-06-11
+1225,Violina Choudhury,Silchar,Assam,salaried,27000,733,2026-06-18
+1226,Tapan Sharma,Silchar,Assam,salaried,31500,641,2026-06-24
+1227,Manash Tamang,Tezpur,Assam,salaried,34000,623,2026-06-13
+1228,Kabita Choudhury,Shillong,Meghalaya,salaried,31500,636,2026-06-17
+1229,Jahnavi Nath,Nalbari,Assam,salaried,20500,705,2026-06-01
+1230,Lakhi Ahmed,Guwahati,Assam,self-employed,17500,746,2026-06-17
+1231,Karishma Singha,Guwahati,Assam,self-employed,35000,,2026-06-06
+1232,Dipika Debbarma,Siliguri,West Bengal,salaried,25000,598,2026-06-06
+1233,Kaushik Lyngdoh,Guwahati,Assam,self-employed,14000,628,2026-06-08
+1234,Kaushik Paul,Guwahati,Assam,self-employed,37500,,2026-06-06
+1235,Jahnavi Choudhury,Guwahati,Assam,self-employed,21000,608,2026-06-17
+1236,Ishaan Paul,Shillong,Meghalaya,self-employed,50000,736,2026-06-15
+1237,Ananya Ahmed,Jorhat,Assam,farmer,23500,669,2026-06-25
+1238,Debajit Deka,Tezpur,Assam,salaried,35000,,2026-06-12
+1239,Farhan Kalita,Nalbari,Assam,self-employed,12500,711,2026-06-25
+1240,Nitu Deka,Guwahati,Assam,salaried,36500,753,2026-06-22
+1241,Arup Tamang,Guwahati,Assam,self-employed,42500,604,2026-06-08
+1242,Nitu Lyngdoh,Tezpur,Assam,salaried,28500,739,2026-06-26
+1243,Ishaan Debbarma,Agartala,Tripura,self-employed,23500,684,2026-06-25
+1244,Imran Sharma,Nongpoh,Meghalaya,farmer,38000,619,2026-06-09
+1245,Bhaskar Kalita,Guwahati,Assam,salaried,21000,619,2026-06-27
+1246,Farhan Saikia,Jalpaiguri,West Bengal,salaried,26500,653,2026-06-06
+1247,Subir Sharma,Agartala,Tripura,salaried,12000,726,2026-06-11
+1248,Ishaan Deka,Jorhat,Assam,self-employed,31500,714,2026-06-06
+1249,Zubin Bora,Siliguri,West Bengal,self-employed,21500,678,2026-06-14
+1250,Jahnavi Hazarika,Siliguri,West Bengal,salaried,21500,860,2026-06-09
+1251,Zubin Gogoi,Silchar,Assam,salaried,27500,710,2026-06-02
+1252,Emon Medhi,Tezpur,Assam,salaried,39000,787,2026-06-27
+1253,Jyoti Sharma,Sivasagar,Assam,salaried,45000,692,2026-06-09
+1254,Dorothy Kalita,Shillong,Meghalaya,self-employed,35000,706,2026-06-18
+1255,Chandan Medhi,Siliguri,West Bengal,farmer,25000,832,2026-06-12
+1256,Uma Roy,Shillong,Meghalaya,farmer,20000,706,2026-06-25
+1257,Bhaskar Sharma,Siliguri,West Bengal,farmer,32500,571,2026-06-03
+1258,Hiren Dutta,Guwahati,Assam,salaried,35500,785,2026-06-18
+1259,Dorothy Dutta,Nalbari,Assam,farmer,17000,657,2026-06-19
+1260,Dorothy Nath,Guwahati,Assam,self-employed,17000,619,2026-06-01
+1261,Zubin Saikia,Siliguri,West Bengal,self-employed,26000,785,2026-06-13
+1262,Dorothy Das,Guwahati,Assam,salaried,11000,796,2026-06-01
+1263,Emon Paul,Silchar,Assam,salaried,27000,658,2026-06-27
+1264,Yamini Tamang,Guwahati,Assam,salaried,23500,794,2026-06-05
+1265,Kabita Bora,Sivasagar,Assam,self-employed,24000,760,2026-06-13
+1266,Rekha Paul,Guwahati,Assam,salaried,22000,695,2026-06-05
+1267,Bandita Singha,Jorhat,Assam,self-employed,19500,860,2026-06-27
+1268,Ovi Gogoi,Guwahati,Assam,salaried,32000,743,2026-06-10
+1269,Debajit Rai,Tezpur,Assam,salaried,27500,768,2026-06-07
+1270,Yamini Das,Silchar,Assam,self-employed,42000,731,2026-06-13
+1271,Debajit Roy,Guwahati,Assam,salaried,19500,723,2026-06-10
+1272,Farhan Boro,Silchar,Assam,self-employed,43000,727,2026-06-05
+1273,Violina Barman,Guwahati,Assam,salaried,25000,658,2026-06-21
+1274,Imran Paul,Jorhat,Assam,salaried,16000,602,2026-06-12
+1275,Dorothy Rai,Jalpaiguri,West Bengal,salaried,26500,675,2026-06-21
+1276,Ovi Bora,Nalbari,Assam,salaried,36500,737,2026-06-26
+1277,Sabina Lyngdoh,Hailakandi,Assam,self-employed,27000,729,2026-06-19
+1278,Mousumi Paul,Siliguri,West Bengal,salaried,31000,,2026-06-18
+1279,Rekha Nath,Shillong,Meghalaya,salaried,34500,692,2026-06-03
+1280,Jyoti Nath,Guwahati,Assam,salaried,38500,658,2026-06-06
+1281,Kabita Ahmed,Guwahati,Assam,salaried,43000,726,2026-06-11
+1282,Mousumi Rai,Tezpur,Assam,self-employed,40500,703,2026-06-14
+1283,Bhaskar Debbarma,Jorhat,Assam,salaried,25500,698,2026-06-22
+1284,Arup Dutta,Udaipur,Tripura,salaried,22000,783,2026-06-21
+1285,Bhaskar Tamang,Shillong,Meghalaya,salaried,18500,,2026-06-12
+1286,Lakhi Medhi,Nongpoh,Meghalaya,self-employed,47000,774,2026-06-12
+1287,Nayan Deka,Nongpoh,Meghalaya,student,17000,722,2026-06-03
+1288,Imran Rai,Guwahati,Assam,salaried,35000,611,2026-06-15
+1289,Pranab Tamang,Guwahati,Assam,farmer,60500,617,2026-06-16
+1290,Debajit Sharma,Guwahati,Assam,salaried,21500,705,2026-06-18
+1291,Bandita Debbarma,Nongpoh,Meghalaya,self-employed,29500,689,2026-06-27
+1292,Wasim Lyngdoh,Nalbari,Assam,salaried,11500,797,2026-06-13
+1293,Jahnavi Gogoi,Jorhat,Assam,self-employed,17000,715,2026-06-21
+1294,Dorothy Kalita,Guwahati,Assam,self-employed,24000,704,2026-06-07
+1295,Tanvi Dutta,Siliguri,West Bengal,self-employed,29500,651,2026-06-10
+1296,Ovi Paul,Agartala,Tripura,self-employed,22000,729,2026-06-13
+1297,Ovi Lyngdoh,Hailakandi,Assam,salaried,30000,743,2026-06-21
+1298,Farhan Medhi,Silchar,Assam,self-employed,34000,738,2026-06-24
+1299,Rekha Bora,Shillong,Meghalaya,self-employed,28500,723,2026-06-19
+1300,Debajit Deka,Guwahati,Assam,salaried,16500,710,2026-06-10
+1301,Violina Bora,Jorhat,Assam,self-employed,18000,637,2026-06-03
+1302,Tanvi Gogoi,Guwahati,Assam,salaried,44500,797,2026-06-10
+1303,Zubin Kalita,Siliguri,West Bengal,self-employed,23000,757,2026-06-02
+1304,Bikash Debbarma,Jorhat,Assam,salaried,34500,,2026-06-24
+1305,Arup Lyngdoh,Guwahati,Assam,salaried,12500,716,2026-06-01
+1306,Jahnavi Medhi,Hailakandi,Assam,farmer,25500,697,2026-06-11
+1307,Karishma Ahmed,Udaipur,Tripura,farmer,34000,711,2026-06-24
+1308,Arup Medhi,Tezpur,Assam,salaried,22500,701,2026-06-15
+1309,Karishma Choudhury,Guwahati,Assam,salaried,30000,718,2026-06-25
+1310,Nitu Debbarma,Shillong,Meghalaya,self-employed,40500,650,2026-06-02
+1311,Farhan Paul,Tezpur,Assam,salaried,31500,745,2026-06-03
+1312,Kabita Das,Silchar,Assam,self-employed,34000,699,2026-06-16
+1313,Arup Tamang,Agartala,Tripura,salaried,24000,711,2026-06-12
+1314,Kabita Medhi,Hailakandi,Assam,farmer,32000,635,2026-06-17
+1315,Wasim Singha,Guwahati,Assam,salaried,32000,754,2026-07-12
+1316,Rekha Dutta,Agartala,Tripura,salaried,23000,687,2026-07-26
+1317,Uma Das,Guwahati,Assam,salaried,26500,667,2026-07-06
+1318,Debajit Saikia,Agartala,Tripura,farmer,28000,661,2026-07-22
+1319,Kaushik Choudhury,Jorhat,Assam,salaried,22000,664,2026-07-25
+1320,Subir Barman,Biswanath,Assam,salaried,19000,622,2026-07-09
+1321,Nitu Saikia,Silchar,Assam,salaried,22000,769,2026-07-08
+1322,Lakhi Debbarma,Shillong,Meghalaya,salaried,17500,749,2026-07-09
+1323,Mousumi Saikia,Guwahati,Assam,self-employed,23500,642,2026-07-11
+1324,Imran Kalita,Guwahati,Assam,student,28500,756,2026-07-24
+1325,Manash Bora,Shillong,Meghalaya,self-employed,26000,676,2026-07-07
+1326,Dipika Boro,Agartala,Tripura,self-employed,18500,654,2026-07-04
+1327,Debajit Sharma,Guwahati,Assam,salaried,42500,692,2026-07-07
+1328,Jahnavi Tamang,Guwahati,Assam,farmer,38000,623,2026-07-21
+1329,Jyoti Boro,Siliguri,West Bengal,salaried,37000,718,2026-07-26
+1330,Manash Boro,Guwahati,Assam,farmer,17500,717,2026-07-20
+1331,Nayan Tamang,Tezpur,Assam,farmer,25500,664,2026-07-12
+1332,Jyoti Gogoi,Tezpur,Assam,salaried,27000,694,2026-07-01
+1333,Chandan Lyngdoh,Biswanath,Assam,farmer,35500,736,2026-07-05
+1334,Yamini Barman,Silchar,Assam,salaried,23500,631,2026-07-07
+1335,Emon Deka,Agartala,Tripura,salaried,12500,753,2026-07-15
+1336,Tanvi Tamang,Guwahati,Assam,self-employed,15500,619,2026-07-20
+1337,Kaushik Lyngdoh,Nongpoh,Meghalaya,self-employed,25000,780,2026-07-24
+1338,Karishma Gogoi,Siliguri,West Bengal,self-employed,41000,704,2026-07-09
+1339,Kabita Kalita,Guwahati,Assam,salaried,31500,631,2026-07-08
+1340,Nayan Das,Guwahati,Assam,salaried,60000,703,2026-07-07
+1341,Subir Paul,Nalbari,Assam,student,17500,623,2026-07-15
+1342,Dorothy Kalita,Siliguri,West Bengal,farmer,17500,701,2026-07-21
+1343,Ishaan Hazarika,Udaipur,Tripura,self-employed,36500,745,2026-07-20
+1344,Wasim Hazarika,Nongpoh,Meghalaya,self-employed,23500,730,2026-07-21
+1345,Jahnavi Kalita,Guwahati,Assam,salaried,21000,743,2026-07-25
+1346,Bikash Singha,Shillong,Meghalaya,self-employed,19500,726,2026-07-10
+1347,Farhan Choudhury,Silchar,Assam,salaried,19000,692,2026-07-01
+1348,Gitika Sharma,Jalpaiguri,West Bengal,salaried,40000,700,2026-07-07
+1349,Violina Paul,Jorhat,Assam,student,25500,775,2026-07-04
+1350,Violina Singha,Silchar,Assam,farmer,17000,694,2026-07-01
+1351,Dorothy Bora,Silchar,Assam,salaried,29500,693,2026-07-08
+1352,Tanvi Saikia,Shillong,Meghalaya,self-employed,24000,687,2026-07-14
+1353,Himangshu Kalita,Agartala,Tripura,salaried,9500,699,2026-07-10
+1354,Tanvi Kalita,Tezpur,Assam,salaried,19500,650,2026-07-15
+1355,Yamini Nath,Jorhat,Assam,farmer,14000,,2026-07-13
+1356,Dipika Hazarika,Jorhat,Assam,salaried,19000,725,2026-07-01
+1357,Kaushik Gogoi,Udaipur,Tripura,self-employed,36500,655,2026-07-13
+1358,Subir Sharma,Shillong,Meghalaya,salaried,27000,715,2026-07-10
+1359,Debajit Rai,Silchar,Assam,farmer,36500,745,2026-07-20
+1360,Jahnavi Debbarma,Agartala,Tripura,student,11000,645,2026-07-26
+1361,Imran Lyngdoh,Siliguri,West Bengal,self-employed,23500,693,2026-07-05
+1362,Mousumi Boro,Hailakandi,Assam,salaried,43000,670,2026-07-17
+1363,Ovi Sharma,Siliguri,West Bengal,self-employed,13000,726,2026-07-26
+1364,Farhan Sharma,Guwahati,Assam,student,24000,586,2026-07-15
+1365,Dorothy Boro,Tezpur,Assam,salaried,34000,666,2026-07-25
+1366,Kabita Deka,Guwahati,Assam,salaried,32000,696,2026-07-02
+1367,Uma Deka,Jorhat,Assam,salaried,44000,701,2026-07-26
+1368,Lakhi Sharma,Shillong,Meghalaya,salaried,31000,708,2026-07-24
+1369,Jyoti Gogoi,Tezpur,Assam,student,37500,642,2026-07-20
+1370,Bhaskar Singha,Udaipur,Tripura,salaried,19500,667,2026-07-02
+1371,Manash Nath,Sivasagar,Assam,self-employed,20000,620,2026-07-17
+1372,Tapan Rai,Siliguri,West Bengal,farmer,41500,746,2026-07-14
+1373,Jyoti Ahmed,Shillong,Meghalaya,salaried,26000,686,2026-07-17
+1374,Farhan Choudhury,Guwahati,Assam,farmer,12000,662,2026-07-20
+1375,Bandita Roy,Guwahati,Assam,salaried,23000,778,2026-07-06
+1376,Dorothy Debbarma,Silchar,Assam,salaried,30500,738,2026-07-06
+1377,Rituraj Tamang,Udaipur,Tripura,salaried,15500,706,2026-07-16
+1378,Farhan Das,Guwahati,Assam,salaried,18000,653,2026-07-22
+1379,Jyoti Dutta,Biswanath,Assam,student,24000,757,2026-07-01
+1380,Bandita Lyngdoh,Guwahati,Assam,self-employed,21500,646,2026-07-17
+1381,Nitu Saikia,Guwahati,Assam,salaried,22500,703,2026-07-07
+1382,Kaushik Kalita,Nongpoh,Meghalaya,farmer,38000,759,2026-07-16
+1383,Rituraj Sharma,Siliguri,West Bengal,self-employed,17500,700,2026-07-27
+1384,Tanvi Das,Jorhat,Assam,salaried,31000,693,2026-07-14
+1385,Yamini Choudhury,Guwahati,Assam,self-employed,42500,723,2026-07-06
+1386,Rekha Hazarika,Nalbari,Assam,salaried,33000,696,2026-07-12
+1387,Jahnavi Kalita,Silchar,Assam,self-employed,49500,658,2026-07-08
+1388,Kaushik Barman,Guwahati,Assam,salaried,18500,752,2026-07-03
+1389,Chandan Roy,Agartala,Tripura,salaried,53000,740,2026-07-13
+1390,Uma Kalita,Agartala,Tripura,self-employed,20500,804,2026-07-01
+1391,Kaushik Boro,Guwahati,Assam,self-employed,13500,753,2026-07-14
+1392,Manash Saikia,Jorhat,Assam,salaried,28500,657,2026-07-03
+1393,Karishma Tamang,Silchar,Assam,salaried,22000,753,2026-07-16
+1394,Tanvi Paul,Hailakandi,Assam,self-employed,28500,727,2026-07-08
+1395,Ananya Dutta,Jorhat,Assam,student,22000,672,2026-07-22
+1396,Tapan Gogoi,Biswanath,Assam,self-employed,30000,,2026-07-02
+1397,Ovi Bora,Siliguri,West Bengal,salaried,29000,683,2026-07-15
+1398,Chandan Choudhury,Nalbari,Assam,salaried,58500,786,2026-07-04
+1399,Arup Gogoi,Guwahati,Assam,salaried,15500,729,2026-07-11
+1400,Lakhi Paul,Biswanath,Assam,salaried,56500,647,2026-07-04
+1401,Gitika Choudhury,Siliguri,West Bengal,salaried,23000,750,2026-08-07
+1402,Violina Rai,Guwahati,Assam,salaried,27500,686,2026-08-25
+1403,Manash Lyngdoh,Jorhat,Assam,salaried,36500,781,2026-08-05
+1404,Gitika Ahmed,Biswanath,Assam,student,16000,704,2026-08-23
+1405,Tapan Sharma,Jorhat,Assam,salaried,21000,764,2026-08-26
+1406,Arup Deka,Guwahati,Assam,student,27000,667,2026-08-13
+1407,Bandita Singha,Silchar,Assam,self-employed,42500,713,2026-08-02
+1408,Sabina Debbarma,Jorhat,Assam,salaried,27000,785,2026-08-25
+1409,Lakhi Sharma,Silchar,Assam,salaried,19500,757,2026-08-26
+1410,Hiren Rai,Tezpur,Assam,salaried,24500,668,2026-08-20
+1411,Arup Deka,Shillong,Meghalaya,salaried,33500,752,2026-08-02
+1412,Pranab Saikia,Biswanath,Assam,salaried,41000,745,2026-08-18
+1413,Karishma Boro,Shillong,Meghalaya,salaried,36500,658,2026-08-25
+1414,Manash Dutta,Nalbari,Assam,farmer,23500,691,2026-08-07
+1415,Jahnavi Choudhury,Siliguri,West Bengal,farmer,26000,779,2026-08-25
+1416,Dorothy Rai,Guwahati,Assam,salaried,14000,790,2026-08-22
+1417,Kabita Das,Siliguri,West Bengal,salaried,16500,614,2026-08-19
+1418,Lakhi Gogoi,Biswanath,Assam,salaried,23000,825,2026-08-07
+1419,Chandan Tamang,Siliguri,West Bengal,salaried,11500,820,2026-08-02
+1420,Imran Lyngdoh,Hailakandi,Assam,self-employed,19000,635,2026-08-26
+1421,Emon Nath,Shillong,Meghalaya,salaried,20500,547,2026-08-14
+1422,Tanvi Kalita,Guwahati,Assam,student,17500,675,2026-08-12
+1423,Violina Das,Nalbari,Assam,salaried,23000,705,2026-08-01
+1424,Bikash Ahmed,Shillong,Meghalaya,salaried,34000,726,2026-08-16
+1425,Bikash Choudhury,Tezpur,Assam,salaried,39500,725,2026-08-03
+1426,Himangshu Gogoi,Jorhat,Assam,self-employed,34500,674,2026-08-19
+1427,Pallabi Gogoi,Siliguri,West Bengal,self-employed,47500,594,2026-08-11
+1428,Ovi Nath,Guwahati,Assam,student,35500,693,2026-08-22
+1429,Hiren Boro,Guwahati,Assam,student,58000,658,2026-08-10
+1430,Bhaskar Saikia,Jorhat,Assam,self-employed,19500,765,2026-08-24
+1431,Farhan Kalita,Nalbari,Assam,salaried,19500,685,2026-08-10
+1432,Sabina Boro,Silchar,Assam,self-employed,30500,631,2026-08-18
+1433,Debajit Nath,Shillong,Meghalaya,salaried,44500,706,2026-08-23
+1434,Bhaskar Bora,Jorhat,Assam,farmer,25000,724,2026-08-05
+1435,Rekha Hazarika,Guwahati,Assam,salaried,20000,633,2026-08-20
+1436,Kaushik Hazarika,Guwahati,Assam,self-employed,19500,790,2026-08-15
+1437,Dipika Sharma,Agartala,Tripura,self-employed,20000,749,2026-08-17
+1438,Debajit Roy,Guwahati,Assam,self-employed,19500,673,2026-08-24
+1439,Pranab Singha,Jorhat,Assam,self-employed,18000,630,2026-08-01
+1440,Uma Debbarma,Tezpur,Assam,student,21000,696,2026-08-27
+1441,Jyoti Lyngdoh,Shillong,Meghalaya,self-employed,23000,660,2026-08-19
+1442,Rekha Nath,Siliguri,West Bengal,self-employed,34000,708,2026-08-06
+1443,Hiren Barman,Shillong,Meghalaya,farmer,39000,741,2026-08-04
+1444,Mousumi Das,Siliguri,West Bengal,self-employed,22000,701,2026-08-21
+1445,Karishma Singha,Siliguri,West Bengal,self-employed,49000,687,2026-08-01
+1446,Mousumi Saikia,Siliguri,West Bengal,self-employed,34500,583,2026-08-19
+1447,Manash Tamang,Tezpur,Assam,student,27500,724,2026-08-12
+1448,Nayan Deka,Nalbari,Assam,self-employed,16500,625,2026-08-21
+1449,Ishaan Singha,Nalbari,Assam,salaried,33000,608,2026-08-02
+1450,Ishaan Choudhury,Guwahati,Assam,salaried,30500,671,2026-08-11
+1451,Sabina Saikia,Guwahati,Assam,self-employed,10000,799,2026-08-16
+1452,Pranab Barman,Agartala,Tripura,farmer,21500,724,2026-08-01
+1453,Bhaskar Paul,Agartala,Tripura,salaried,17000,699,2026-08-11
+1454,Tanvi Tamang,Shillong,Meghalaya,salaried,11000,645,2026-08-10
+1455,Emon Medhi,Jalpaiguri,West Bengal,self-employed,16500,639,2026-08-11
+1456,Rituraj Medhi,Guwahati,Assam,salaried,19000,696,2026-08-15
+1457,Dipika Sharma,Siliguri,West Bengal,farmer,38000,661,2026-08-25
+1458,Imran Rai,Silchar,Assam,self-employed,53000,751,2026-08-03
+1459,Hiren Gogoi,Guwahati,Assam,farmer,14500,711,2026-08-14
+1460,Uma Rai,Jorhat,Assam,salaried,30000,677,2026-08-17
+1461,Rituraj Bora,Guwahati,Assam,salaried,16000,649,2026-08-07
+1462,Zubin Singha,Agartala,Tripura,salaried,20500,731,2026-08-23
+1463,Bandita Boro,Guwahati,Assam,self-employed,40500,647,2026-08-03
+1464,Nitu Deka,Siliguri,West Bengal,salaried,32500,841,2026-08-12
+1465,Dorothy Debbarma,Siliguri,West Bengal,self-employed,51000,687,2026-08-19
+1466,Emon Sharma,Siliguri,West Bengal,salaried,39500,587,2026-08-11
+1467,Pallabi Roy,Jorhat,Assam,farmer,39000,616,2026-08-04
+1468,Pranab Das,Jorhat,Assam,farmer,23500,713,2026-08-25
+1469,Chandan Debbarma,Siliguri,West Bengal,salaried,23000,,2026-08-13
+1470,Mousumi Deka,Guwahati,Assam,farmer,17500,599,2026-08-11
+1471,Bandita Kalita,Nalbari,Assam,salaried,37000,714,2026-08-07
+1472,Bhaskar Bora,Guwahati,Assam,salaried,19500,766,2026-08-27
+1473,Hiren Debbarma,Agartala,Tripura,self-employed,33500,659,2026-08-08
+1474,Kaushik Roy,Jorhat,Assam,salaried,11500,642,2026-08-22
+1475,Tapan Das,Nongpoh,Meghalaya,salaried,27500,703,2026-08-24
+1476,Dorothy Ahmed,Jalpaiguri,West Bengal,farmer,33000,641,2026-08-10
+1477,Rituraj Lyngdoh,Guwahati,Assam,salaried,15500,800,2026-08-04
+1478,Imran Rai,Tezpur,Assam,self-employed,30500,765,2026-08-19
+1479,Rekha Choudhury,Siliguri,West Bengal,self-employed,20000,749,2026-08-11
+1480,Bandita Debbarma,Silchar,Assam,salaried,29500,,2026-08-02
+1481,Manash Dutta,Agartala,Tripura,self-employed,39000,714,2026-08-02
+1482,Ishaan Kalita,Shillong,Meghalaya,salaried,22500,648,2026-08-17
+1483,Debajit Boro,Agartala,Tripura,farmer,20500,737,2026-08-07
+1484,Debajit Singha,Silchar,Assam,farmer,20500,808,2026-08-11
+1485,Nayan Gogoi,Guwahati,Assam,self-employed,27500,675,2026-08-07
+1486,Sabina Das,Guwahati,Assam,salaried,16500,681,2026-08-24
+1487,Jyoti Nath,Siliguri,West Bengal,salaried,32000,736,2026-08-13
+1488,Lakhi Rai,Guwahati,Assam,salaried,27500,644,2026-08-15
+1489,Sabina Singha,Jorhat,Assam,self-employed,27500,638,2026-08-07
+1490,Sabina Hazarika,Agartala,Tripura,self-employed,25000,649,2026-08-06
+1491,Imran Tamang,Jorhat,Assam,salaried,20000,705,2026-08-15
+1492,Bandita Lyngdoh,Siliguri,West Bengal,self-employed,38500,685,2026-08-22
+1493,Jahnavi Nath,Nalbari,Assam,salaried,29500,712,2026-08-27
+1494,Nayan Sharma,Shillong,Meghalaya,self-employed,25500,693,2026-08-26
+1495,Arup Tamang,Sivasagar,Assam,farmer,54000,,2026-08-12
+1496,Lakhi Rai,Silchar,Assam,salaried,30000,604,2026-09-22
+1497,Nitu Deka,Agartala,Tripura,farmer,20000,650,2026-09-20
+1498,Gitika Roy,Jorhat,Assam,student,27500,,2026-09-11
+1499,Ananya Saikia,Sivasagar,Assam,self-employed,28000,705,2026-09-22
+1500,Arup Hazarika,Siliguri,West Bengal,salaried,15500,765,2026-09-26
+1501,Lakhi Kalita,Guwahati,Assam,salaried,18000,676,2026-09-05
+1502,Ananya Hazarika,Nalbari,Assam,student,19000,735,2026-09-20
+1503,Hiren Kalita,Guwahati,Assam,salaried,26500,702,2026-09-23
+1504,Tanvi Debbarma,Silchar,Assam,student,57000,602,2026-09-27
+1505,Wasim Paul,Agartala,Tripura,self-employed,28500,633,2026-09-14
+1506,Bikash Kalita,Hailakandi,Assam,salaried,33000,695,2026-09-25
+1507,Jahnavi Deka,Jorhat,Assam,salaried,27500,,2026-09-01
+1508,Himangshu Barman,Jorhat,Assam,salaried,25000,674,2026-09-05
+1509,Lakhi Paul,Guwahati,Assam,salaried,19500,638,2026-09-03
+1510,Chandan Barman,Hailakandi,Assam,self-employed,39000,719,2026-09-15
+1511,Violina Tamang,Tezpur,Assam,student,28000,674,2026-09-03
+1512,Jyoti Tamang,Jorhat,Assam,salaried,22000,760,2026-09-19
+1513,Bikash Tamang,Guwahati,Assam,self-employed,53000,731,2026-09-10
+1514,Yamini Tamang,Nongpoh,Meghalaya,salaried,11000,779,2026-09-21
+1515,Chandan Bora,Jorhat,Assam,self-employed,22500,721,2026-09-27
+1516,Ovi Hazarika,Siliguri,West Bengal,farmer,65500,724,2026-09-27
+1517,Arup Dutta,Shillong,Meghalaya,salaried,15000,688,2026-09-24
+1518,Emon Choudhury,Guwahati,Assam,salaried,22000,632,2026-09-10
+1519,Dipika Kalita,Jorhat,Assam,self-employed,23000,698,2026-09-12
+1520,Dipika Barman,Shillong,Meghalaya,self-employed,20500,750,2026-09-27
+1521,Lakhi Lyngdoh,Udaipur,Tripura,self-employed,34000,789,2026-09-13
+1522,Rekha Barman,Guwahati,Assam,salaried,24500,698,2026-09-06
+1523,Gitika Medhi,Guwahati,Assam,farmer,15500,715,2026-09-24
+1524,Uma Nath,Siliguri,West Bengal,salaried,24500,704,2026-09-27
+1525,Debajit Debbarma,Agartala,Tripura,self-employed,21500,751,2026-09-26
+1526,Karishma Das,Shillong,Meghalaya,self-employed,23500,577,2026-09-19
+1527,Uma Boro,Guwahati,Assam,self-employed,14000,690,2026-09-21
+1528,Dorothy Tamang,Jalpaiguri,West Bengal,self-employed,31000,733,2026-09-08
+1529,Dorothy Sharma,Siliguri,West Bengal,salaried,42500,785,2026-09-21
+1530,Jyoti Saikia,Shillong,Meghalaya,self-employed,27500,757,2026-09-08
+1531,Nitu Bora,Tezpur,Assam,self-employed,19500,653,2026-09-22
+1532,Hiren Barman,Silchar,Assam,student,35000,670,2026-09-05
+1533,Dipika Das,Nalbari,Assam,self-employed,24000,766,2026-09-15
+1534,Lakhi Boro,Agartala,Tripura,self-employed,24500,668,2026-09-15
+1535,Ananya Kalita,Guwahati,Assam,salaried,15000,735,2026-09-19
+1536,Arup Paul,Udaipur,Tripura,self-employed,27500,677,2026-09-01
+1537,Debajit Gogoi,Siliguri,West Bengal,salaried,44500,591,2026-09-01
+1538,Gitika Paul,Nongpoh,Meghalaya,farmer,27000,625,2026-09-17
+1539,Mousumi Paul,Guwahati,Assam,self-employed,25500,677,2026-09-19
+1540,Jahnavi Dutta,Siliguri,West Bengal,salaried,37500,727,2026-09-16
+1541,Emon Paul,Jalpaiguri,West Bengal,farmer,23000,630,2026-09-06
+1542,Imran Dutta,Silchar,Assam,salaried,40500,768,2026-09-09
+1543,Nitu Hazarika,Guwahati,Assam,salaried,27000,580,2026-09-07
+1544,Tapan Singha,Nalbari,Assam,salaried,39000,818,2026-09-14
+1545,Tapan Saikia,Siliguri,West Bengal,salaried,22500,681,2026-09-24
+1546,Karishma Sharma,Hailakandi,Assam,self-employed,21000,763,2026-09-25
+1547,Dorothy Singha,Udaipur,Tripura,self-employed,54500,745,2026-09-07
+1548,Lakhi Tamang,Guwahati,Assam,self-employed,43500,,2026-09-19
+1549,Arup Boro,Siliguri,West Bengal,farmer,26500,727,2026-09-14
+1550,Mousumi Barman,Siliguri,West Bengal,student,22000,635,2026-09-17
+1551,Gitika Boro,Nongpoh,Meghalaya,self-employed,32500,770,2026-09-23
+1552,Nitu Bora,Jorhat,Assam,salaried,50500,650,2026-09-03
+1553,Violina Dutta,Hailakandi,Assam,student,14500,,2026-09-14
+1554,Ishaan Nath,Shillong,Meghalaya,farmer,38000,598,2026-09-15
+1555,Bhaskar Deka,Nalbari,Assam,salaried,40000,,2026-09-22
+1556,Zubin Debbarma,Guwahati,Assam,salaried,21500,624,2026-09-04
+1557,Kaushik Hazarika,Guwahati,Assam,salaried,24000,607,2026-09-07
+1558,Chandan Saikia,Siliguri,West Bengal,farmer,26000,755,2026-09-13
+1559,Tanvi Deka,Siliguri,West Bengal,salaried,53000,740,2026-09-17
+1560,Wasim Kalita,Siliguri,West Bengal,self-employed,28500,637,2026-09-18
+1561,Uma Hazarika,Silchar,Assam,salaried,31500,641,2026-09-15
+1562,Kaushik Nath,Nalbari,Assam,salaried,42500,688,2026-09-24
+1563,Manash Barman,Agartala,Tripura,self-employed,26000,688,2026-09-18
+1564,Bikash Dutta,Nalbari,Assam,salaried,31500,666,2026-09-26
+1565,Tanvi Saikia,Siliguri,West Bengal,self-employed,41000,685,2026-09-23
+1566,Wasim Deka,Silchar,Assam,salaried,27000,769,2026-09-12
+1567,Hiren Saikia,Tezpur,Assam,salaried,13000,686,2026-09-03
+1568,Wasim Das,Jorhat,Assam,farmer,20000,638,2026-09-04
+1569,Rituraj Lyngdoh,Guwahati,Assam,self-employed,27000,682,2026-09-17
+1570,Emon Bora,Jorhat,Assam,salaried,50000,721,2026-09-09
+1571,Bandita Bora,Tezpur,Assam,salaried,14000,702,2026-09-16
+1572,Himangshu Deka,Guwahati,Assam,salaried,31000,719,2026-09-18
+1573,Tanvi Paul,Sivasagar,Assam,self-employed,26000,671,2026-09-18
+1574,Sabina Gogoi,Agartala,Tripura,self-employed,25500,650,2026-09-02
+1575,Manash Tamang,Nalbari,Assam,student,17500,764,2026-09-17
+1576,Jyoti Bora,Nalbari,Assam,self-employed,41500,724,2026-09-13
+1577,Dorothy Das,Udaipur,Tripura,student,24000,674,2026-09-02
+1578,Tanvi Nath,Siliguri,West Bengal,salaried,25500,792,2026-09-26
+1579,Lakhi Hazarika,Tezpur,Assam,salaried,17000,758,2026-09-16
+1580,Bikash Das,Shillong,Meghalaya,salaried,50000,738,2026-09-25
+1581,Kabita Singha,Jorhat,Assam,self-employed,17000,725,2026-09-05
+1582,Pranab Roy,Shillong,Meghalaya,self-employed,16500,672,2026-09-19
+1583,Mousumi Rai,Shillong,Meghalaya,salaried,20500,719,2026-09-03
+1584,Manash Debbarma,Tezpur,Assam,self-employed,33000,736,2026-09-07
+1585,Bhaskar Hazarika,Guwahati,Assam,self-employed,17000,812,2026-09-08
+1586,Himangshu Gogoi,Guwahati,Assam,salaried,16000,789,2026-09-02
+1587,Rituraj Tamang,Udaipur,Tripura,salaried,15500,657,2026-09-24
+1588,Ovi Boro,Silchar,Assam,self-employed,47500,674,2026-09-19
+1589,Mousumi Sharma,Nalbari,Assam,self-employed,23000,759,2026-09-16
+1590,Arup Hazarika,Shillong,Meghalaya,salaried,27000,687,2026-09-06
+1591,Karishma Barman,Guwahati,Assam,self-employed,26500,696,2026-09-04
+1592,Uma Singha,Silchar,Assam,salaried,23500,708,2026-09-12
+1593,Farhan Das,Guwahati,Assam,self-employed,15500,682,2026-09-27
+1594,Dipika Das,Jorhat,Assam,farmer,9500,750,2026-09-10
+1595,Sabina Roy,Agartala,Tripura,self-employed,23500,722,2026-09-05
+1596,Mousumi Deka,Shillong,Meghalaya,salaried,43500,707,2026-10-05
+1597,Tapan Singha,Guwahati,Assam,farmer,12500,612,2026-10-22
+1598,Ishaan Sharma,Siliguri,West Bengal,salaried,23500,704,2026-10-24
+1599,Bikash Medhi,Jorhat,Assam,self-employed,18000,631,2026-10-16
+1600,Nayan Sharma,Guwahati,Assam,salaried,37500,672,2026-10-10
+1601,Ishaan Deka,Siliguri,West Bengal,farmer,25000,732,2026-10-21
+1602,Arup Hazarika,Guwahati,Assam,salaried,27000,704,2026-10-16
+1603,Jahnavi Barman,Guwahati,Assam,salaried,40000,819,2026-10-15
+1604,Jyoti Hazarika,Guwahati,Assam,self-employed,27500,542,2026-10-16
+1605,Dorothy Ahmed,Jalpaiguri,West Bengal,self-employed,29500,663,2026-10-17
+1606,Imran Bora,Agartala,Tripura,salaried,27000,649,2026-10-08
+1607,Kabita Ahmed,Udaipur,Tripura,farmer,12500,727,2026-10-22
+1608,Dorothy Dutta,Silchar,Assam,student,15500,614,2026-10-19
+1609,Zubin Das,Sivasagar,Assam,farmer,29000,692,2026-10-21
+1610,Pallabi Bora,Guwahati,Assam,salaried,19500,721,2026-10-27
+1611,Bhaskar Roy,Agartala,Tripura,salaried,34500,783,2026-10-10
+1612,Bandita Hazarika,Shillong,Meghalaya,salaried,18000,584,2026-10-07
+1613,Jahnavi Deka,Shillong,Meghalaya,self-employed,54000,696,2026-10-08
+1614,Sabina Roy,Agartala,Tripura,salaried,20500,724,2026-10-11
+1615,Hiren Choudhury,Itanagar,Arunachal Pradesh,salaried,18000,725,2026-10-14
+1616,Arup Medhi,Itanagar,Arunachal Pradesh,farmer,28500,672,2026-10-21
+1617,Bhaskar Roy,Siliguri,West Bengal,salaried,25000,747,2026-10-16
+1618,Chandan Gogoi,Itanagar,Arunachal Pradesh,farmer,31500,755,2026-10-12
+1619,Tapan Ahmed,Silchar,Assam,salaried,31500,779,2026-10-27
+1620,Nitu Kalita,Silchar,Assam,farmer,50500,648,2026-10-08
+1621,Jahnavi Paul,Guwahati,Assam,salaried,16000,773,2026-10-13
+1622,Ananya Tamang,Nalbari,Assam,self-employed,13000,700,2026-10-10
+1623,Ananya Ahmed,Guwahati,Assam,salaried,60000,724,2026-10-21
+1624,Imran Barman,Silchar,Assam,salaried,19500,697,2026-10-21
+1625,Arup Medhi,Guwahati,Assam,self-employed,43000,671,2026-10-25
+1626,Sabina Boro,Shillong,Meghalaya,self-employed,20500,639,2026-10-14
+1627,Arup Debbarma,Guwahati,Assam,self-employed,32500,688,2026-10-13
+1628,Bikash Sharma,Siliguri,West Bengal,self-employed,26000,722,2026-10-02
+1629,Farhan Deka,Agartala,Tripura,salaried,35000,717,2026-10-10
+1630,Himangshu Debbarma,Itanagar,Arunachal Pradesh,salaried,18000,747,2026-10-06
+1631,Manash Medhi,Udaipur,Tripura,salaried,19500,668,2026-10-02
+1632,Gitika Roy,Sivasagar,Assam,self-employed,15000,,2026-10-17
+1633,Bandita Rai,Nalbari,Assam,farmer,15500,655,2026-10-08
+1634,Lakhi Debbarma,Siliguri,West Bengal,salaried,17500,717,2026-10-26
+1635,Rekha Choudhury,Shillong,Meghalaya,salaried,26500,713,2026-10-27
+1636,Farhan Debbarma,Itanagar,Arunachal Pradesh,self-employed,24000,687,2026-10-08
+1637,Karishma Tamang,Sivasagar,Assam,salaried,27500,729,2026-10-08
+1638,Ishaan Debbarma,Shillong,Meghalaya,farmer,42000,724,2026-10-23
+1639,Chandan Ahmed,Hailakandi,Assam,student,18500,,2026-10-08
+1640,Bikash Paul,Itanagar,Arunachal Pradesh,self-employed,36000,739,2026-10-22
+1641,Hiren Das,Nongpoh,Meghalaya,student,16500,736,2026-10-20
+1642,Rituraj Hazarika,Sivasagar,Assam,salaried,18500,755,2026-10-23
+1643,Zubin Lyngdoh,Silchar,Assam,salaried,26500,786,2026-10-20
+1644,Zubin Boro,Udaipur,Tripura,self-employed,23000,767,2026-10-07
+1645,Farhan Sharma,Naharlagun,Arunachal Pradesh,farmer,34500,730,2026-10-05
+1646,Lakhi Choudhury,Nalbari,Assam,farmer,12000,781,2026-10-01
+1647,Wasim Saikia,Guwahati,Assam,self-employed,60000,753,2026-10-07
+1648,Pranab Ahmed,Jorhat,Assam,salaried,23000,734,2026-10-19
+1649,Tapan Paul,Guwahati,Assam,salaried,15500,656,2026-10-20
+1650,Bikash Saikia,Guwahati,Assam,self-employed,19500,813,2026-10-05
+1651,Manash Hazarika,Itanagar,Arunachal Pradesh,farmer,30000,689,2026-10-15
+1652,Chandan Gogoi,Jorhat,Assam,salaried,27000,744,2026-10-24
+1653,Gitika Hazarika,Guwahati,Assam,farmer,18000,,2026-10-27
+1654,Manash Saikia,Sivasagar,Assam,farmer,13000,671,2026-10-16
+1655,Karishma Bora,Nalbari,Assam,farmer,16000,630,2026-10-25
+1656,Himangshu Medhi,Itanagar,Arunachal Pradesh,salaried,21500,628,2026-10-08
+1657,Jahnavi Bora,Udaipur,Tripura,salaried,12500,860,2026-10-22
+1658,Pranab Nath,Siliguri,West Bengal,farmer,14000,749,2026-10-07
+1659,Arup Debbarma,Silchar,Assam,salaried,14500,740,2026-10-27
+1660,Bandita Singha,Itanagar,Arunachal Pradesh,salaried,19500,760,2026-10-25
+1661,Rekha Deka,Guwahati,Assam,salaried,22500,688,2026-10-27
+1662,Nitu Paul,Guwahati,Assam,self-employed,35000,599,2026-10-22
+1663,Nayan Boro,Guwahati,Assam,self-employed,41500,728,2026-10-08
+1664,Pallabi Lyngdoh,Siliguri,West Bengal,salaried,29500,650,2026-10-19
+1665,Yamini Medhi,Silchar,Assam,self-employed,19000,,2026-10-06
+1666,Wasim Singha,Sivasagar,Assam,self-employed,37000,736,2026-10-24
+1667,Dipika Gogoi,Guwahati,Assam,salaried,24000,687,2026-10-14
+1668,Pallabi Nath,Nalbari,Assam,salaried,19000,748,2026-10-05
+1669,Hiren Gogoi,Tezpur,Assam,student,18000,697,2026-10-26
+1670,Himangshu Lyngdoh,Udaipur,Tripura,self-employed,28500,628,2026-10-27
+1671,Kabita Debbarma,Agartala,Tripura,farmer,13500,716,2026-10-13
+1672,Pranab Das,Siliguri,West Bengal,self-employed,15500,677,2026-10-03
+1673,Tapan Kalita,Agartala,Tripura,salaried,16500,677,2026-10-20
+1674,Bandita Barman,Itanagar,Arunachal Pradesh,self-employed,24500,764,2026-10-13
+1675,Himangshu Saikia,Agartala,Tripura,farmer,24000,672,2026-10-17
+1676,Ananya Medhi,Jalpaiguri,West Bengal,salaried,23500,661,2026-10-01
+1677,Farhan Gogoi,Jorhat,Assam,farmer,37500,700,2026-10-03
+1678,Tanvi Barman,Guwahati,Assam,self-employed,14500,615,2026-10-02
+1679,Lakhi Sharma,Nalbari,Assam,farmer,26500,757,2026-10-10
+1680,Farhan Singha,Jalpaiguri,West Bengal,self-employed,27000,645,2026-10-11
+1681,Manash Debbarma,Jorhat,Assam,self-employed,30000,664,2026-10-26
+1682,Uma Ahmed,Agartala,Tripura,student,24000,739,2026-10-03
+1683,Nitu Roy,Siliguri,West Bengal,salaried,32500,731,2026-10-19
+1684,Nayan Medhi,Itanagar,Arunachal Pradesh,salaried,42500,629,2026-10-19
+1685,Kabita Deka,Guwahati,Assam,self-employed,64500,712,2026-10-05
+1686,Yamini Nath,Guwahati,Assam,salaried,26000,687,2026-10-10
+1687,Jahnavi Barman,Silchar,Assam,self-employed,47000,732,2026-10-01
+1688,Chandan Bora,Siliguri,West Bengal,self-employed,27000,710,2026-10-01
+1689,Nayan Deka,Sivasagar,Assam,salaried,37500,663,2026-10-22
+1690,Pallabi Debbarma,Guwahati,Assam,salaried,18500,650,2026-10-09
+1691,Bandita Boro,Shillong,Meghalaya,self-employed,21500,765,2026-10-19
+1692,Gitika Sharma,Agartala,Tripura,salaried,40000,797,2026-10-20
+1693,Kabita Barman,Guwahati,Assam,student,20500,686,2026-10-15
+1694,Chandan Nath,Siliguri,West Bengal,self-employed,34000,748,2026-10-10
+1695,Rituraj Roy,Silchar,Assam,salaried,32500,667,2026-10-02
+1696,Rekha Rai,Sivasagar,Assam,salaried,30500,708,2026-10-19
+1697,Kabita Choudhury,Guwahati,Assam,salaried,56500,727,2026-10-22
+1698,Lakhi Deka,Guwahati,Assam,self-employed,10500,,2026-10-16
+1699,Mousumi Barman,Nalbari,Assam,salaried,25000,734,2026-10-16
+1700,Kabita Paul,Nongpoh,Meghalaya,salaried,32500,684,2026-10-07
+1701,Dipika Tamang,Jorhat,Assam,farmer,16000,,2026-10-10
+1702,Wasim Das,Itanagar,Arunachal Pradesh,salaried,27500,682,2026-10-12
+1703,Rituraj Deka,Udaipur,Tripura,student,27500,712,2026-10-19
+1704,Rekha Roy,Jorhat,Assam,self-employed,40000,732,2026-10-27
+1705,Karishma Barman,Hailakandi,Assam,self-employed,33500,798,2026-10-01
+1706,Kaushik Rai,Nalbari,Assam,salaried,21000,666,2026-10-15
+1707,Violina Barman,Guwahati,Assam,salaried,25500,,2026-11-08
+1708,Bikash Boro,Silchar,Assam,salaried,30500,716,2026-11-02
+1709,Tapan Paul,Agartala,Tripura,salaried,26000,612,2026-11-26
+1710,Bikash Ahmed,Shillong,Meghalaya,self-employed,33500,765,2026-11-16
+1711,Arup Nath,Guwahati,Assam,self-employed,11500,768,2026-11-02
+1712,Jyoti Das,Nalbari,Assam,salaried,18000,718,2026-11-17
+1713,Ishaan Paul,Itanagar,Arunachal Pradesh,self-employed,19500,633,2026-11-24
+1714,Manash Barman,Siliguri,West Bengal,salaried,18000,643,2026-11-08
+1715,Nayan Hazarika,Silchar,Assam,self-employed,31500,673,2026-11-15
+1716,Ishaan Ahmed,Jorhat,Assam,self-employed,42000,719,2026-11-12
+1717,Imran Ahmed,Guwahati,Assam,salaried,40500,705,2026-11-16
+1718,Zubin Deka,Guwahati,Assam,salaried,24500,696,2026-11-13
+1719,Dorothy Lyngdoh,Shillong,Meghalaya,farmer,18500,564,2026-11-23
+1720,Subir Nath,Hailakandi,Assam,self-employed,27500,605,2026-11-25
+1721,Imran Lyngdoh,Silchar,Assam,salaried,15000,758,2026-11-21
+1722,Kaushik Barman,Siliguri,West Bengal,salaried,48000,701,2026-11-05
+1723,Gitika Sharma,Biswanath,Assam,salaried,21000,699,2026-11-18
+1724,Himangshu Deka,Hailakandi,Assam,salaried,18000,692,2026-11-09
+1725,Zubin Dutta,Udaipur,Tripura,farmer,25000,656,2026-11-11
+1726,Arup Medhi,Agartala,Tripura,salaried,35000,669,2026-11-26
+1727,Ishaan Rai,Tezpur,Assam,salaried,26000,698,2026-11-09
+1728,Farhan Deka,Shillong,Meghalaya,self-employed,18500,708,2026-11-07
+1729,Bandita Hazarika,Nalbari,Assam,salaried,22500,656,2026-11-26
+1730,Tanvi Medhi,Jorhat,Assam,self-employed,26500,635,2026-11-08
+1731,Rekha Medhi,Tezpur,Assam,salaried,53000,630,2026-11-22
+1732,Emon Roy,Sivasagar,Assam,salaried,35000,613,2026-11-03
+1733,Nayan Choudhury,Guwahati,Assam,self-employed,19500,793,2026-11-07
+1734,Farhan Roy,Siliguri,West Bengal,salaried,29000,747,2026-11-01
+1735,Pranab Singha,Nongpoh,Meghalaya,salaried,26000,593,2026-11-01
+1736,Ovi Saikia,Siliguri,West Bengal,farmer,34000,707,2026-11-24
+1737,Wasim Roy,Jorhat,Assam,salaried,28500,606,2026-11-09
+1738,Lakhi Deka,Siliguri,West Bengal,self-employed,34000,622,2026-11-15
+1739,Wasim Das,Tezpur,Assam,salaried,33500,730,2026-11-13
+1740,Sabina Gogoi,Guwahati,Assam,salaried,19500,682,2026-11-25
+1741,Manash Barman,Guwahati,Assam,salaried,52500,639,2026-11-06
+1742,Sabina Sharma,Guwahati,Assam,farmer,35000,643,2026-11-07
+1743,Tanvi Singha,Itanagar,Arunachal Pradesh,salaried,22500,660,2026-11-02
+1744,Jahnavi Das,Jorhat,Assam,farmer,29000,688,2026-11-06
+1745,Rekha Das,Agartala,Tripura,salaried,20000,618,2026-11-17
+1746,Pranab Kalita,Silchar,Assam,self-employed,36500,747,2026-11-04
+1747,Yamini Gogoi,Guwahati,Assam,salaried,26500,694,2026-11-01
+1748,Violina Roy,Agartala,Tripura,farmer,28000,756,2026-11-19
+1749,Imran Medhi,Siliguri,West Bengal,salaried,33000,658,2026-11-14
+1750,Sabina Roy,Siliguri,West Bengal,salaried,39500,742,2026-11-14
+1751,Subir Medhi,Agartala,Tripura,self-employed,43500,691,2026-11-04
+1752,Bikash Paul,Guwahati,Assam,salaried,26000,728,2026-11-01
+1753,Ishaan Choudhury,Shillong,Meghalaya,salaried,17500,651,2026-11-22
+1754,Imran Bora,Itanagar,Arunachal Pradesh,self-employed,62000,706,2026-11-15
+1755,Chandan Sharma,Jorhat,Assam,farmer,52500,714,2026-11-16
+1756,Imran Lyngdoh,Shillong,Meghalaya,self-employed,24000,737,2026-11-23
+1757,Hiren Lyngdoh,Guwahati,Assam,farmer,14500,755,2026-11-12
+1758,Dipika Choudhury,Jorhat,Assam,salaried,20500,738,2026-11-17
+1759,Bhaskar Ahmed,Siliguri,West Bengal,salaried,33500,762,2026-11-04
+1760,Rekha Medhi,Sivasagar,Assam,farmer,36000,730,2026-11-09
+1761,Uma Deka,Tezpur,Assam,salaried,31000,672,2026-11-15
+1762,Lakhi Roy,Tezpur,Assam,salaried,40000,765,2026-11-12
+1763,Sabina Medhi,Guwahati,Assam,self-employed,16500,720,2026-11-04
+1764,Manash Medhi,Guwahati,Assam,salaried,20500,704,2026-11-20
+1765,Kaushik Rai,Tezpur,Assam,salaried,33500,724,2026-11-22
+1766,Bikash Bora,Sivasagar,Assam,salaried,22500,682,2026-11-08
+1767,Mousumi Ahmed,Nongpoh,Meghalaya,salaried,26500,656,2026-11-06
+1768,Violina Choudhury,Itanagar,Arunachal Pradesh,salaried,26500,673,2026-11-25
+1769,Bandita Rai,Silchar,Assam,self-employed,31500,700,2026-11-15
+1770,Ananya Gogoi,Guwahati,Assam,self-employed,25500,782,2026-11-03
+1771,Hiren Boro,Silchar,Assam,salaried,37000,699,2026-11-18
+1772,Jahnavi Rai,Jalpaiguri,West Bengal,student,27000,683,2026-11-14
+1773,Manash Choudhury,Jorhat,Assam,salaried,19500,736,2026-11-07
+1774,Rekha Hazarika,Silchar,Assam,salaried,18000,663,2026-11-23
+1775,Ishaan Barman,Itanagar,Arunachal Pradesh,farmer,54500,699,2026-11-07
+1776,Subir Roy,Nalbari,Assam,self-employed,16500,714,2026-11-06
+1777,Dorothy Kalita,Guwahati,Assam,salaried,15000,634,2026-11-27
+1778,Himangshu Lyngdoh,Siliguri,West Bengal,self-employed,24500,,2026-11-20
+1779,Hiren Medhi,Guwahati,Assam,salaried,27000,,2026-11-07
+1780,Himangshu Deka,Guwahati,Assam,self-employed,25500,695,2026-11-27
+1781,Nayan Bora,Nalbari,Assam,salaried,13000,636,2026-11-01
+1782,Jyoti Boro,Nalbari,Assam,self-employed,23000,541,2026-11-19
+1783,Kabita Deka,Guwahati,Assam,farmer,28000,773,2026-11-06
+1784,Yamini Rai,Itanagar,Arunachal Pradesh,salaried,18000,687,2026-11-10
+1785,Chandan Paul,Jalpaiguri,West Bengal,farmer,24000,694,2026-11-08
+1786,Jyoti Lyngdoh,Jorhat,Assam,self-employed,38000,732,2026-11-27
+1787,Ovi Kalita,Nalbari,Assam,salaried,42000,771,2026-11-23
+1788,Dorothy Kalita,Shillong,Meghalaya,self-employed,15500,640,2026-11-06
+1789,Emon Choudhury,Guwahati,Assam,salaried,20500,711,2026-11-01
+1790,Sabina Sharma,Itanagar,Arunachal Pradesh,self-employed,20500,739,2026-11-08
+1791,Ishaan Paul,Siliguri,West Bengal,farmer,23500,628,2026-11-20
+1792,Jahnavi Tamang,Guwahati,Assam,salaried,29000,761,2026-11-07
+1793,Chandan Dutta,Silchar,Assam,salaried,25500,751,2026-11-18
+1794,Manash Paul,Silchar,Assam,salaried,20000,608,2026-11-04
+1795,Farhan Singha,Agartala,Tripura,salaried,19500,649,2026-11-15
+1796,Debajit Kalita,Siliguri,West Bengal,salaried,19000,681,2026-11-03
+1797,Mousumi Deka,Guwahati,Assam,self-employed,23500,758,2026-11-10
+1798,Nitu Gogoi,Agartala,Tripura,self-employed,28000,791,2026-11-26
+1799,Himangshu Rai,Guwahati,Assam,salaried,26500,659,2026-11-08
+1800,Tapan Dutta,Tezpur,Assam,salaried,27500,593,2026-11-14
+1801,Wasim Singha,Guwahati,Assam,salaried,43500,674,2026-11-27
+1802,Himangshu Das,Shillong,Meghalaya,self-employed,36500,682,2026-11-17
+1803,Gitika Debbarma,Guwahati,Assam,farmer,55500,703,2026-11-19

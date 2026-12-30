@@ -1,0 +1,19 @@
+Loan Count = COUNTROWS(loans)
+
+Total Lent = SUM(loans[principal])
+
+Average Loan = DIVIDE([Total Lent], [Loan Count])
+
+Application Count = COUNTROWS(applications)
+
+Approved Applications = CALCULATE([Application Count], applications[status] = "approved")
+
+Approval Rate = DIVIDE([Approved Applications], [Application Count])
+
+Bike Lent = CALCULATE([Total Lent], loans[product] = "bike")
+
+Lent This Year = TOTALYTD([Total Lent], Dates[Date])
+
+Lent Previous Month = CALCULATE([Total Lent], PREVIOUSMONTH(Dates[Date]))
+
+Change From Previous Month = DIVIDE([Total Lent] - [Lent Previous Month], [Lent Previous Month])

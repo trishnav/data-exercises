@@ -1,0 +1,3 @@
+# Silchar fell ₹2.2 lakh short of its November target
+
+We lent ₹37.4 lakh in November, 91% of the ₹41 lakh target and 9% less than in October. We gave 86 loans in both months, so the fall comes from smaller loans, not fewer. Silchar fell short by the most, with ₹2.8 lakh against a target of ₹5 lakh, and 2.7% of its EMI money is unpaid against 2.4% for all branches. Please visit Silchar first in December, and go through its November applications with the branch manager. One month can be chance, and the data does not show why customers took smaller loans there, so check the December number before changing any target.

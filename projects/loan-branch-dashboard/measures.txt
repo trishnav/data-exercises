@@ -1,0 +1,42 @@
+Table (Table view > New table)
+
+Dates = CALENDAR(DATE(2025, 1, 1), DATE(2026, 12, 31))
+
+Columns in Dates (New column)
+
+Month = FORMAT(Dates[Date], "yyyy-MM")
+Year = YEAR(Dates[Date])
+
+Measures (New measure)
+
+Loan Count = COUNTROWS(loans)
+
+Total Lent = SUM(loans[principal])
+
+Lent (lakh) = DIVIDE([Total Lent], 100000)
+
+Average Loan = DIVIDE([Total Lent], [Loan Count])
+
+Target (lakh) = SUM(branches[monthly_target_lakh])
+
+Gap to Target (lakh) = [Lent (lakh)] - [Target (lakh)]
+
+Share of Target = DIVIDE([Lent (lakh)], [Target (lakh)])
+
+Lent Previous Month (lakh) = CALCULATE([Lent (lakh)], PREVIOUSMONTH(Dates[Date]))
+
+Change From Previous Month = DIVIDE([Lent (lakh)] - [Lent Previous Month (lakh)], [Lent Previous Month (lakh)])
+
+Lent This Year (lakh) = TOTALYTD([Lent (lakh)], Dates[Date])
+
+EMIs Due = SUM(emis[amount_due])
+
+Unpaid EMIs (lakh) = DIVIDE([EMIs Due] - SUM(emis[amount_paid]), 100000)
+
+Unpaid Share = DIVIDE([EMIs Due] - SUM(emis[amount_paid]), [EMIs Due])
+
+Notes
+
+- Target (lakh) is the target for ONE month, so it is only right when one month is selected.
+- The unpaid measures must not be filtered by the month slicer. Loans are linked to Dates by the
+  day they were given, so a slicer on November would keep only the EMIs of loans given in November.

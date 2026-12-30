@@ -1,0 +1,36 @@
+sale_no,day,item,amount
+1,03-02-2026,biscuits,227
+2,06/02/26,soap,₹99
+3,08-02-2026,tea packets,459
+4,09 Feb 2026,mustard oil,983
+5,10 Feb 2026,mustard oil,795
+6,12-02-2026,mustard oil,210
+7,13 Feb 2026,biscuits,₹115
+8,16 Feb 2026,tea packets,128
+9,17 Feb 2026,rice,729
+10,23 Feb 2026,biscuits,₹252
+11,25/02/26,biscuits,97
+12,28-02-2026,mustard oil,₹839
+13,01 Mar 2026,tea packets,329
+14,02/03/26,rice,804
+15,04-03-2026,tea packets,358
+16,07-03-2026,soap,88
+17,15/03/26,rice,"1,158"
+18,27 Mar 2026,biscuits,275
+19,03-04-2026,mustard oil,"1,363"
+20,05-04-2026,rice,683
+21,06-04-2026,soap,65
+22,11-04-2026,rice,1204
+23,13-04-2026,mustard oil,756
+24,14/04/26,tea packets,226
+25,17-04-2026,tea packets,427
+26,21 Apr 2026,biscuits,₹125
+27,24 Apr 2026,soap,74
+28,26 Apr 2026,rice,936
+29,27-04-2026,rice,1785
+30,03/05/26,soap,₹90
+31,04-05-2026,biscuits,100
+32,05/05/26,tea packets,₹139
+33,07-05-2026,rice,"₹1,742"
+34,08-05-2026,soap,165
+35,11-05-2026,tea packets,184
