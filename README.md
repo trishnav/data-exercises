@@ -1,6 +1,6 @@
 # data-exercises
 
-Exercises for The Luit Project, a hands-on data analytics course. Each folder belongs to one lesson. Do an exercise when its lesson tells you to.
+Exercises for The Luit Project, a hands-on course in data analytics and machine learning. Each folder belongs to one lesson. Do an exercise when its lesson tells you to.
 
 ## Set up once
 
@@ -13,6 +13,8 @@ pip install -r requirements.txt
 ```
 
 On a Mac or Linux, use `python3 -m venv .venv` and `source .venv/bin/activate` instead. In every new terminal, run the `source` line again before you start.
+
+The machine learning path needs a few more packages. Its lessons tell you when to run `pip install -r requirements-ml.txt`, `requirements-torch.txt` and `requirements-llm.txt`.
 
 ## What is in a folder
 
@@ -36,7 +38,7 @@ git push -u origin sql-02-filtering
 
 Then open a pull request on GitHub, merge it into `main`, and delete the branch.
 
-## The exercises
+## Data analytics
 
 ### Foundations
 
@@ -125,7 +127,84 @@ Project: **The Branch Manager's Dashboard** ([sample solution](projects/loan-bra
 | [`interviews/02_sql_medium`](interviews/02_sql_medium) | SQL Interviews |
 | [`interviews/03_pandas`](interviews/03_pandas) | Python Interviews |
 
-Project: **Your Own Question** ([sample solution](projects/capstone))
+Project: **Your Own Question** ([planning template](projects/capstone))
+
+## Machine learning
+
+### Machine Learning Basics
+
+| Folder | Lesson |
+|---|---|
+| [`ml/01_first_model`](ml/01_first_model) | Your First Model |
+| [`ml/02_maths`](ml/02_maths) | The Maths You Need |
+| [`ml/03_linear_regression`](ml/03_linear_regression) | Linear Regression |
+| [`ml/04_train_test`](ml/04_train_test) | Train and Test |
+| [`ml/05_errors`](ml/05_errors) | Measuring Error |
+| [`ml/06_gradient_descent`](ml/06_gradient_descent) | Gradient Descent |
+| [`ml/07_features`](ml/07_features) | Preparing Features |
+| [`ml/08_overfitting`](ml/08_overfitting) | Overfitting |
+
+Project: **What Is This House Worth?** ([sample solution](projects/house-prices))
+
+### Models That Decide
+
+| Folder | Lesson |
+|---|---|
+| [`ml/09_logistic`](ml/09_logistic) | Logistic Regression |
+| [`ml/10_precision_recall`](ml/10_precision_recall) | Precision and Recall |
+| [`ml/11_threshold`](ml/11_threshold) | Choosing a Cutoff |
+| [`ml/12_trees`](ml/12_trees) | Decision Trees |
+| [`ml/13_forests`](ml/13_forests) | Forests and Boosting |
+| [`ml/14_cross_validation`](ml/14_cross_validation) | Cross-Validation and Tuning |
+| [`ml/15_leakage`](ml/15_leakage) | Data Leakage |
+| [`ml/16_explaining`](ml/16_explaining) | Explaining a Model |
+| [`ml/17_fairness`](ml/17_fairness) | Is the Model Fair? |
+| [`ml/18_clustering`](ml/18_clustering) | Clustering: Groups Without Labels |
+| [`ml/19_saving`](ml/19_saving) | Saving and Loading a Model |
+| [`ml/20_app`](ml/20_app) | Building an App With Streamlit |
+
+Project: **Should We Lend to This Person?** ([sample solution](projects/loan-risk-app))
+
+### Neural Networks
+
+| Folder | Lesson |
+|---|---|
+| [`nn/01_neuron`](nn/01_neuron) | How a Neuron Works |
+| [`nn/02_layers`](nn/02_layers) | Layers and the Forward Pass |
+| [`nn/03_backpropagation`](nn/03_backpropagation) | Backpropagation |
+| [`nn/04_tensors`](nn/04_tensors) | PyTorch Tensors |
+| [`nn/05_training_loop`](nn/05_training_loop) | The Training Loop |
+| [`nn/06_training_well`](nn/06_training_well) | Training That Works |
+| [`nn/07_convolutions`](nn/07_convolutions) | Images and Convolutions |
+| [`nn/08_convnet`](nn/08_convnet) | Convolutional Networks |
+
+Project: **Which Digit Did I Write?** ([sample solution](projects/digit-recognizer))
+
+### Language and Documents
+
+| Folder | Lesson |
+|---|---|
+| [`llm/01_words`](llm/01_words) | Turning Words Into Numbers |
+| [`llm/02_embeddings`](llm/02_embeddings) | Embeddings: Meaning as Numbers |
+| [`llm/03_attention`](llm/03_attention) | How Language Models Work |
+| [`llm/04_calling`](llm/04_calling) | Calling a Model From Python |
+| [`llm/05_prompts`](llm/05_prompts) | Writing Prompts That Work |
+| [`llm/06_chunks`](llm/06_chunks) | Splitting Documents |
+| [`llm/07_retrieval`](llm/07_retrieval) | Finding the Right Page |
+| [`llm/08_testing_search`](llm/08_testing_search) | Testing the Search |
+| [`llm/09_sources`](llm/09_sources) | Answers With Sources |
+
+Project: **What Does the Rule Say?** ([sample solution](projects/document-assistant))
+
+### Machine Learning at Work
+
+| Folder | Lesson |
+|---|---|
+| [`work/01_model_card`](work/01_model_card) | Model Cards |
+| [`work/02_drift`](work/02_drift) | Watching a Live Model |
+| [`work/03_interview`](work/03_interview) | Machine Learning Interviews |
+
+Project: **Your Own Model** ([planning template](projects/ml-capstone))
 
 ## Data and credits
 

@@ -1,0 +1,273 @@
+id,page,heading,text
+01-products#0,01-products,,"Our three loans
+This page is the short version of what we lend. Page LH-02 has the rates and fees, and page LH-03 says who can apply."
+01-products#1,01-products,Bike loan,"Our three loans > Bike loan
+A bike loan pays for a new or used two-wheeler. A customer can ask for 55,000 to 110,000 rupees. The loan runs for 12, 18 or 24 months. We pay the dealer, never the customer. The bike is our security until the last payment, so the registration certificate carries our name next to the owner's.
+
+A used bike must be less than 6 years old on the day of the application. The branch checks the engine number before we pay."
+01-products#2,01-products,Personal loan,"Our three loans > Personal loan
+A personal loan can be used for almost anything: a wedding, a hospital bill, school fees, repairs at home. A customer can ask for 30,000 to 150,000 rupees, for 12, 18 or 24 months. We hold no security for it, so the credit check is stricter and the rate is higher than for a bike.
+
+We don't give personal loans for betting, for buying shares, or to pay back another loan from us."
+01-products#3,01-products,Phone loan,"Our three loans > Phone loan
+A phone loan pays for one new phone from a partner shop. A customer can ask for 9,000 to 32,000 rupees, for 6, 9 or 12 months. We pay the shop. The invoice must show the IMEI, the 15-digit number that belongs to one phone only.
+
+We never lock a customer's phone from a distance, even when payments are late."
+01-products#4,01-products,"One customer, several loans","Our three loans > One customer, several loans
+A customer may have two loans with us at the same time. All EMIs together should stay under 40% of the monthly income. Above that, a second credit officer must agree. An EMI is the fixed amount that a customer pays back each month."
+01-products#5,01-products,Less than they asked for,"Our three loans > Less than they asked for
+A credit officer can approve a smaller amount than the customer asked for, but not below 75% of it. If even that is too much, reject the application and explain why. The customer has 7 days to accept a smaller offer."
+02-rates-and-fees#0,02-rates-and-fees,,"Interest rates and fees
+Every customer sees all of these numbers in the key facts sheet before signing. Never quote a rate from memory. Open the sheet."
+02-rates-and-fees#1,02-rates-and-fees,Yearly interest rates,"Interest rates and fees > Yearly interest rates
+| Loan | Best rate | Standard rate | Highest rate |
+|---|---|---|---|
+| Bike | 13.5% | 14.5% | 15.5% |
+| Personal | 19% | 20% | 21% |
+| Phone | 25% | 26% | 27% |
+
+The rate is fixed when the loan is signed. It doesn't change later, up or down. It depends on the credit score and on past payments to us, not on the length of the loan. A branch can't offer any other rate, and nobody may promise a discount."
+02-rates-and-fees#2,02-rates-and-fees,Processing fee,"Interest rates and fees > Processing fee
+This fee covers the paperwork. We take it once, from the money we pay out.
+
+- Bike loan: 1.5% of the loan amount.
+- Personal loan: 2% of the loan amount.
+- Phone loan: 299 rupees, whatever the amount.
+
+If we reject an application, there is nothing to pay. We don't charge an application fee."
+02-rates-and-fees#3,02-rates-and-fees,Tax on fees,"Interest rates and fees > Tax on fees
+All fees and charges carry 18% GST, the tax on goods and services. Interest doesn't. Say the amount with tax when a customer asks what something costs."
+02-rates-and-fees#4,02-rates-and-fees,Other charges,"Interest rates and fees > Other charges
+A copy of the loan statement is free once every quarter. After that, each extra copy costs 50 rupees. A new copy of a lost loan agreement costs 200 rupees.
+
+Late fees are on page LH-06, and the cost of closing a loan early is on page LH-08."
+02-rates-and-fees#5,02-rates-and-fees,Fees we don't take,"Interest rates and fees > Fees we don't take
+We take no cash fee, ever. If a partner or an agent asks a customer for cash ""to speed things up"", report it the same day with form LF-21. Charging a customer for a decision is a reason for dismissal."
+03-who-can-apply#0,03-who-can-apply,,"Who can apply
+Check these points before you open an application. It saves the customer a rejection."
+03-who-can-apply#1,03-who-can-apply,Age and address,"Who can apply > Age and address
+The customer must be 21 or older on the day of the application, and not older than 60 when the last payment is due. For a phone loan, the lowest age is 18. The customer must live in a state where we have a branch: Assam, Meghalaya, Tripura, West Bengal or Arunachal Pradesh. They need to have lived at the same address, or in the same town, for one year."
+03-who-can-apply#2,03-who-can-apply,Income,"Who can apply > Income
+The lowest monthly income is 7,000 rupees, for every product. We accept salaried people, self-employed people, farmers and students. Income doesn't have to arrive every month. For a farmer, take the income of the whole year and divide it by 12.
+
+A student needs a parent or guardian as co-applicant, unless the student earns 7,000 rupees or more a month themselves. A co-applicant signs the loan too and must pay if the student doesn't."
+03-who-can-apply#3,03-who-can-apply,Credit score,"Who can apply > Credit score
+The credit bureau gives each borrower a score between 300 and 900. We have no pass mark.
+
+- 700 or more: one credit officer can decide.
+- 620 to 699: one credit officer can decide, with a written reason.
+- Below 620: a second credit officer must agree.
+- No score at all: this is a first-time borrower, not a bad one. Treat it like 620 to 699."
+03-who-can-apply#4,03-who-can-apply,Who cannot get a loan,"Who can apply > Who cannot get a loan
+We don't lend to a customer who has an EMI with us that is more than 30 days late. We also don't lend to our own staff, or to the husband, wife, parents or children of staff at the same branch.
+
+After a rejection, a customer can apply again after 90 days. The wait doesn't apply if we rejected them only because a paper was missing."
+04-documents#0,04-documents,,"Documents we need
+Ask for these papers and nothing more. Every extra paper we keep is one more that we must protect."
+04-documents#1,04-documents,Papers for every loan,"Documents we need > Papers for every loan
+- One proof of identity: PAN card, voter card, passport or driving licence.
+- One proof of address, not older than 3 months if it is a bill.
+- One photo, taken at the branch or in the app.
+- A cancelled cheque or the first page of the bank passbook.
+
+Aadhaar is accepted, but the customer may refuse to give it. If they do give it, cover the first 8 digits before you scan it."
+04-documents#2,04-documents,Proof of income,"Documents we need > Proof of income
+| Customer | What we ask for |
+|---|---|
+| Salaried | Salary slips of the last 3 months |
+| Self-employed | Bank statement of the last 6 months |
+| Farmer | Land paper or a letter from the village council, and a bank statement of 12 months |
+| Student | College ID, and the income papers of the co-applicant |"
+04-documents#3,04-documents,Extra papers for each product,"Documents we need > Extra papers for each product
+For a **bike loan**: the dealer's price quote. For a used bike, also the old registration certificate and the insurance.
+
+For a **phone loan**: the shop's invoice with the IMEI number.
+
+For a **personal loan**: nothing extra up to 75,000 rupees. Above 75,000 rupees, a bank statement of 6 months, also for salaried people."
+04-documents#4,04-documents,When a paper is missing,"Documents we need > When a paper is missing
+Send the customer a list on the same day, with form LF-04. The application waits for 15 days. After that the system marks it as dropped. Dropped is not rejected: the customer can start again the next day."
+04-documents#5,04-documents,Papers that look wrong,"Documents we need > Papers that look wrong
+Don't accuse anyone. Stop the application, mark it with code DOC-7 and send it to the fraud desk in Guwahati. The fraud desk answers in 2 working days."
+05-paying-an-emi#0,05-paying-an-emi,,"How customers pay
+Most questions at the counter are about payments. Here are the answers."
+05-paying-an-emi#1,05-paying-an-emi,The date,"How customers pay > The date
+Every EMI is due on the 5th of the month, for every customer. The first one is due on the 5th of the month after we paid out the loan. So a loan paid out on 2 February and one paid out on 27 February both start on 5 March. We can't move the date to another day of the month.
+
+If the 5th is a Sunday or a bank holiday, the bank takes the money on the next working day. That still counts as on time."
+05-paying-an-emi#2,05-paying-an-emi,Ways to pay,"How customers pay > Ways to pay
+- **Automatic payment.** The bank sends us the money on the 5th. The customer sets this up once, with form LF-09. This is the best choice for almost everyone.
+- **UPI.** In our app, or with the QR code at the branch.
+- **Cash.** At the counter only, up to 20,000 rupees a day. Give a printed receipt at once.
+
+Collection staff in the field never accept cash. A customer who paid cash to a person outside the branch should call us the same day."
+05-paying-an-emi#3,05-paying-an-emi,Changing the bank account,"How customers pay > Changing the bank account
+A customer who changes banks must fill in a new form LF-09 before the 20th of the month. After the 20th, the next EMI still goes to the old account. Tell them to keep enough money there."
+05-paying-an-emi#4,05-paying-an-emi,Paying more than the EMI,"How customers pay > Paying more than the EMI
+A customer can pay extra at any time. We use the extra money to lower the amount they still owe, and the EMI stays the same, so the loan ends sooner. To close the loan completely, see page LH-08."
+05-paying-an-emi#5,05-paying-an-emi,Payment not showing,"How customers pay > Payment not showing
+UPI payments show in our books within 1 working day, and bank transfers within 3. If a payment is missing after that, ask for the UTR, the 12-digit number of the transfer, and send it to the accounts team."
+06-late-fees#0,06-late-fees,,"Late fees and bounce charges
+These are two different things, and customers often get both on the same EMI. Explain them one at a time."
+06-late-fees#1,06-late-fees,The late fee,"Late fees and bounce charges > The late fee
+The customer has 3 days after the due date without any fee. From the 9th of the month, one late fee is added to that EMI:
+
+- Bike loan and personal loan: 250 rupees.
+- Phone loan: 100 rupees.
+
+We charge the fee once for each late EMI, not once a day. It never grows, and we take no interest on it. GST is added."
+06-late-fees#2,06-late-fees,The bounce charge,"Late fees and bounce charges > The bounce charge
+An automatic payment bounces when the bank can't take the money, usually because there isn't enough in the account. We charge 350 rupees for each bounce. The customer's own bank may take a charge too, and we can't return that one.
+
+If the payment bounced because of our mistake or the bank's mistake, cancel the charge with code BNC-0. You don't need approval for that.
+
+We try the account a second time on the 8th. A second bounce in the same month is free."
+06-late-fees#3,06-late-fees,Taking a fee away,"Late fees and bounce charges > Taking a fee away
+A branch manager can cancel one late fee for each customer in 12 months. Write the reason in the customer's file. A second one needs the regional head. Nobody can cancel a fee as a favour for a friend or a relative.
+
+A customer in an area with a declared flood gets no late fees and no bounce charges for 60 days. Use code FLD-60."
+06-late-fees#4,06-late-fees,What a late payment does to the credit score,"Late fees and bounce charges > What a late payment does to the credit score
+We report every loan to the credit bureau on the last day of the month. An EMI that is paid within the same month shows as paid on time. One that is still open after 30 days shows as late, and that mark stays for 3 years. We can't remove a mark that is correct."
+07-collections-calls#0,07-collections-calls,,"Calling customers who are late
+A late customer is still a customer. Most of them pay within two weeks after one friendly call."
+07-collections-calls#1,07-collections-calls,When we may call,"Calling customers who are late > When we may call
+Call between 8 in the morning and 7 in the evening, and never on a national holiday. Two calls a day are the limit, and four calls a week. If the customer asks for another time within these hours, write it down and keep to it."
+07-collections-calls#2,07-collections-calls,"Who calls, and when","Calling customers who are late > Who calls, and when
+| Days late | Who acts | What happens |
+|---|---|---|
+| 1 to 3 | Nobody | An SMS goes out by itself |
+| 4 to 30 | Branch staff | Friendly call, ask what happened |
+| 31 to 60 | Collections team | Call, and a letter |
+| 61 to 90 | Collections team | A visit at home, after a written notice 7 days before |
+| More than 90 | Legal desk | The loan is marked as a bad loan |"
+07-collections-calls#3,07-collections-calls,What to say,"Calling customers who are late > What to say
+Say your full name, your staff number and that you call from Luit Finance. Ask if it is a good moment. Say the amount and the date. Then listen.
+
+Speak only to the customer or the co-applicant. If somebody else picks up, say only that you will call again. Never say that it is about a loan. The rule holds for parents, employers and neighbours too."
+07-collections-calls#4,07-collections-calls,What we never do,"Calling customers who are late > What we never do
+No threats. No bad language. No calls to people from the customer's contact list. No posts or messages in groups. We never ask to see the contacts or the photos on a phone. One proven case means that the agent loses the job."
+07-collections-calls#5,07-collections-calls,When the customer can't pay,"Calling customers who are late > When the customer can't pay
+Offer the hardship plan: up to 3 months of half EMIs, and the rest is added at the end of the loan. The customer needs a reason such as illness, job loss or a lost harvest, and fills in form LF-15. The collections manager decides in 5 working days."
+08-closing-a-loan#0,08-closing-a-loan,,"Closing a loan
+A loan can end in three ways: in the first days, early, or on its normal last day. The rules are different for each, so ask first when the loan started."
+08-closing-a-loan#1,08-closing-a-loan,Giving the loan back in the first days,"Closing a loan > Giving the loan back in the first days
+For 3 days after the money is paid out, the customer can change their mind. They return the full amount and pay interest only for the days they had it. There is no other charge, and we return the processing fee. This is called the cooling-off period. For a bike or a phone, the dealer or the shop must take the item back first."
+08-closing-a-loan#2,08-closing-a-loan,Closing early,"Closing a loan > Closing early
+After 6 EMIs, a customer can pay everything that is left and close the loan. The charge depends on the product:
+
+- Bike loan: 3% of the amount that is left.
+- Personal loan: 4% of the amount that is left.
+- Phone loan: no charge.
+
+Before 6 EMIs, early closing is possible only after a death, a serious illness or the sale of the bike. Then there is no charge.
+
+Give the customer the closing amount in writing. The figure is valid for 7 days."
+08-closing-a-loan#3,08-closing-a-loan,After the last payment,"Closing a loan > After the last payment
+Send the no-dues certificate within 10 working days. This is the letter that says the customer owes us nothing. For a bike, also send the paper that takes our name off the registration certificate. If we are late, the customer gets 100 rupees for each day of delay."
+08-closing-a-loan#4,08-closing-a-loan,When a customer dies,"Closing a loan > When a customer dies
+Speak kindly and stop all calls. Ask the family for a copy of the death certificate, nothing else at first. A co-applicant still owes the loan. If there is no co-applicant, send the file to the legal desk with code DCD-1, and don't ask the family for money."
+09-complaints#0,09-complaints,,"Complaints
+A complaint is any message that says we did something wrong. The customer doesn't need to use the word ""complaint"", and a phone call counts."
+09-complaints#1,09-complaints,How a customer can complain,"Complaints > How a customer can complain
+At any branch, by email, in the app, or by phone on weekdays. Nobody needs a form. The staff member who hears it writes it down the same day and gives the customer a number that starts with CMP."
+09-complaints#2,09-complaints,How fast we answer,"Complaints > How fast we answer
+1. We confirm that we got it within 24 hours.
+2. The branch manager answers within 7 working days.
+3. If the customer isn't happy, the complaints officer in Guwahati looks at it again and answers within 15 days.
+4. If 30 days have passed since the first message, or the customer doesn't accept the last answer, they can go to the Ombudsman of the Reserve Bank of India. That is free. We must tell them so, without being asked."
+09-complaints#3,09-complaints,Complaints about collections,"Complaints > Complaints about collections
+A complaint about a rude call or a visit goes straight to the complaints officer, not to the branch. All calls to that customer stop until there is an answer. The recording of the call must be saved within 1 day, because old recordings are deleted."
+09-complaints#4,09-complaints,Complaints about a rejection,"Complaints > Complaints about a rejection
+The customer has a right to know the main reason. Give it in plain words, such as ""your EMIs would take too much of your income"". Don't give the exact score, but tell them how to order their own free report from the credit bureau."
+09-complaints#5,09-complaints,When we were wrong,"Complaints > When we were wrong
+Say sorry, fix it, and pay back every wrong charge within 5 working days. A branch manager can also pay up to 500 rupees for the trouble. More than that needs the complaints officer. Never ask a customer to take back a complaint in exchange for money."
+10-branches#0,10-branches,,"Branches and opening hours
+We have 8 branches. The code is on every loan paper and in every email subject."
+10-branches#1,10-branches,List of branches,"Branches and opening hours > List of branches
+| Branch | Code | State | Opened |
+|---|---|---|---|
+| Guwahati | GHY-01 | Assam | 12 April 2021 |
+| Jorhat | JRH-02 | Assam | 10 January 2022 |
+| Silchar | SIL-03 | Assam | 1 August 2022 |
+| Tezpur | TEZ-04 | Assam | 15 March 2023 |
+| Shillong | SHL-05 | Meghalaya | 20 June 2023 |
+| Agartala | AGT-06 | Tripura | 5 February 2024 |
+| Siliguri | SLG-07 | West Bengal | 16 September 2024 |
+| Itanagar | ITN-08 | Arunachal Pradesh | 5 October 2026 |"
+10-branches#2,10-branches,Opening hours,"Branches and opening hours > Opening hours
+All branches open from 9:30 to 17:30, Monday to Friday. On Saturday they open from 9:30 to 13:30, except the second and the fourth Saturday of the month, when they are closed like the banks. The cash counter closes one hour before the branch.
+
+Itanagar is new and closes at 16:30 until the end of March 2027. It has no cash counter yet, so customers there pay by UPI or automatic payment."
+10-branches#3,10-branches,Around the 5th,"Branches and opening hours > Around the 5th
+From the 3rd to the 7th of each month, Guwahati and Siliguri stay open until 19:00, because many customers come to pay. Plan no leave for counter staff on those days."
+10-branches#4,10-branches,Holidays,"Branches and opening hours > Holidays
+Branches close on national holidays and on the holidays of their own state. Bihu closes the Assam branches, but not Agartala. The list for the year hangs next to the door from 15 December."
+10-branches#5,10-branches,"Flood, storm or strike","Branches and opening hours > Flood, storm or strike
+The branch manager decides if it is safe to open. Send an SMS to the regional head before 8:00, and put the notice on the app. Staff who can't reach the branch safely stay at home."
+11-data-privacy#0,11-data-privacy,,"Keeping customer data safe
+Customers tell us what they earn and where they live. Treat it as you would want yours treated."
+11-data-privacy#1,11-data-privacy,Who may look,"Keeping customer data safe > Who may look
+Open a customer's file only if you need it for your work today. The system records every look. Checking the file of a neighbour, a relative or a famous person is a reason for dismissal, even if you tell nobody."
+11-data-privacy#2,11-data-privacy,Sending and sharing,"Keeping customer data safe > Sending and sharing
+- Never send a customer's papers by WhatsApp or from a private email address.
+- Use customer numbers, not names, in reports and in email subjects.
+- Don't paste customer data into a public website or an AI chatbot.
+- The police or a court must ask in writing. Send the letter to the legal desk and give nothing at the counter."
+11-data-privacy#3,11-data-privacy,What the app may read,"Keeping customer data safe > What the app may read
+Our app may use the camera and the location, once, when the customer applies. It must never read contacts, call lists, messages or photos."
+11-data-privacy#4,11-data-privacy,How long we keep it,"Keeping customer data safe > How long we keep it
+| What | How long |
+|---|---|
+| Loan papers | 8 years after the loan is closed |
+| Papers of rejected or dropped applications | 1 year |
+| Recordings of calls | 6 months |
+| Camera pictures at the branch | 90 days |"
+11-data-privacy#5,11-data-privacy,What the customer can ask for,"Keeping customer data safe > What the customer can ask for
+A customer can ask for a copy of everything we hold about them. We send it within 30 days, free. They can ask us to correct a mistake, and we do so in 7 days. They can ask us to delete their data, but we must keep loan papers for the time in the table."
+11-data-privacy#6,11-data-privacy,If data gets out,"Keeping customer data safe > If data gets out
+A lost laptop, an email to the wrong person, a stolen paper file: call the data officer within 1 hour, day or night, and send form LF-30 on the same day. Don't wait until you're sure. Nobody is punished for reporting early."
+12-applications#0,12-applications,,"From application to money
+This is the path of an application, from the first click to the money."
+12-applications#1,12-applications,Where applications come from,"From application to money > Where applications come from
+There are three channels: the branch, our app and partners. Partners are bike dealers and phone shops that send customers to us. A partner may fill in the form together with the customer. A partner may not decide, promise a result or keep copies of papers."
+12-applications#2,12-applications,Checking identity,"From application to money > Checking identity
+We must see the customer once. At the branch, compare the face with the photo on the paper. In the app, the customer makes a video call with our team between 10:00 and 18:00. The call takes about 5 minutes, and the customer holds the original paper in front of the camera."
+12-applications#3,12-applications,The decision,"From application to money > The decision
+A credit officer decides within 15 days of the application. Most decisions take 2 to 6 days. The status is then approved or rejected. A third status, dropped, means that the customer stopped or that papers never came.
+
+A loan above 100,000 rupees needs a second signature from the regional head."
+12-applications#4,12-applications,Signing,"From application to money > Signing
+The customer gets the agreement and the key facts sheet in Assamese, Bengali, Hindi or English, and may take them home. Read the EMI, the number of months and the total amount aloud. If the customer can't read, a person they trust must be present. An offer is valid for 30 days."
+12-applications#5,12-applications,Paying out,"From application to money > Paying out
+We pay within 2 working days after signing. A personal loan goes to the customer's own bank account, never to somebody else's and never in cash. For bikes and phones, we pay the dealer or the shop."
+12-applications#6,12-applications,Cancelling before we pay out,"From application to money > Cancelling before we pay out
+If the customer changes their mind after signing but before the money moves, cancel the application with code CXL-2. It costs nothing."
+13-bike-security#0,13-bike-security,,"When a bike loan goes wrong
+The bike is our security. That gives us rights, and it gives the customer rights too. Taking a bike back is the last step, never the first."
+13-bike-security#1,13-bike-security,Before anything else,"When a bike loan goes wrong > Before anything else
+The customer must be more than 90 days late, and the hardship plan must have been offered in writing. The legal desk sends a notice that gives the customer 21 days to pay. If they pay all open EMIs within those days, everything stops and they keep the bike."
+13-bike-security#2,13-bike-security,Taking the bike back,"When a bike loan goes wrong > Taking the bike back
+Only an agency with a licence may do it, with a letter from our legal desk. It must happen between 8:00 and 18:00. Never enter a house, never use force, and never take a bike while somebody sits on it. The agency makes a list of everything on the bike and gives a copy to the customer. Personal things are returned within 2 days."
+13-bike-security#3,13-bike-security,Selling the bike,"When a bike loan goes wrong > Selling the bike
+The customer has 15 more days to pay and get the bike back. After that we sell it by public auction. We tell the customer the date and the lowest price 7 days before.
+
+If the bike brings more than the customer owes, the difference goes to the customer within 10 working days. If it brings less, the customer still owes us the rest."
+13-bike-security#4,13-bike-security,Stolen or destroyed bikes,"When a bike loan goes wrong > Stolen or destroyed bikes
+The customer must tell the police within 24 hours and us within 3 days. The EMIs go on until the insurance company pays. The insurance money comes to us first, up to the amount that is still owed, and the rest goes to the customer."
+13-bike-security#5,13-bike-security,Moving or selling,"When a bike loan goes wrong > Moving or selling
+A customer who moves to another state must tell us before the move. A customer can't sell the bike without our written permission, form LF-18."
+14-staff-conduct#0,14-staff-conduct,,"How we work
+These rules are for everybody, from the counter to the head office."
+14-staff-conduct#1,14-staff-conduct,Gifts,"How we work > Gifts
+Don't take money from customers, dealers or shops. Small things such as sweets at Bihu or a calendar are fine, up to 500 rupees in value. Write down anything above that and hand it to the branch manager."
+14-staff-conduct#2,14-staff-conduct,Working with friends and family,"How we work > Working with friends and family
+Don't handle a file of a relative or a close friend. Give it to a colleague and note it with code COI-3. Our own staff can't take a loan from us."
+14-staff-conduct#3,14-staff-conduct,Fraud,"How we work > Fraud
+If a paper, a dealer or a colleague makes you suspicious, tell the fraud desk in Guwahati. You can do this without your name. Don't warn the person and don't investigate by yourself. Nobody loses their job for an honest report that turns out to be wrong."
+14-staff-conduct#4,14-staff-conduct,Passwords and screens,"How we work > Passwords and screens
+Lock your screen when you stand up. Never share your password, also not with your manager or the IT desk. Change it every 90 days. If you think that somebody knows it, change it at once and call the IT desk."
+14-staff-conduct#5,14-staff-conduct,Talking about our loans,"How we work > Talking about our loans
+Use plain words. Say the total amount the customer pays, not only the EMI. Don't promise an approval, and don't tell a customer to ask for more than they need. A sales target is never a reason to hide a cost."
+14-staff-conduct#6,14-staff-conduct,Training,"How we work > Training
+New staff do 3 days of training before they meet customers. Everyone repeats the course on data and on collections once a year, and must reach 80% in the test. Collection staff also need the certificate for recovery agents before their first call."
+14-staff-conduct#7,14-staff-conduct,Questions,"How we work > Questions
+If this handbook doesn't give an answer, don't guess. Write to the policy desk. It answers within 1 working day."

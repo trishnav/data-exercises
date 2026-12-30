@@ -1,0 +1,4 @@
+# For the Language and Documents course.
+chromadb
+tokenizers<1
+requests

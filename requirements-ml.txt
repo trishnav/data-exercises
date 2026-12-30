@@ -1,0 +1,4 @@
+# Extra packages for the machine learning path. Install requirements.txt first.
+scikit-learn
+joblib
+streamlit

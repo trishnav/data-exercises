@@ -1,0 +1,5 @@
+version,first,in first 3,recall@3,MRR
+"1. 200 words, meaning",20,24,0.71,0.67
+"2. sections, meaning",20,30,0.88,0.75
+"3. sections, words",18,27,0.79,0.67
+"4. sections, both",24,31,0.91,0.82

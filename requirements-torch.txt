@@ -1,0 +1,3 @@
+# For the Neural Networks course. A big download, so use a good connection.
+torch
+torchvision

@@ -1,0 +1,41 @@
+id,topic,text
+1,payments,"You can pay an EMI early in the app, and no extra fee is charged."
+2,payments,"If an instalment is taken twice, the second amount comes back within five working days."
+3,payments,A fee of 500 rupees is added when a payment bounces.
+4,payments,You can move your due date once a year by writing to your branch.
+5,payments,"Cash is accepted at every branch, and you always get a printed receipt."
+6,payments,Automatic payments start on the first due date after you sign the bank form.
+7,payments,"To close a loan before the end, pay the balance and a closing fee of two percent."
+8,payments,Reminders are sent three days before each due date.
+9,app,"Tap ""Forgot password"" on the first screen to choose a new password."
+10,app,The one-time code is valid for ten minutes and arrives by SMS.
+11,app,"If the app closes by itself, install the newest version and restart your phone."
+12,app,You can change the language of the app under Settings.
+13,app,Fingerprint login works on phones with Android 10 or newer.
+14,app,Three wrong passwords lock the account for one hour.
+15,app,Photos of papers must be smaller than 5 MB.
+16,app,Dark mode can be switched off in the display menu.
+17,documents,The no dues certificate is posted within two weeks after the loan is closed.
+18,documents,You can download a loan statement for any month from the website.
+19,documents,"To correct the spelling of your name, bring your PAN card to a branch."
+20,documents,"A new address needs one proof, such as an electricity bill."
+21,documents,The interest certificate for your tax return is ready in April.
+22,documents,Original bike papers are returned at the branch where you signed.
+23,documents,Identity checks usually take two working days.
+24,documents,"The agreement is available in Assamese, Hindi and English."
+25,new loans,"You need an income of at least 12,000 rupees a month to apply."
+26,new loans,A phone loan runs for six to twelve months.
+27,new loans,Bike loans cover up to 90 percent of the price on the road.
+28,new loans,A decision on an application takes about three working days.
+29,new loans,People between 21 and 60 years old can apply.
+30,new loans,A second loan is possible after six payments on time.
+31,new loans,Students can apply together with a parent who earns.
+32,new loans,"If we say no, you can apply again after three months."
+33,branches,"Branches are open from Monday to Saturday, 10 am to 4 pm."
+34,branches,The Tezpur branch moved to the main road near the bus stand.
+35,branches,Every branch is closed on the second Saturday of the month.
+36,branches,You can book a time with a loan officer by phone.
+37,branches,The Jorhat office has a ramp for wheelchairs.
+38,branches,Our offices do not open on Sundays or public holidays.
+39,app,You can pick another language for the app in the settings.
+40,documents,Moved house? Show us an electricity bill or another proof of the new address.

@@ -1,0 +1,7 @@
+# chromadb 1.5.9 doesn't work with tokenizers 1.x yet
+chromadb
+tokenizers<1
+pandas
+requests
+scikit-learn
+streamlit

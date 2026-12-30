@@ -1,0 +1,106 @@
+id,text,team
+1,The EMI was deducted twice from my account this month,payments
+2,I cannot log in to the app since yesterday,app
+3,I need the no dues certificate for my closed loan,documents
+4,I paid on time but the app still shows my EMI as due,payments
+5,The OTP never arrives on my phone,app
+6,Please send me the loan statement for the last year,documents
+7,My bank was charged two times for the same instalment,payments
+8,The app closes by itself when I open my loan page,app
+9,My name is spelled wrong on the loan agreement,documents
+10,Why did you add a late fee when I paid on the fifth,payments
+11,It says my password is wrong but I just changed it,app
+12,The bike papers have not come back after I closed the loan,documents
+13,"The penalty charge on my loan is wrong, please remove it",payments
+14,The app is stuck on a white screen after the update,app
+15,When will I get my NOC letter,documents
+16,Money left my account but the payment was not recorded,payments
+17,I changed my mobile number and now I cannot sign in,app
+18,I gave my address proof two times and you ask for it again,documents
+19,"I want my extra payment back, you took too much",payments
+20,The screen freezes when I press the pay button,app
+21,The interest certificate for my tax return is missing,documents
+22,The refund you promised last week has not reached my bank,payments
+23,Your app does not open on my new phone,app
+24,Please correct my date of birth in your records,documents
+25,My auto debit failed even though I had enough balance,payments
+26,I get an error message every time I upload a photo,app
+27,"I moved to Tezpur, how do I change my address",documents
+28,"Please stop the auto debit, I already paid in cash at the branch",payments
+29,The OTP comes after ten minutes and by then it has expired,app
+30,The branch lost the copy of my PAN card,documents
+31,A bounce charge of 500 rupees was added for no reason,payments
+32,The login page keeps loading and nothing happens,app
+33,I want a signed copy of my loan agreement,documents
+34,I paid by UPI and the money is stuck since Monday,payments
+35,My fingerprint login stopped working after the update,app
+36,My KYC is still pending after three weeks,documents
+37,The amount deducted is higher than my normal EMI,payments
+38,The app logs me out every two minutes,app
+39,The statement you sent belongs to somebody else,documents
+40,You charged interest for a month I already paid,payments
+41,I forgot my password and the reset link does not work,app
+42,I need a letter that says my loan is closed,documents
+43,"Two payments went out on the same day, return one of them",payments
+44,The app is very slow and crashes often,app
+45,Please update the nominee name on my loan,documents
+46,My last EMI is paid but I still get reminders to pay,payments
+47,The button to continue is hidden behind the keyboard,app
+48,The RC of my bike still shows your company as owner,documents
+49,The agent took cash from me and gave no receipt for the payment,payments
+50,Notifications from the app do not come any more,app
+51,The branch says my salary slip is not clear enough,documents
+52,"Can you change my EMI date to the tenth, my salary comes late",payments
+53,I installed the new version and all my details are gone,app
+54,Which documents do I need for a personal loan,documents
+55,I closed the loan early and you charged a fee I was not told about,payments
+56,The app shows the loan page of another person,app
+57,You rejected my Aadhaar copy without a reason,documents
+58,The outstanding balance is wrong after my part payment,payments
+59,The language of the app changed to English and I cannot change it back,app
+60,My father's name is missing on the certificate,documents
+61,Late fee was charged even though the bank was closed that day,payments
+62,The camera does not open inside the app,app
+63,The repayment schedule was never given to me,documents
+64,My refund is smaller than the amount you took,payments
+65,It says no internet but my other apps work fine,app
+66,I need the sanction letter for my office,documents
+67,The debit happened three days before the due date,payments
+68,My account is locked after three wrong passwords,app
+69,The signature on the agreement is not mine,documents
+70,I was charged a processing fee two times,payments
+71,The website gives an error when I try to sign in,app
+72,Please send the insurance papers of my bike,documents
+73,Payment by debit card failed but the money was cut,payments
+74,The menu is not visible on my small phone screen,app
+75,"My surname changed after marriage, how do I update the records",documents
+76,Your system took the EMI of a loan I have finished paying,payments
+77,The app asks me to update again and again,app
+78,The certificate you sent has the wrong loan number,documents
+79,The interest amount this month does not match my schedule,payments
+80,I cannot register because the app says my number already exists,app
+81,I asked for a duplicate copy of the statement last month,documents
+82,"I need the bounce charge reversed, the mistake was yours",payments
+83,The verification code is not accepted,app
+84,The original documents were not returned to me,documents
+85,My brother paid for me and the money went to a wrong loan number,payments
+86,The app does not load the branch map,app
+87,Please post the NOC to my home address in Jorhat,documents
+88,The balance did not go down after I paid extra,payments
+89,Dark mode makes the text impossible to read,app
+90,My bank asks for a foreclosure letter from you,documents
+91,You deducted 4910 rupees and then deducted 4910 rupees again,payments
+92,The download of the app fails at ninety percent,app
+93,The address on my statement is my old address,documents
+94,Please tell me why the penalty was not refunded,payments
+95,The chat window in the app shows only an error,app
+96,I submitted the KYC form at the branch but got no reply,documents
+97,I paid the full amount and it still says part payment,payments
+98,I press submit and the page goes back to the start,app
+99,Can I get the agreement in Assamese,documents
+100,"The EMI was cut from my old bank account, not the new one",payments
+101,The app takes all my battery since the last version,app
+102,The closing letter has a spelling mistake in my name,documents
+103,My payment of last month is missing from your books,payments
+104,My phone says the app is not safe to install,app
+105,I need proof of repayment for my visa,documents

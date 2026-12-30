@@ -1,0 +1,43 @@
+question_id,question,kind,page,evidence,short_answer
+1,How many months can a phone loan run?,same words,01-products,"for 6, 9 or 12 months","6, 9 or 12 months"
+2,How old can a second-hand scooter be?,other words,01-products,less than 6 years old,Less than 6 years on the day of the application
+3,Can we block someone's mobile if they stop paying?,other words,01-products,never lock a customer's phone,"No, never"
+4,What share of their income can go to EMIs?,same words,01-products,under 40% of the monthly income,"Less than 40%, for all EMIs together. Above that, a second credit officer must agree"
+5,What is the highest interest rate on a personal loan?,same words,02-rates-and-fees,21%,21% a year
+6,What does it cost to set up a phone loan?,other words,02-rates-and-fees,299 rupees,"A processing fee of 299 rupees, plus GST"
+7,A customer lost the agreement. What does a new copy cost?,same words,02-rates-and-fees,costs 200 rupees,"200 rupees, plus GST"
+8,What is form LF-21 for?,code or number,02-rates-and-fees,form LF-21,To report a partner or agent who asks for cash
+9,What is the minimum salary to get a loan?,other words,03-who-can-apply,"7,000 rupees","7,000 rupees a month"
+10,Someone has never borrowed before and has no score. Do we say no?,other words,03-who-can-apply,first-time borrower,"No, treat them like a score of 620 to 699"
+11,How long must a customer wait to try again after we turned them down?,other words,03-who-can-apply,after 90 days,90 days
+12,Which papers does a farmer need to prove income?,same words,04-documents,Land paper,"Land paper or a village council letter, and a 12-month bank statement"
+13,What does code DOC-7 mean?,code or number,04-documents,DOC-7,A paper looks wrong and goes to the fraud desk
+14,How long do we keep an application open when something is missing?,other words,04-documents,waits for 15 days,"15 days, then it is marked as dropped"
+15,Can a customer choose another day of the month for the EMI?,same words,05-paying-an-emi,can't move the date,"No, every EMI is due on the 5th"
+16,How much cash can a customer pay at the counter in one day?,same words,05-paying-an-emi,"20,000 rupees","20,000 rupees"
+17,I sent the money by UPI yesterday morning and it isn't in the app. How long does it take?,other words,05-paying-an-emi,within 1 working day,1 working day
+18,How much is the late fee on a phone loan?,same words,06-late-fees,100 rupees,"100 rupees, once for each late EMI, plus GST"
+19,The account was empty on the 5th and the bank refused. What do we charge?,other words,06-late-fees,350 rupees,"350 rupees for the bounce, plus GST"
+20,When do I use FLD-60?,code or number,06-late-fees,FLD-60,For customers in a declared flood area: no late fees or bounce charges for 60 days
+21,How late in the evening can I ring somebody about a missed payment?,other words,07-collections-calls,7 in the evening,Until 7 in the evening
+22,His mother answered. Can I tell her why I am calling?,other words,07-collections-calls,Speak only to the customer,"No, say only that you will call again"
+23,What is the hardship plan?,same words,07-collections-calls,half EMIs,"Up to 3 months of half EMIs, with the rest added at the end"
+24,Can she give the money back two days after she got it?,other words,08-closing-a-loan,For 3 days after,"Yes, within 3 days, with interest only for those days"
+25,What is the charge for closing a bike loan early?,same words,08-closing-a-loan,3% of the amount,"3% of the amount that is left, after 6 EMIs"
+26,When can a customer go to the Ombudsman?,same words,09-complaints,Ombudsman,"After 30 days, or if they don't accept our last answer"
+27,Do we have to say why somebody didn't get the loan?,other words,09-complaints,main reason,"Yes, the main reason in plain words"
+28,Is the Siliguri branch open late when payments are due?,same words,10-branches,until 19:00,"Yes, until 19:00 from the 3rd to the 7th"
+29,Which branch has the code TEZ-04?,code or number,10-branches,TEZ-04,Tezpur
+30,How long are phone conversations stored?,other words,11-data-privacy,6 months,6 months
+31,I sent a statement to the wrong person. What now?,other words,11-data-privacy,within 1 hour,Call the data officer within 1 hour and send form LF-30 the same day
+32,How soon does the customer get the money after signing?,same words,12-applications,within 2 working days,Within 2 working days
+33,The auction brought in more than the debt. Who keeps the rest?,other words,13-bike-security,goes to the customer within 10 working days,"The customer, within 10 working days"
+34,A dealer gave me a box of sweets for Bihu. Is that allowed?,same words,14-staff-conduct,up to 500 rupees in value,"Yes, up to 500 rupees in value"
+35,What interest rate do we charge on a gold loan?,not covered,,,
+36,How many days of paid leave do staff get in a year?,not covered,,,
+37,How much commission does a phone shop earn for each customer it sends?,not covered,,,
+38,Can a customer pay an EMI with a credit card?,not covered,,,
+39,What does insurance for a new bike cost?,not covered,,,
+40,What is the phone number of the Itanagar branch?,not covered,,,
+41,How much can a small company borrow from us?,not covered,,,
+42,Do we give a lower rate to women?,not covered,,,
